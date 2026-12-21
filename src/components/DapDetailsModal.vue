@@ -1,10 +1,11 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue';
 import { Check, ChevronLeft, ChevronRight, ExternalLink, X } from 'lucide-vue-next';
-import type { Dap } from '../types/dap';
+import type { BuyLink, Dap } from '../types/dap';
 import { formatValue, hasValue } from '../utils/formatters';
 import { getStatusBadgeMeta, getVerificationBadgeMeta } from '../utils/dapDisplay';
 import { dapDisplayName, getAudioRows, getConnectivityRows, getHardwareRows, getSummaryRows } from '../utils/dapSpecs';
+import { shopRel } from '../utils/affiliates';
 import DapPhoto from './DapPhoto.vue';
 
 const props = defineProps<{
@@ -22,7 +23,7 @@ const emit = defineEmits<{
 
 interface BuyGroup {
   label: string;
-  links: Array<{ label: string; url: string }>;
+  links: BuyLink[];
 }
 
 interface RawField {
@@ -373,9 +374,9 @@ watch(() => props.dap, (dap) => {
                   <dd class="spec-value">
                     <ul class="buy-link-list">
                       <li v-for="link in group.links" :key="`${group.label}-${link.url}`">
-                        <a class="buy-link" :href="link.url" target="_blank" :rel="referenceLinkRel">
+                        <a class="buy-link" :href="link.url" target="_blank" :rel="shopRel(link)">
                           <ExternalLink :size="15" aria-hidden="true" />
-                          <span>{{ link.label }}</span>
+                          <span>{{ link.label }}<template v-if="link.affiliate"> (affiliate)</template></span>
                         </a>
                       </li>
                     </ul>

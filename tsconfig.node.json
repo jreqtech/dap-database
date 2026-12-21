@@ -7,10 +7,11 @@
     "module": "ESNext",
     "moduleResolution": "Bundler",
     "allowSyntheticDefaultImports": true,
+    "resolveJsonModule": true,
     "outDir": "./node_modules/.tmp/tsconfig-node-out",
     "strict": true,
     "types": ["node"]
   },
-  "include": ["vite.config.ts", "scripts/**/*.ts", "src/types/**/*.ts", "src/utils/coverage.ts", "src/utils/playerFeatures.ts"],
+  "include": ["vite.config.ts", "scripts/**/*.ts", "src/types/**/*.ts", "src/utils/coverage.ts", "src/utils/playerFeatures.ts", "src/utils/affiliates.ts", "src/data/affiliates.json"],
   "exclude": ["scripts/**/*.test.ts"]
 }

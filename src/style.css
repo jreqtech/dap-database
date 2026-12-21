@@ -255,6 +255,7 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
 .tile:hover .tile__photo { border-color: var(--ink); }
 .tile.is-picked .tile__photo { border-color: var(--orange); }
 .tile__top { display: flex; justify-content: space-between; gap: 8px; padding-top: 10px; font-size: 14px; color: var(--quiet); font-variant-numeric: tabular-nums; }
+.tile__top span + span { font-size: 13px; }
 .tile__name { padding-top: 1px; font-size: 18px; line-height: 1.25; overflow-wrap: anywhere; }
 .tile__name a { text-decoration: none; }
 .tile__name a::after { content: ''; position: absolute; inset: 0 0 var(--row); border-radius: var(--radius); }
@@ -263,13 +264,41 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
 .tile__name small { margin-left: 5px; font-size: 15px; font-weight: 400; letter-spacing: 0; color: var(--quiet); }
 .tile__specs { padding-top: 5px; font-size: 14px; line-height: 1.45; color: var(--quiet); }
 .tile__specs span { display: block; overflow-wrap: anywhere; text-wrap: pretty; }
-.tile__foot { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 8px; padding-top: 10px; }
+/* Price and buttons share a line on wide tiles and stack on narrow ones. Every tile in a grid has the same width,
+   so they all make the same choice; very long converted prices stack everywhere (see data-prices). */
+.tile { container-type: inline-size; }
+.tile__foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-top: 10px; }
+@container (max-width: 239px) {
+  .tile__foot { flex-direction: column; align-items: start; justify-content: end; gap: 4px; }
+  .tile__foot .buy-menu__button::after { left: 0; transform: none; }
+}
+[data-prices='long'] .tile__foot, [data-prices='very-long'] .tile__foot { flex-direction: column; align-items: start; justify-content: end; gap: 4px; }
 .tile__foot > :first-child { line-height: 34px; white-space: nowrap; }
 .tile__foot strong { font-size: 17px; font-weight: 650; font-variant-numeric: tabular-nums; }
 .tile__foot .compare-button { position: relative; z-index: 1; }
-[data-prices='very-long'] .tile__foot { flex-direction: column; align-items: start; justify-content: end; gap: 2px; }
-@media (max-width: 1180px), (min-width: 1360px) and (max-width: 1480px) { [data-prices='long'] .tile__foot { flex-direction: column; align-items: start; justify-content: end; gap: 2px; } }
-@media (max-width: 680px) { [data-prices='medium'] .tile__foot { flex-direction: column; align-items: start; justify-content: end; gap: 2px; } }
+.tile__actions { position: relative; z-index: 2; display: flex; gap: 6px; }
+.buy-menu { position: relative; }
+.buy-menu__button { position: relative; }
+/* Buy and its placeholder share one width, so Compare lines up across every tile. */
+/* On tiles, Compare is the quieter action: no border until hovered or picked, so Buy leads. */
+.tile__foot .compare-button:not(.is-on) { border-color: transparent; background: none; color: var(--quiet); }
+.tile__foot .compare-button:not(.is-on):hover { border-color: var(--ledge); color: var(--ink); }
+.buy-menu__button { display: inline-flex; align-items: center; justify-content: center; width: 36px; min-height: 34px; padding: 0; border: 1px solid var(--ledge); border-radius: var(--radius); background: var(--page); color: var(--ink); cursor: pointer; }
+.buy-menu__button:hover:not([aria-disabled]), .buy-menu__button[aria-expanded='true'] { border-color: var(--ink); }
+.buy-menu__button[aria-disabled] { color: var(--ledge); border-style: dashed; cursor: default; }
+/* A small label above the bag on hover or keyboard focus (and on tap, which focuses it), hidden while the menu is open.
+   aria-disabled rather than disabled, so the empty bag can still show why it does nothing. */
+.buy-menu__button::after { content: attr(data-tip); position: absolute; left: 50%; bottom: calc(100% + 6px); z-index: 21; padding: 4px 8px; border-radius: 6px; background: var(--ink); color: var(--on-ink); font-size: 12px; font-weight: 500; line-height: 1.3; white-space: nowrap; transform: translateX(-50%); opacity: 0; pointer-events: none; transition: opacity 0.12s 0.15s; }
+.buy-menu__button:is(:hover, :focus-visible)::after, .buy-menu__button[aria-disabled]:focus::after { opacity: 1; }
+.buy-menu__button[aria-expanded='true']::after { display: none; }
+.buy-menu__panel { position: absolute; left: 0; bottom: calc(100% + 6px); z-index: 20; width: max-content; min-width: 190px; max-width: 260px; padding: 8px; border: 1px solid var(--ledge); border-radius: var(--radius); background: var(--page); box-shadow: 0 10px 28px rgb(0 0 0 / 0.16); }
+.buy-menu__panel--right { left: auto; right: 0; }
+.buy-menu__panel ul { display: grid; gap: 2px; }
+.buy-menu__panel a { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 7px 8px; border-radius: 6px; color: var(--ink); font-weight: 500; text-decoration: none; }
+.buy-menu__panel a:hover { background: var(--blue-soft); }
+.buy-menu__label { display: flex; align-items: center; gap: 6px; margin: 8px 8px 2px; padding-top: 8px; border-top: 1px solid var(--line); font-size: 13px; color: var(--quiet); }
+.buy-menu__panel .buy-menu__label + ul a { color: var(--blue); font-size: 14px; }
+.buy-menu__note { margin: 4px 8px 2px; font-size: 12px; color: var(--quiet); }
 
 /* Table */
 .table-view { padding: 16px var(--edge) 40px; }
@@ -350,6 +379,16 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
 .links { display: flex; flex-direction: column; align-items: start; gap: 6px; }
 .links a, .source a { display: inline-flex; align-items: center; gap: 6px; color: var(--blue); text-underline-offset: 3px; }
 .links + p { margin-top: 10px; font-size: 15px; }
+.shops__main { display: flex; flex-wrap: wrap; gap: 8px; }
+.shops__affiliate { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; margin-top: 12px; font-size: 15px; color: var(--quiet); }
+.shops__affiliate a { display: inline-flex; align-items: center; gap: 4px; color: var(--blue); text-underline-offset: 3px; }
+.shops__affiliate > span { display: inline-flex; align-items: center; gap: 6px; }
+.shops__tag { padding: 0 6px; border: 1px solid var(--ledge); border-radius: 999px; font-size: 12px; line-height: 18px; color: var(--quiet); }
+.shops__disclosure { margin-top: 6px; font-size: 13px; color: var(--quiet); }
+.shops--compact .shops__main { flex-direction: column; align-items: start; gap: 6px; }
+.shops--compact .shops__main a { display: inline-flex; align-items: center; gap: 6px; color: var(--blue); text-underline-offset: 3px; }
+.player__shops { margin-top: 22px; }
+.player__shops h2 { margin-bottom: 10px; font-size: 15px; font-weight: 600; }
 .source { overflow-wrap: anywhere; }
 .source > p { margin-bottom: 8px; }
 .source__title { display: flex; gap: 8px; font-weight: 600; }
@@ -587,6 +626,7 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
   .tile__foot { gap: 4px; }
   .tile__foot > :first-child { line-height: 40px; }
   .tile__foot .compare-button { min-height: 40px; padding: 0 9px 0 6px; gap: 3px; }
+  .tile__foot .buy-menu__button { min-height: 40px; width: 40px; }
   .neighbours__keys { display: none; }
   .dock { gap: 6px 12px; }
   .dock ul { flex-wrap: nowrap; gap: 8px; width: 100%; }
@@ -603,6 +643,9 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
   .compare__photo { width: 34px; height: 42px; }
   .tile__foot .compare-button { padding: 0 9px; }
   .tile__foot .compare-button svg { display: none; }
+  .tile__actions { gap: 4px; }
+  .tile__foot .compare-button:not(.is-on) { padding: 0 4px; }
+  .tile__foot .compare-button:not(.is-on) svg { display: inline; }
 }
 /* Two columns get too tight here, so each player becomes a row: photo beside its details. */
 @media (max-width: 359px) {

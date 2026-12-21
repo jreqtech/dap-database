@@ -68,6 +68,26 @@ Label|URL; Label|URL
 
 Do not use buy links as spec sources.
 
+### Affiliate Links
+
+Keep store URLs plain in the CSV. Affiliate codes live in `src/data/affiliates.json`, one entry per program with the store's host names and the query parameters to add. `npm run generate:data` adds the code to every matching buy link and marks it as an affiliate link.
+
+The site shows regular shops (the official store and non-affiliate retailers) as buttons, and affiliate shops after them as smaller text links labeled "Affiliate", with a disclosure line. Affiliate links use `rel="sponsored"`.
+
+To change or add a code, edit `src/data/affiliates.json` and regenerate the data. HiFiGo uses Refersion (`rfsn` parameter). Linsoul uses UpPromote (`sca_ref` parameter). Amazon US uses Amazon Associates (`tag` parameter); a program's `disclosure` sentence (Amazon requires one) is shown next to its links. Only amazon.com links get the tag; other Amazon regions need their own Associates IDs.
+
+### Shop Link Check
+
+`npm run shops:links -- --store <hifigo|linsoul|bloom|moon>` reads that shop's whole Shopify catalog, skips accessories, amp cards, used and open-box listings, matches products to players by brand and the longest model name, and checks that shop's links already in the CSV. It writes `tmp/<store>-links-report.md` with:
+
+- new links it is confident about (in stock, one listing, one database row),
+- possible matches to check by hand (a longer model name such as "Pro II" follows, several listings fit, the model has more than one row, or the listing is sold out),
+- existing links that are gone or sold out.
+
+It changes nothing unless you pass `--write`, which adds only the confident matches to `buy_links` (replacing a dead link to the same shop), or `--prune`, which removes that shop's links that return 404. Review the diff, then run `npm run generate:data`. `npm run affiliates:hifigo` is a shortcut for the HiFiGo check.
+
+The Shop Link Check workflow runs this for every shop each Monday and keeps one open issue per shop, labeled `affiliate-links`, up to date. It never edits the database.
+
 ## Optional Player Features
 
 `Player Features` is a sparse optional field for player-specific software capabilities, especially on non-Android or proprietary-OS DAPs.

@@ -11,6 +11,7 @@ import PriceText from './PriceText.vue';
 import PlayerPicker from './PlayerPicker.vue';
 import ProductPhoto from './ProductPhoto.vue';
 import ScaleDrawing from './ScaleDrawing.vue';
+import ShopLinks from './ShopLinks.vue';
 import SourceNote from './SourceNote.vue';
 import SpecText from './SpecText.vue';
 
@@ -186,10 +187,7 @@ watch([view, compareIds], async () => {
             </template>
             <template v-if="dap.officialStoreUrl || dap.buyLinks.length">
               <h4>Where to buy</h4>
-              <ul class="links">
-                <li v-if="dap.officialStoreUrl"><a :href="dap.officialStoreUrl" target="_blank" :rel="rel">Official store<ExternalLink :size="14" aria-hidden="true" /></a></li>
-                <li v-for="link in dap.buyLinks" :key="link.url"><a :href="link.url" target="_blank" :rel="rel">{{ link.label }}<ExternalLink :size="14" aria-hidden="true" /></a></li>
-              </ul>
+              <ShopLinks :dap="dap" compact />
             </template>
           </article>
         </div>

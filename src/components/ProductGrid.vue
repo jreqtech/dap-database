@@ -1,20 +1,16 @@
 <script setup lang="ts">
 import { computed } from 'vue';
-import type { Dap } from '@app/types/dap';
 import { hasValue } from '@app/utils/formatters';
 import { getStatusBadgeMeta } from '@app/utils/dapDisplay';
 import { dapDetailHash } from '@app/utils/slugs';
-import { outputsShort, readSpec } from '../specs';
+import { outputsShort } from '../specs';
 import { price } from '../money';
 import { compareIds, shelves, visible } from '../store';
+import BuyMenu from './BuyMenu.vue';
 import CompareButton from './CompareButton.vue';
 import PriceText from './PriceText.vue';
 import ProductPhoto from './ProductPhoto.vue';
 
-const dacOf = (dap: Dap) => {
-  const value = readSpec('dac', dap);
-  return value.state === 'missing' ? 'DAC not listed' : value.text;
-};
 /* Converted prices can be too long to sit beside the button. Every tile then stacks the two, so rows still line up. */
 const priceWidth = computed(() => {
   const converted = visible.value.map((dap) => price(dap.msrpUsd)).filter((item) => item.approximate);
@@ -37,12 +33,11 @@ const priceWidth = computed(() => {
           <p class="tile__top"><span>{{ dap.brand }}</span><span>{{ hasValue(dap.releaseYear) ? dap.releaseYear : '' }}</span></p>
           <h3 class="tile__name"><a :href="dapDetailHash(dap)" :data-dap="dap.id"><span class="sr-only">{{ dap.brand }} </span>{{ dap.model }}<small v-if="dap.variant"> {{ dap.variant }}</small></a></h3>
           <p class="tile__specs">
-            <span>{{ dacOf(dap) }}</span>
             <span>{{ outputsShort(dap).text }}</span>
           </p>
           <div class="tile__foot">
             <strong v-if="hasValue(dap.msrpUsd)"><PriceText :msrp="dap.msrpUsd" /></strong><span v-else class="quiet">No price</span>
-            <CompareButton :dap="dap" />
+            <span class="tile__actions"><BuyMenu :dap="dap" /><CompareButton :dap="dap" /></span>
           </div>
         </li>
       </ul>

@@ -3,6 +3,7 @@ import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { BuyLink, Dap, MixedSpecValue } from '../src/types/dap';
 import { parsePlayerFeatures } from '../src/utils/playerFeatures';
+import { withAffiliate } from '../src/utils/affiliates';
 
 const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const csvPath = resolve(projectRoot, 'src/data/daps.csv');
@@ -255,7 +256,7 @@ function toDap(row: Record<string, string>): Dap {
     storageExpansionMax: row['Storage Expansion Max'] ?? '',
     officialUrl: isOfficialSource(sourceUrl, verificationStatus) ? sourceUrl : '',
     officialStoreUrl: isValidHttpUrl(row.official_store_url ?? '') ? row.official_store_url : '',
-    buyLinks: parseBuyLinks(row.buy_links ?? ''),
+    buyLinks: parseBuyLinks(row.buy_links ?? '').map((link) => withAffiliate(link)),
     lastUpdated: row.last_updated ?? '',
     lastUpdatedCommit: row.last_updated_commit ?? '',
     buyNotes: row.buy_notes ?? '',

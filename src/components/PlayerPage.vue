@@ -12,6 +12,7 @@ import CompareButton from './CompareButton.vue';
 import Ports from './Ports.vue';
 import PriceText from './PriceText.vue';
 import ScaleDrawing from './ScaleDrawing.vue';
+import ShopLinks from './ShopLinks.vue';
 import ProductPhoto from './ProductPhoto.vue';
 import SourceNote from './SourceNote.vue';
 import SpecList from './SpecList.vue';
@@ -31,7 +32,7 @@ const neighbours = computed(() => {
 
 const hasExtras = computed(() => {
   const item = dap.value;
-  return Boolean(item && (item.playerFeatures.length || item.reviewLinks.length || item.officialStoreUrl || item.buyLinks.length || item.buyNotes.trim()));
+  return Boolean(item && (item.playerFeatures.length || item.reviewLinks.length || item.buyNotes.trim()));
 });
 // Links that change the address would be read as routes, so these scroll instead.
 function jump(id: string) {
@@ -78,6 +79,10 @@ onBeforeUnmount(() => window.removeEventListener('keydown', keys));
           <CompareButton :dap="dap" />
           <a v-if="dap.sourceUrl" class="button" :href="dap.sourceUrl" target="_blank" :rel="rel">Spec source<ExternalLink :size="15" aria-hidden="true" /></a>
         </div>
+        <section v-if="dap.officialStoreUrl || dap.buyLinks.length" class="player__shops">
+          <h2>Where to buy</h2>
+          <ShopLinks :dap="dap" />
+        </section>
       </div>
     </div>
 
@@ -110,13 +115,9 @@ onBeforeUnmount(() => window.removeEventListener('keydown', keys));
               <li v-for="link in dap.reviewLinks" :key="link.url"><a :href="link.url" target="_blank" :rel="rel">{{ link.label }}<ExternalLink :size="14" aria-hidden="true" /></a></li>
             </ul>
           </section>
-          <section v-if="dap.officialStoreUrl || dap.buyLinks.length || dap.buyNotes.trim()">
-            <h2>Where to buy</h2>
-            <ul class="links">
-              <li v-if="dap.officialStoreUrl"><a :href="dap.officialStoreUrl" target="_blank" :rel="rel">Official store<ExternalLink :size="14" aria-hidden="true" /></a></li>
-              <li v-for="link in dap.buyLinks" :key="link.url"><a :href="link.url" target="_blank" :rel="rel">{{ link.label }}<ExternalLink :size="14" aria-hidden="true" /></a></li>
-            </ul>
-            <p v-if="dap.buyNotes" class="quiet">{{ dap.buyNotes }}</p>
+          <section v-if="dap.buyNotes.trim()">
+            <h2>Shop notes</h2>
+            <p class="quiet">{{ dap.buyNotes }}</p>
           </section>
         </div>
       </div>
