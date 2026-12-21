@@ -37,6 +37,8 @@ Reviews may be used for further reading and subjective impressions. Review links
 
 Buy links are optional official or retailer links for purchasing. These are not used as spec verification sources.
 
+Some buy links are affiliate links. They are labeled on the site, shown after regular shop links, and may earn JReqTech a commission. Affiliate status never affects which specs, sources, or reviews are listed.
+
 Spec source links, review links, and buying links are intentionally kept separate.
 
 ## Review Credits

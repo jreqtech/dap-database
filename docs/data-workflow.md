@@ -68,6 +68,26 @@ Label|URL; Label|URL
 
 Do not use buy links as spec sources.
 
+### Affiliate Links
+
+Keep store URLs plain in the CSV. Affiliate codes live in `src/data/affiliates.json`, one entry per program with the store's host names and the query parameters to add. `npm run generate:data` adds the code to every matching buy link and marks it as an affiliate link.
+
+The site shows regular shops (the official store and non-affiliate retailers) as buttons, and affiliate shops after them as smaller text links labeled "Affiliate", with a disclosure line. Affiliate links use `rel="sponsored"`.
+
+To change or add a code, edit `src/data/affiliates.json` and regenerate the data. HiFiGo uses Refersion, whose code is the `rfsn` parameter.
+
+### HiFiGo Link Check
+
+`npm run affiliates:hifigo` reads HiFiGo's portable player collection (a Shopify catalog), matches products to players by brand and model, and checks the HiFiGo links already in the CSV. It writes `tmp/hifigo-links-report.md` with:
+
+- new links it is confident about,
+- possible matches to check by hand (a longer model name such as "Pro II" follows, several listings fit, or the model has more than one row),
+- existing links that are gone or sold out.
+
+It changes nothing unless you pass `--write`, which adds only the confident matches to `buy_links`. Review the diff, then run `npm run generate:data`.
+
+The HiFiGo Link Check workflow runs this report every Monday and keeps one open issue labeled `affiliate-links` up to date. It never edits the database.
+
 ## Optional Player Features
 
 `Player Features` is a sparse optional field for player-specific software capabilities, especially on non-Android or proprietary-OS DAPs.

@@ -1,0 +1,10 @@
+{
+  "programs": [
+    {
+      "store": "HiFiGo",
+      "network": "Refersion",
+      "hosts": ["hifigo.com"],
+      "params": { "rfsn": "8393475.dcd124" }
+    }
+  ]
+}

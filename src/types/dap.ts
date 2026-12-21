@@ -25,6 +25,8 @@ export interface DapImage {
 export interface BuyLink {
   label: string;
   url: string;
+  /** Set when the link carries an affiliate code (see src/data/affiliates.json). */
+  affiliate?: boolean;
 }
 
 export type ReviewLink = BuyLink;
