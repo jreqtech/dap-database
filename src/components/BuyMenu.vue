@@ -1,11 +1,11 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, onMounted, ref } from 'vue';
-import { ChevronDown, ExternalLink } from 'lucide-vue-next';
+import { ExternalLink, ShoppingBag } from 'lucide-vue-next';
 import type { Dap } from '@app/types/dap';
 import { dapDisplayName } from '@app/utils/dapSpecs';
 import { shopRel, splitShopLinks } from '@app/utils/affiliates';
 
-/** A small Buy button for catalog tiles. Opens the player's shops: plain links first, affiliate links after, labeled. */
+/** A shopping-bag button for catalog tiles (a bag, not a cart: nothing is added to a cart here). Disabled when no shop is listed. Opens the player's shops: plain links first, affiliate links after, labeled. */
 const props = defineProps<{ dap: Dap }>();
 const links = computed(() => splitShopLinks(props.dap.officialStoreUrl, props.dap.buyLinks));
 const open = ref(false);
@@ -30,9 +30,17 @@ onBeforeUnmount(() => { document.removeEventListener('click', outside); document
 </script>
 
 <template>
-  <div v-if="links.regular.length" ref="root" class="buy-menu">
-    <button type="button" class="buy-menu__button" :aria-expanded="open" :aria-label="`Where to buy ${dapDisplayName(dap)}`" @click="toggle">
-      Buy<ChevronDown :size="14" aria-hidden="true" />
+  <div ref="root" class="buy-menu">
+    <button
+      type="button"
+      class="buy-menu__button"
+      :disabled="!links.regular.length"
+      :aria-expanded="links.regular.length ? open : undefined"
+      :aria-label="links.regular.length ? `Where to buy ${dapDisplayName(dap)}` : `No shops listed for ${dapDisplayName(dap)}`"
+      :title="links.regular.length ? 'Where to buy' : 'No shops listed yet'"
+      @click="toggle"
+    >
+      <ShoppingBag :size="16" aria-hidden="true" />
     </button>
     <div v-if="open" class="buy-menu__panel" :class="{ 'buy-menu__panel--right': alignRight }">
       <ul>
@@ -47,6 +55,4 @@ onBeforeUnmount(() => { document.removeEventListener('click', outside); document
       </template>
     </div>
   </div>
-  <!-- Holds Buy's place so Compare sits in the same spot on every tile. -->
-  <span v-else class="buy-menu__none">No shops</span>
 </template>

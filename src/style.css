@@ -264,22 +264,24 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
 .tile__name small { margin-left: 5px; font-size: 15px; font-weight: 400; letter-spacing: 0; color: var(--quiet); }
 .tile__specs { padding-top: 5px; font-size: 14px; line-height: 1.45; color: var(--quiet); }
 .tile__specs span { display: block; overflow-wrap: anywhere; text-wrap: pretty; }
-/* Price on its own line, buttons under it, on every tile, so long prices never push the buttons around. */
-.tile__foot { display: flex; flex-direction: column; align-items: start; justify-content: end; gap: 4px; padding-top: 10px; }
+/* Price and buttons share a line on wide tiles and stack on narrow ones. Every tile in a grid has the same width,
+   so they all make the same choice; very long converted prices stack everywhere (see data-prices). */
+.tile { container-type: inline-size; }
+.tile__foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-top: 10px; }
+@container (max-width: 239px) { .tile__foot { flex-direction: column; align-items: start; justify-content: end; gap: 4px; } }
+[data-prices='long'] .tile__foot, [data-prices='very-long'] .tile__foot { flex-direction: column; align-items: start; justify-content: end; gap: 4px; }
 .tile__foot > :first-child { line-height: 34px; white-space: nowrap; }
 .tile__foot strong { font-size: 17px; font-weight: 650; font-variant-numeric: tabular-nums; }
 .tile__foot .compare-button { position: relative; z-index: 1; }
 .tile__actions { position: relative; z-index: 2; display: flex; gap: 6px; }
 .buy-menu { position: relative; }
-.buy-menu__none { display: inline-flex; align-items: center; justify-content: center; min-height: 34px; font-size: 13px; color: var(--quiet); white-space: nowrap; }
 /* Buy and its placeholder share one width, so Compare lines up across every tile. */
-.tile__actions > .buy-menu, .tile__actions > .buy-menu__none { flex: none; width: 68px; }
-.tile__actions .buy-menu__button { width: 100%; justify-content: center; }
 /* On tiles, Compare is the quieter action: no border until hovered or picked, so Buy leads. */
 .tile__foot .compare-button:not(.is-on) { border-color: transparent; background: none; color: var(--quiet); }
 .tile__foot .compare-button:not(.is-on):hover { border-color: var(--ledge); color: var(--ink); }
-.buy-menu__button { display: inline-flex; align-items: center; gap: 4px; min-height: 34px; padding: 0 10px 0 12px; border: 1px solid var(--ledge); border-radius: var(--radius); background: var(--page); color: var(--ink); font-size: 14px; font-weight: 500; cursor: pointer; }
-.buy-menu__button:hover, .buy-menu__button[aria-expanded='true'] { border-color: var(--ink); }
+.buy-menu__button { display: inline-flex; align-items: center; justify-content: center; width: 36px; min-height: 34px; padding: 0; border: 1px solid var(--ledge); border-radius: var(--radius); background: var(--page); color: var(--ink); cursor: pointer; }
+.buy-menu__button:hover:not(:disabled), .buy-menu__button[aria-expanded='true'] { border-color: var(--ink); }
+.buy-menu__button:disabled { color: var(--ledge); border-style: dashed; cursor: not-allowed; }
 .buy-menu__panel { position: absolute; left: 0; bottom: calc(100% + 6px); z-index: 20; width: max-content; min-width: 190px; max-width: 260px; padding: 8px; border: 1px solid var(--ledge); border-radius: var(--radius); background: var(--page); box-shadow: 0 10px 28px rgb(0 0 0 / 0.16); }
 .buy-menu__panel--right { left: auto; right: 0; }
 .buy-menu__panel ul { display: grid; gap: 2px; }
@@ -615,7 +617,7 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
   .tile__foot { gap: 4px; }
   .tile__foot > :first-child { line-height: 40px; }
   .tile__foot .compare-button { min-height: 40px; padding: 0 9px 0 6px; gap: 3px; }
-  .tile__foot .buy-menu__button, .tile__foot .buy-menu__none { min-height: 40px; }
+  .tile__foot .buy-menu__button { min-height: 40px; width: 40px; }
   .neighbours__keys { display: none; }
   .dock { gap: 6px 12px; }
   .dock ul { flex-wrap: nowrap; gap: 8px; width: 100%; }
@@ -635,8 +637,6 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
   .tile__actions { gap: 4px; }
   .tile__foot .compare-button:not(.is-on) { padding: 0 4px; }
   .tile__foot .compare-button:not(.is-on) svg { display: inline; }
-  .tile__actions > .buy-menu, .tile__actions > .buy-menu__none { width: 60px; }
-  .buy-menu__button { padding: 0 6px 0 8px; }
 }
 /* Two columns get too tight here, so each player becomes a row: photo beside its details. */
 @media (max-width: 359px) {
