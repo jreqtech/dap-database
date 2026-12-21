@@ -1,0 +1,31 @@
+<script setup lang="ts">
+import { computed } from 'vue';
+import { CircleAlert, CircleCheck, ExternalLink, FileText } from 'lucide-vue-next';
+import type { Dap } from '@app/types/dap';
+import { siteName, sourceInfo } from '../specs';
+
+/** Where a player's specs came from, in plain words, with the original status, link and notes kept as recorded. */
+const props = defineProps<{ dap: Dap }>();
+const info = computed(() => sourceInfo(props.dap));
+const url = computed(() => props.dap.officialUrl || props.dap.sourceUrl);
+const notes = computed(() => props.dap.notes.split(' | ').map((note) => note.trim()).filter(Boolean));
+const changed = computed(() => {
+  const date = new Date(props.dap.lastUpdated);
+  return Number.isNaN(date.getTime()) ? '' : date.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' });
+});
+</script>
+
+<template>
+  <div class="source" :class="`source--${info.level}`">
+    <p class="source__title">
+      <CircleCheck v-if="info.level === 'official'" :size="18" aria-hidden="true" /><CircleAlert v-else-if="info.level === 'partial'" :size="18" aria-hidden="true" /><FileText v-else :size="18" aria-hidden="true" />{{ info.title }}
+    </p>
+    <p>{{ info.detail }}</p>
+    <p v-if="url"><a :href="url" target="_blank" rel="noopener noreferrer nofollow">Source: {{ siteName(url) }}<ExternalLink :size="14" aria-hidden="true" /></a></p>
+    <p class="source__record">Status on record: {{ dap.verificationStatus || 'none' }}<template v-if="changed">. Entry last changed {{ changed }}.</template></p>
+    <details v-if="notes.length">
+      <summary>Research notes</summary>
+      <p v-for="(note, index) in notes" :key="index">{{ note }}</p>
+    </details>
+  </div>
+</template>

@@ -4114,15 +4114,22 @@
     "has635mm": false,
     "sePowerMw": 280,
     "balPowerMw": 780,
-    "bluetooth": false,
-    "wifi": false,
+    "bluetooth": true,
+    "wifi": true,
     "cellular": false,
     "has4g": false,
     "has5g": false,
     "bluetoothVersion": "5.0",
-    "bluetoothCodecs": [],
-    "usbDac": false,
-    "lineOut": false,
+    "bluetoothCodecs": [
+      "UAT",
+      "LDAC",
+      "aptX HD",
+      "aptX",
+      "AAC",
+      "SBC"
+    ],
+    "usbDac": true,
+    "lineOut": true,
     "coaxOut": true,
     "opticalOut": false,
     "balancedOutputType": "4.4mm",
@@ -4142,7 +4149,7 @@
     "usbPort": "USB-C",
     "batteryLifeHours": "12",
     "storageExpansionMax": "2TB",
-    "officialUrl": "https://store.hiby.com/products/hiby-rs8",
+    "officialUrl": "https://store.hiby.com/blogs/press/flagship-player-rs8-official-launch",
     "officialStoreUrl": "https://store.hiby.com/products/hiby-rs8",
     "buyLinks": [
       {
@@ -4150,7 +4157,7 @@
         "url": "https://store.hiby.com/products/hiby-rs8"
       }
     ],
-    "lastUpdated": "2026-07-22T13:19:17.394Z",
+    "lastUpdated": "2026-12-21T07:36:48.000Z",
     "lastUpdatedCommit": "",
     "buyNotes": "Official HiBy store product page added.",
     "reviewLinks": [
@@ -4168,10 +4175,10 @@
       }
     ],
     "reviewNotes": "Removed HiBy official specs page from review_links because it is not a review.",
-    "sourceUrl": "https://store.hiby.com/products/hiby-rs8",
+    "sourceUrl": "https://store.hiby.com/blogs/press/flagship-player-rs8-official-launch",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: HiBy product page confirms $3299 price, Snapdragon 665, Android 12, second-generation Darwin R2R architecture, Class A amplification, 8GB RAM, 256GB storage, microSD up to 2TB, 5.5in 1080p display, PCM 32-bit/1536kHz, DSD1024, MQA 16x unfolding, 8h playback through 4.4mm balanced, 584g weight, 143 x 82 x 22 mm dimensions, Gray finish, USB-C, and an included USB-C-to-RCA coaxial cable supporting coaxial output. | Battery runtime detail from prior data: 8h through 4.4mm balanced. | Official page lists 12h through 3.5mm SE and 8h through 4.4mm balanced; structured Battery Life Hours uses the longer official playback figure. Official RS8 audio table lists 3.5mm PO maximum output power as 280mW and 4.4mm PO maximum output power as 780mW into 32Ω; the same values are listed for Class AB and Class A modes.",
+    "notes": "Verified - Official: HiBy product page confirms $3299 price, Snapdragon 665, Android 12, second-generation Darwin R2R architecture, Class A amplification, 8GB RAM, 256GB storage, microSD up to 2TB, 5.5in 1080p display, PCM 32-bit/1536kHz, DSD1024, MQA 16x unfolding, 8h playback through 4.4mm balanced, 584g weight, 143 x 82 x 22 mm dimensions, Gray finish, USB-C, and an included USB-C-to-RCA coaxial cable supporting coaxial output. | Battery runtime detail from prior data: 8h through 4.4mm balanced. | Official page lists 12h through 3.5mm SE and 8h through 4.4mm balanced; structured Battery Life Hours uses the longer official playback figure. Official RS8 audio table lists 3.5mm PO maximum output power as 280mW and 4.4mm PO maximum output power as 780mW into 32Ω; the same values are listed for Class AB and Class A modes. | Connectivity: HiBy launch announcement (https://store.hiby.com/blogs/press/flagship-player-rs8-official-launch) lists 2.4GHz / 5GHz dual-band Wi-Fi, Bluetooth 5.0 with UAT / LDAC / aptX / aptX HD / AAC / SBC, and dedicated 3.5mm and 4.4mm line outputs. HiBy specifications page (https://store.hiby.com/pages/hiby-rs8-specifications) also lists dual-band Wi-Fi and Bluetooth 5.0. HiBy RS8 user guide (https://guide.hiby.com/en/docs/products/audio_player/hiby_rs8/guide) documents USB DAC mode.",
     "colors": [
       "Gray"
     ],

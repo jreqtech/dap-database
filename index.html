@@ -4,6 +4,23 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#3d7898" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..700&display=swap" />
+    <script>
+      // Apply the saved choice before the Vue app renders.
+      (function () {
+        var choice;
+        try { choice = JSON.parse(localStorage.getItem('dap-database:theme')); } catch (error) { choice = null; }
+        var dark = choice === 'dark' || (choice !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+        if (dark) document.querySelector('meta[name="theme-color"]').content = '#15171b';
+      })();
+    </script>
+    <style>
+      html { background: #f3f2ed; color-scheme: light; }
+      html[data-theme='dark'] { background: #15171b; color-scheme: dark; }
+    </style>
     <meta
       name="description"
       content="A searchable database of digital audio players with specs, source links, verification status, and filters."

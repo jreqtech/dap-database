@@ -1,0 +1,92 @@
+/* New look for the app's existing audit component (SpreadsheetView) and its raw record panel. */
+.audit .sheet-page { display: flex; flex-direction: column; padding: 22px var(--edge) 28px; }
+.audit .sheet-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 14px 30px; }
+.audit .sheet-back-link { display: none; }
+.audit .sheet-header h1 { font-size: 27px; }
+.audit .sheet-header p { margin-top: 6px; color: var(--quiet); }
+.audit .sheet-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.audit .sheet-search { position: relative; display: flex; align-items: center; }
+.audit .sheet-search svg { position: absolute; left: 11px; color: var(--quiet); }
+.audit .sheet-search input { width: 250px; max-width: 100%; height: 38px; padding: 0 10px 0 34px; border: 1px solid var(--ledge); border-radius: var(--radius); background: var(--page); }
+.audit .segmented-control { display: inline-flex; border: 1px solid var(--ledge); border-radius: var(--radius); overflow: clip; background: var(--page); }
+.audit .segmented-button { min-height: 36px; padding: 0 12px; border: 0; background: none; }
+.audit .segmented-button.is-active { background: var(--ink); color: var(--on-ink); }
+.audit .btn { display: inline-flex; align-items: center; gap: 7px; min-height: 38px; padding: 0 12px; border: 1px solid var(--ledge); border-radius: var(--radius); background: var(--page); }
+
+/* Metrics read as one quiet strip. */
+.audit .sheet-metrics { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); margin-top: 18px; border-radius: 7px; background: var(--well); overflow: clip; }
+.audit .sheet-metric-card { display: flex; flex-direction: column; gap: 3px; padding: 14px 16px; border: 0; background: none; color: inherit; text-align: left; opacity: 1; }
+.audit .sheet-metric-card:not(:disabled):hover { background: var(--line); }
+.audit .sheet-metric-card.is-active, .audit .sheet-metric-card.is-active:hover { background: var(--ink); color: var(--on-ink); }
+.audit .sheet-metric-card strong { font-size: 22px; font-weight: 600; line-height: 1.1; overflow-wrap: anywhere; }
+.audit .sheet-metric-card small { font-size: 13px; }
+.audit .sheet-metric-card:focus-visible { outline-offset: -4px; }
+.audit .sheet-metric-card.is-active:focus-visible { outline-color: var(--on-ink); }
+.audit .sheet-coverage-summary { display: flex; flex-wrap: wrap; gap: 4px 24px; margin-top: 14px; font-size: 15px; color: var(--quiet); }
+.audit .sheet-coverage-summary strong { color: var(--ink); }
+.audit .sheet-coverage-context { flex-basis: 100%; }
+.audit .sheet-filter-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 14px 0; }
+.audit .sheet-filter-chip { min-height: 34px; padding: 0 12px; border: 1px solid var(--ledge); border-radius: var(--radius); background: var(--page); }
+.audit .sheet-filter-chip.is-active { background: var(--ink); border-color: var(--ink); color: var(--on-ink); }
+
+/* Sheet */
+.audit .sheet-frame { display: flex; border: 1px solid var(--line); height: max(440px, calc(100vh - 190px)); border-radius: 7px; background: var(--page); overflow: hidden; }
+.audit .sheet-pinned-pane { flex: none; overflow: hidden; box-shadow: 5px 0 12px rgb(23 25 29 / 0.18); z-index: 2; }
+.audit .sheet-scroll-pane { flex: 1; min-width: 0; overflow: auto; }
+/* Room for the horizontal scrollbar, so the last pinned row lines up. */
+.audit .sheet-pinned-pane .sheet-table { margin-bottom: 18px; }
+.audit .sheet-table { border-spacing: 0; font-variant-numeric: tabular-nums; }
+.audit .sheet-table th { position: sticky; top: 0; z-index: 1; height: 42px; padding: 0 12px; background: var(--well); text-align: left; font-weight: 600; white-space: nowrap; }
+.audit .sheet-sort-button { display: inline-flex; align-items: center; gap: 5px; min-height: 34px; padding: 0; border: 0; background: none; font-weight: 600; }
+.audit .sheet-resize-handle { position: absolute; inset: 6px 0 6px auto; width: 9px; border-right: 2px solid var(--ledge); cursor: col-resize; touch-action: none; }
+.audit .sheet-table td { height: 46px; max-width: 300px; padding: 0 12px; border-bottom: 1px solid var(--line); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.audit .sheet-table--compact td { height: 32px; font-size: 14px; }
+.audit .sheet-table td > span, .audit .sheet-table td > a { display: block; overflow: hidden; text-overflow: ellipsis; }
+.audit .sheet-table td:focus-visible { outline-offset: -3px; }
+.audit .sheet-table tr:hover td { background: var(--row-hover); }
+.audit .sheet-model-button { max-width: 100%; padding: 0; border: 0; background: none; color: var(--blue); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; overflow: hidden; text-overflow: ellipsis; }
+.audit .sheet-missing-button { min-width: 32px; min-height: 28px; border: 0; border-radius: 4px; background: var(--blue); color: var(--on-blue); }
+.audit .sheet-table td.is-empty { background: var(--gap); font-weight: 600; }
+.audit .sheet-table .is-undisclosed, .audit .sheet-table .is-none { color: var(--quiet); }
+.audit .sheet-table .is-undisclosed { font-style: italic; }
+.audit .sheet-table td.is-verification { background: var(--blue-soft); }
+.audit .sheet-priority--high { font-weight: 700; }
+.audit .sheet-priority--complete { color: var(--quiet); }
+.audit .sheet-missing-popover { position: fixed; z-index: 40; width: 320px; max-height: 300px; overflow: auto; padding: 14px 16px; border-radius: 7px; background: var(--page); box-shadow: 0 0 0 1px var(--ledge), 0 14px 34px rgb(23 25 29 / 0.3); }
+.audit .sheet-missing-panel__header { display: flex; justify-content: space-between; margin-bottom: 8px; }
+.audit .sheet-missing-panel__header button { width: 34px; height: 34px; border: 0; background: none; font-size: 22px; }
+
+/* Raw record. It is teleported to <body>, and only the audit opens it. */
+.modal-backdrop { position: fixed; inset: 0; z-index: 50; background: var(--backdrop); }
+.details-modal { position: absolute; inset: 0 0 0 auto; width: min(760px, 100%); overflow: auto; background: var(--page); }
+.details-modal__header { position: sticky; top: 0; z-index: 1; display: flex; justify-content: space-between; align-items: center; padding: 16px 24px; background: var(--page); border-bottom: 1px solid var(--line); }
+.details-modal__header .eyebrow { display: none; }
+.details-title-row { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; }
+.details-modal__header h2 { font-size: 26px; }
+.details-modal__header h2 span { margin-right: 6px; }
+.details-modal__header .badge { font-size: 14px; }
+.details-icon-button { display: grid; place-items: center; width: 40px; height: 40px; border: 0; border-radius: var(--radius); background: none; }
+.details-modal__body { padding: 22px 24px 40px; }
+.details-section + .details-section { margin-top: 30px; }
+.details-section h3 { margin-bottom: 10px; font-size: 21px; }
+.raw-source-item { display: grid; grid-template-columns: 170px 1fr; gap: 14px; padding: 7px 0; border-top: 1px solid var(--line); }
+.raw-source-item .spec-label, .raw-fields-table th { color: var(--quiet); font-weight: 400; }
+.raw-source-value, .raw-fields-table td { overflow-wrap: anywhere; user-select: text; }
+.raw-fields-table { width: 100%; border-spacing: 0; table-layout: fixed; }
+.raw-fields-table th, .raw-fields-table td { padding: 8px 14px 8px 0; border-top: 1px solid var(--line); text-align: left; vertical-align: top; }
+.raw-fields-table th { width: 184px; overflow-wrap: anywhere; }
+.raw-field-row--none td { color: var(--quiet); }
+.raw-field-row--empty td { font-weight: 700; }
+
+@media (max-width: 1100px) {
+  .audit .sheet-metrics { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
+  .audit .sheet-metrics { display: flex; overflow-x: auto; }
+  .audit .sheet-metric-card { flex: 0 0 158px; }
+  /* Phones have no room for a fixed pane beside the data, so both halves scroll sideways together. */
+  .audit .sheet-frame { overflow-x: auto; }
+  .audit .sheet-scroll-pane { flex: 0 0 82vw; }
+  .raw-source-item { grid-template-columns: 1fr; gap: 2px; }
+  .raw-fields-table th { width: 120px; }
+}

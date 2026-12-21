@@ -11,5 +11,6 @@
     "strict": true,
     "types": ["node"]
   },
-  "include": ["vite.config.ts", "scripts/**/*.ts", "src/types/**/*.ts", "src/utils/coverage.ts", "src/utils/playerFeatures.ts"]
+  "include": ["vite.config.ts", "scripts/**/*.ts", "src/types/**/*.ts", "src/utils/coverage.ts", "src/utils/playerFeatures.ts"],
+  "exclude": ["scripts/**/*.test.ts"]
 }
