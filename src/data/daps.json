@@ -25752,14 +25752,23 @@
     "balOutputImpedanceOhm": "",
     "displaySize": "5.0in",
     "weight": "345g",
-    "dimensions": "76.8 x 139.8 x 17.5 mm",
+    "dimensions": "77.2 x 139.8 x 17.5 mm",
     "pcmMax": "32-bit/384kHz",
     "dsdMax": "DSD256",
     "mqa": true,
     "streamingServices": [
       "Third-party Android apps"
     ],
-    "playerFeatures": [],
+    "playerFeatures": [
+      {
+        "label": "CUE Sheets",
+        "supported": true
+      },
+      {
+        "label": "Folder Browsing",
+        "supported": true
+      }
+    ],
     "wifiBands": "2.4GHz / 5GHz / 6GHz",
     "usbPort": "USB-C 3.2 Gen 1",
     "batteryLifeHours": "40",
@@ -25775,9 +25784,18 @@
     "sourceUrl": "https://www.sony.jp/walkman/products/NW-ZX900/spec.html",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: Sony Japan's NW-ZX900 specification page confirms Android 16, 64GB storage (about 33GB user-available), microSD/microSDHC/microSDXC support, 5.0in 1920 x 1080 touchscreen, S-Master HX digital amplifier, USB DAC function, 3.5mm stereo mini and 4.4mm balanced headphone outputs, JEITA practical output of 50mW + 50mW single-ended and 250mW + 250mW balanced into 16 ohms in high gain, Wi-Fi 802.11 a/b/g/n/ac/ax on 2.4/5/6GHz, transmit-only Bluetooth 5.4 with SBC/LDAC/aptX/aptX HD/aptX Adaptive/AAC/LC3, USB-C (USB 3.2 Gen1), PCM up to 32-bit/384kHz (WAV/AIFF), DSD up to 11.2896MHz (DSD256), MQA, about 40h MP3 128kbps playback (36h FLAC 192kHz/24-bit; 27h DSD256 balanced), about 345g weight and 76.8 x 139.8 x 17.5 mm dimensions. Aluminium-alloy main chassis with a gold-plated OFC rear chassis. Sony's Oct 15, 2026 US announcement (https://www.prnewswire.com/news-releases/sony-electronics-updates-its-premium-walkman-lineup-including-new-signature-series-walkman-nw-wm1zm3-nw-wm1am3-and-nw-zx900-digital-media-players-302909288.html) opened US preorders at the listed MSRP with no firm ship date, so Status is Upcoming until US shipping is confirmed. All three 2026 Walkmans add a DSD Remastering Engine that converts PCM, including streamed audio, to 11.2MHz DSD. Sony publishes no SoC, RAM or battery mAh for these models, so those fields stay blank. Line Out, Coax Out and Optical Out are not listed in Sony's spec and stay blank.",
+    "notes": "Verified - Official: Sony Japan's NW-ZX900 specification page confirms Android 16, 64GB storage (about 33GB user-available), microSD/microSDHC/microSDXC support, 5.0in 1920 x 1080 touchscreen, S-Master HX digital amplifier, USB DAC function, 3.5mm stereo mini and 4.4mm balanced headphone outputs, JEITA practical output of 50mW + 50mW single-ended and 250mW + 250mW balanced into 16 ohms in high gain, Wi-Fi 802.11 a/b/g/n/ac/ax on 2.4/5/6GHz, transmit-only Bluetooth 5.4 with SBC/LDAC/aptX/aptX HD/aptX Adaptive/AAC/LC3, USB-C (USB 3.2 Gen1), PCM up to 32-bit/384kHz (WAV/AIFF), DSD up to 11.2896MHz (DSD256), MQA, about 40h MP3 128kbps playback (36h FLAC 192kHz/24-bit; 27h DSD256 balanced), about 345g weight and 76.8 x 139.8 x 17.5 mm dimensions. Aluminium-alloy main chassis with a gold-plated OFC rear chassis. Sony's Oct 15, 2026 US announcement (https://www.prnewswire.com/news-releases/sony-electronics-updates-its-premium-walkman-lineup-including-new-signature-series-walkman-nw-wm1zm3-nw-wm1am3-and-nw-zx900-digital-media-players-302909288.html) opened US preorders at the listed MSRP with no firm ship date, so Status is Upcoming until US shipping is confirmed. All three 2026 Walkmans add a DSD Remastering Engine that converts PCM, including streamed audio, to 11.2MHz DSD. Sony publishes no SoC, RAM or battery mAh for these models, so those fields stay blank. Line Out, Coax Out and Optical Out are not listed in Sony's spec and stay blank. | Maintainer-supplied Sony US spec sheet (Dec 21, 2026) matches the Japan spec and lists dimensions as approx. 77.2 x 139.8 x 17.5 mm (maximum width), TFT display with white LED backlight, 10-band equalizer, Vinyl Processor, and music browsing by Folder and Cue sheet.",
     "colors": [],
-    "images": []
+    "images": [
+      {
+        "url": "",
+        "filename": "sony-nw-zx900.webp",
+        "alt": "Sony NW-ZX900 digital audio player",
+        "credit": "Sony",
+        "sourceUrl": "",
+        "type": ""
+      }
+    ]
   },
   {
     "id": "sony-nw-wm1am3",
@@ -25827,14 +25845,23 @@
     "balOutputImpedanceOhm": "",
     "displaySize": "5.5in",
     "weight": "425g",
-    "dimensions": "79.9 x 156.9 x 23.2 mm",
+    "dimensions": "86 x 157.6 x 23.2 mm",
     "pcmMax": "32-bit/384kHz",
     "dsdMax": "DSD256",
     "mqa": true,
     "streamingServices": [
       "Third-party Android apps"
     ],
-    "playerFeatures": [],
+    "playerFeatures": [
+      {
+        "label": "CUE Sheets",
+        "supported": true
+      },
+      {
+        "label": "Folder Browsing",
+        "supported": true
+      }
+    ],
     "wifiBands": "2.4GHz / 5GHz / 6GHz",
     "usbPort": "USB-C 3.2 Gen 1",
     "batteryLifeHours": "35",
@@ -25850,9 +25877,18 @@
     "sourceUrl": "https://www.sony.jp/walkman/products/NW-WM1AM3/spec.html",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: Sony Japan's NW-WM1AM3 specification page confirms Android 16, 128GB storage (about 91GB user-available), microSD/microSDHC/microSDXC support, 5.5in 1920 x 1080 touchscreen, S-Master HX digital amplifier, USB DAC function, 3.5mm stereo mini and 4.4mm balanced headphone outputs, JEITA practical output of 60mW + 60mW single-ended and 250mW + 250mW balanced into 16 ohms in high gain, Wi-Fi 802.11 a/b/g/n/ac/ax on 2.4/5/6GHz, transmit-only Bluetooth 5.4 with SBC/LDAC/aptX/aptX HD/aptX Adaptive/AAC/LC3, USB-C (USB 3.2 Gen1), PCM up to 32-bit/384kHz, DSD up to 11.2896MHz (DSD256), MQA, about 35h MP3 128kbps playback, about 425g weight and 79.9 x 156.9 x 23.2 mm dimensions (86.0 x 157.6 x 23.2 mm maximum). Aluminium-alloy main chassis with a gold-plated OFC rear chassis. Signature Series model. Sony's Oct 15, 2026 US announcement (https://www.prnewswire.com/news-releases/sony-electronics-updates-its-premium-walkman-lineup-including-new-signature-series-walkman-nw-wm1zm3-nw-wm1am3-and-nw-zx900-digital-media-players-302909288.html) opened US preorders at the listed MSRP with no firm ship date, so Status is Upcoming until US shipping is confirmed. All three 2026 Walkmans add a DSD Remastering Engine that converts PCM, including streamed audio, to 11.2MHz DSD. Sony publishes no SoC, RAM or battery mAh for these models, so those fields stay blank. Line Out, Coax Out and Optical Out are not listed in Sony's spec and stay blank.",
+    "notes": "Verified - Official: Sony Japan's NW-WM1AM3 specification page confirms Android 16, 128GB storage (about 91GB user-available), microSD/microSDHC/microSDXC support, 5.5in 1920 x 1080 touchscreen, S-Master HX digital amplifier, USB DAC function, 3.5mm stereo mini and 4.4mm balanced headphone outputs, JEITA practical output of 60mW + 60mW single-ended and 250mW + 250mW balanced into 16 ohms in high gain, Wi-Fi 802.11 a/b/g/n/ac/ax on 2.4/5/6GHz, transmit-only Bluetooth 5.4 with SBC/LDAC/aptX/aptX HD/aptX Adaptive/AAC/LC3, USB-C (USB 3.2 Gen1), PCM up to 32-bit/384kHz, DSD up to 11.2896MHz (DSD256), MQA, about 35h MP3 128kbps playback, about 425g weight and 79.9 x 156.9 x 23.2 mm dimensions (86.0 x 157.6 x 23.2 mm maximum). Aluminium-alloy main chassis with a gold-plated OFC rear chassis. Signature Series model. Sony's Oct 15, 2026 US announcement (https://www.prnewswire.com/news-releases/sony-electronics-updates-its-premium-walkman-lineup-including-new-signature-series-walkman-nw-wm1zm3-nw-wm1am3-and-nw-zx900-digital-media-players-302909288.html) opened US preorders at the listed MSRP with no firm ship date, so Status is Upcoming until US shipping is confirmed. All three 2026 Walkmans add a DSD Remastering Engine that converts PCM, including streamed audio, to 11.2MHz DSD. Sony publishes no SoC, RAM or battery mAh for these models, so those fields stay blank. Line Out, Coax Out and Optical Out are not listed in Sony's spec and stay blank. | Maintainer-supplied Sony US spec sheet (Dec 21, 2026) matches the Japan spec and lists dimensions as approx. 86 x 157.6 x 23.2 mm (maximum outer size), TFT display with white LED backlight, 10-band equalizer, Vinyl Processor, and music browsing by Folder and Cue sheet.",
     "colors": [],
-    "images": []
+    "images": [
+      {
+        "url": "",
+        "filename": "sony-nw-wm1am3.webp",
+        "alt": "Sony NW-WM1AM3 digital audio player",
+        "credit": "Sony",
+        "sourceUrl": "",
+        "type": ""
+      }
+    ]
   },
   {
     "id": "sony-nw-wm1zm3",
@@ -25909,7 +25945,16 @@
     "streamingServices": [
       "Third-party Android apps"
     ],
-    "playerFeatures": [],
+    "playerFeatures": [
+      {
+        "label": "CUE Sheets",
+        "supported": true
+      },
+      {
+        "label": "Folder Browsing",
+        "supported": true
+      }
+    ],
     "wifiBands": "2.4GHz / 5GHz / 6GHz",
     "usbPort": "USB-C 3.2 Gen 1",
     "batteryLifeHours": "35",
@@ -25925,9 +25970,18 @@
     "sourceUrl": "https://www.sony.jp/walkman/products/NW-WM1ZM3/spec.html",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: Sony Japan's NW-WM1ZM3 specification page confirms Android 16, 256GB storage (about 207GB user-available), microSD/microSDHC/microSDXC support, 5.5in 1920 x 1080 touchscreen, S-Master HX digital amplifier, USB DAC function, 3.5mm stereo mini and 4.4mm balanced headphone outputs, JEITA practical output of 60mW + 60mW single-ended and 250mW + 250mW balanced into 16 ohms in high gain, Wi-Fi 802.11 a/b/g/n/ac/ax on 2.4/5/6GHz, transmit-only Bluetooth 5.4 with SBC/LDAC/aptX/aptX HD/aptX Adaptive/AAC/LC3, USB-C (USB 3.2 Gen1), PCM up to 32-bit/384kHz, DSD up to 11.2896MHz (DSD256), MQA, about 35h MP3 128kbps playback, about 670g weight and 79.9 x 156.9 x 23.2 mm dimensions (86.0 x 157.6 x 23.2 mm maximum). Gold-plated 4N OFC main and rear chassis with Kimber Kable internal wiring. Signature Series flagship. Sony's Oct 15, 2026 US announcement (https://www.prnewswire.com/news-releases/sony-electronics-updates-its-premium-walkman-lineup-including-new-signature-series-walkman-nw-wm1zm3-nw-wm1am3-and-nw-zx900-digital-media-players-302909288.html) opened US preorders at the listed MSRP with no firm ship date, so Status is Upcoming until US shipping is confirmed. All three 2026 Walkmans add a DSD Remastering Engine that converts PCM, including streamed audio, to 11.2MHz DSD. Sony publishes no SoC, RAM or battery mAh for these models, so those fields stay blank. Line Out, Coax Out and Optical Out are not listed in Sony's spec and stay blank.",
+    "notes": "Verified - Official: Sony Japan's NW-WM1ZM3 specification page confirms Android 16, 256GB storage (about 207GB user-available), microSD/microSDHC/microSDXC support, 5.5in 1920 x 1080 touchscreen, S-Master HX digital amplifier, USB DAC function, 3.5mm stereo mini and 4.4mm balanced headphone outputs, JEITA practical output of 60mW + 60mW single-ended and 250mW + 250mW balanced into 16 ohms in high gain, Wi-Fi 802.11 a/b/g/n/ac/ax on 2.4/5/6GHz, transmit-only Bluetooth 5.4 with SBC/LDAC/aptX/aptX HD/aptX Adaptive/AAC/LC3, USB-C (USB 3.2 Gen1), PCM up to 32-bit/384kHz, DSD up to 11.2896MHz (DSD256), MQA, about 35h MP3 128kbps playback, about 670g weight and 79.9 x 156.9 x 23.2 mm dimensions (86.0 x 157.6 x 23.2 mm maximum). Gold-plated 4N OFC main and rear chassis with Kimber Kable internal wiring. Signature Series flagship. Sony's Oct 15, 2026 US announcement (https://www.prnewswire.com/news-releases/sony-electronics-updates-its-premium-walkman-lineup-including-new-signature-series-walkman-nw-wm1zm3-nw-wm1am3-and-nw-zx900-digital-media-players-302909288.html) opened US preorders at the listed MSRP with no firm ship date, so Status is Upcoming until US shipping is confirmed. All three 2026 Walkmans add a DSD Remastering Engine that converts PCM, including streamed audio, to 11.2MHz DSD. Sony publishes no SoC, RAM or battery mAh for these models, so those fields stay blank. Line Out, Coax Out and Optical Out are not listed in Sony's spec and stay blank. | Maintainer-supplied Sony US spec sheet (Dec 21, 2026) lists 256GB with about 215GB usable, Android 16, 60mW/250mW JEITA output, Vinyl Processor, and music browsing by Folder and Cue sheet. Its Wi-Fi band (2.4/5GHz), Bluetooth 5.0, 5.0in 720p display, 80.5 x 142.5 x 21.0 mm, 490g and battery figures conflict with Sony Japan's NW-WM1ZM3 page and match an earlier WM1Z-series sheet, so those fields keep the Sony Japan values.",
     "colors": [],
-    "images": []
+    "images": [
+      {
+        "url": "",
+        "filename": "sony-nw-wm1zm3.webp",
+        "alt": "Sony NW-WM1ZM3 digital audio player",
+        "credit": "Sony",
+        "sourceUrl": "",
+        "type": ""
+      }
+    ]
   },
   {
     "id": "astell-and-kern-pd5",
@@ -26018,7 +26072,16 @@
     "colors": [
       "Silver"
     ],
-    "images": []
+    "images": [
+      {
+        "url": "",
+        "filename": "astell-kern-pd5.webp",
+        "alt": "Astell&Kern PD5 digital audio player",
+        "credit": "Astell&Kern",
+        "sourceUrl": "",
+        "type": ""
+      }
+    ]
   },
   {
     "id": "fiio-m25-verita",
