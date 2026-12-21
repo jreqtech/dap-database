@@ -6,8 +6,8 @@ import { appendLink, csvCells, editCsvCells } from './csv-edit';
 /**
  * Finds HiFiGo product pages for players in the database and checks the HiFiGo links already there.
  *
- * HiFiGo runs on Shopify, which publishes its catalog as JSON. The script reads the portable player
- * collection, matches products to database rows by brand and model, and writes a report. With --write
+ * HiFiGo runs on Shopify, which publishes its catalog as JSON. The script reads the whole catalog
+ * (HiFiGo's player collection misses many players), skips accessories, matches products to database rows by brand and model, and writes a report. With --write
  * it adds the confident matches to daps.csv as plain links; the affiliate code is added when the
  * site data is generated (src/data/affiliates.json), so it never has to be typed into the CSV.
  *
@@ -17,7 +17,7 @@ import { appendLink, csvCells, editCsvCells } from './csv-edit';
  */
 
 const STORE = 'https://hifigo.com';
-const COLLECTION = `${STORE}/collections/portable-music-player/products.json`;
+const CATALOG = `${STORE}/products.json`;
 const LABEL = 'HiFiGo';
 const USER_AGENT = 'DAP Database link check (+https://github.com/jreqtech/dap-database)';
 
@@ -52,7 +52,7 @@ export interface LinkCheck {
   state: 'ok' | 'sold-out' | 'missing' | 'error';
 }
 
-const NOT_A_PLAYER = /\b(case|cover|leather|protector|film|tempered|glass|skin|bag|pouch|cable|strap|adapter|dongle|earphones?|iems?|headphones?|tips|stand|dock|charger)\b/;
+const NOT_A_PLAYER = /\b(open box|refurbished|demo|speaker|case|cover|leather|protector|film|tempered|glass|skin|bag|pouch|cable|strap|adapter|dongle|earphones?|iems?|headphones?|tips|stand|dock|charger)\b/;
 // A title word right after the model that makes it a different model, e.g. "M11 Plus" is not "M11".
 const MODEL_SUFFIX = /^(plus|pro|max|mini|ultra|lite|le|ltd|ii|iii|iv|mk\d*|mkii|mkiii|s|se|x|\d+(th)?|gen|edition|special|titanium|ti|cu|ss|al)$/;
 
@@ -93,7 +93,7 @@ function hifigoLinks(row: Row): string[] {
 }
 
 /** Pairs products with database rows. Each product goes to the row with the longest matching model name. */
-export function matchProducts(rows: Row[], products: ShopifyProduct[]): Match[] {
+export function matchProducts(rows: Row[], products: ShopifyProduct[], allRows: Row[] = rows): Match[] {
   const byRow = new Map<number, Match[]>();
 
   for (const product of products) {
@@ -107,7 +107,7 @@ export function matchProducts(rows: Row[], products: ShopifyProduct[]): Match[] 
 
     for (const row of best) {
       const suffix = wordAfter(title, row.model);
-      const sameModel = best.filter((other) => normalize(other.model) === normalize(row.model));
+      const sameModel = allRows.filter((other) => normalize(other.brand) === normalize(row.brand) && normalize(other.model) === normalize(row.model));
       const notes: string[] = [];
       if (suffix && MODEL_SUFFIX.test(suffix)) notes.push(`title continues with "${suffix}", which may be a different model`);
       if (sameModel.length > 1 && !(row.variant && hasPhrase(title, row.variant))) notes.push('the database has more than one row for this model');
@@ -123,9 +123,15 @@ export function matchProducts(rows: Row[], products: ShopifyProduct[]): Match[] 
   });
 }
 
-/** Rows that have no HiFiGo link yet, paired with the products that would fill them. */
-export function newMatches(rows: Row[], products: ShopifyProduct[]): Match[] {
-  return matchProducts(rows.filter((row) => !hifigoLinks(row).length), products);
+/** Rows with no working HiFiGo link (none yet, or every one is gone), paired with the products that would fill them. */
+export function newMatches(rows: Row[], products: ShopifyProduct[], gone: Set<string> = new Set()): Match[] {
+  return matchProducts(rows.filter((row) => hifigoLinks(row).every((url) => gone.has(url))), products, rows);
+}
+
+/** The row's buy links with dead HiFiGo links removed and the new one added. */
+export function replaceHifigoLink(buyLinks: string, url: string, gone: Set<string>): string {
+  const kept = buyLinks.split(';').map((item) => item.trim()).filter((item) => item && !gone.has(item.slice(item.indexOf('|') + 1).trim()));
+  return appendLink(kept.join('; '), LABEL, url);
 }
 
 async function getJson(url: string): Promise<{ status: number; body: unknown }> {
@@ -135,8 +141,8 @@ async function getJson(url: string): Promise<{ status: number; body: unknown }> 
 
 async function fetchCatalog(): Promise<ShopifyProduct[]> {
   const products: ShopifyProduct[] = [];
-  for (let page = 1; page <= 20; page += 1) {
-    const { status, body } = await getJson(`${COLLECTION}?limit=250&page=${page}`);
+  for (let page = 1; page <= 40; page += 1) {
+    const { status, body } = await getJson(`${CATALOG}?limit=250&page=${page}`);
     if (status !== 200) throw new Error(`HiFiGo catalog returned HTTP ${status}`);
     const batch = (body as { products?: ShopifyProduct[] }).products ?? [];
     products.push(...batch);
@@ -179,11 +185,11 @@ export function report(matches: Match[], checks: LinkCheck[], catalogSize: numbe
   const lines = [
     '# HiFiGo link report',
     '',
-    `Read ${catalogSize} products from the HiFiGo player collection and checked ${checks.length} existing HiFiGo links.`,
+    `Read ${catalogSize} products from the HiFiGo catalog and checked ${checks.length} existing HiFiGo links.`,
     '',
-    `## New links${wrote ? ' added to daps.csv' : ' ready to add'} (${confident.length})`,
+    `## New or replacement links${wrote ? ' written to daps.csv' : ' ready to add'} (${confident.length})`,
     '',
-    ...(confident.length ? confident.map((match) => `- ${name(match.row)}: [${match.product.title}](${match.url})`) : ['None.']),
+    ...(confident.length ? confident.map((match) => `- ${name(match.row)}: [${match.product.title}](${match.url})${hifigoLinks(match.row).length ? ' (replaces a dead link)' : ''}`) : ['None.']),
     '',
     `## Possible matches to check by hand (${review.length})`,
     '',
@@ -222,14 +228,15 @@ async function main() {
   const catalog = catalogFile
     ? ((JSON.parse(readFileSync(catalogFile, 'utf8')) as { products: ShopifyProduct[] }).products)
     : await fetchCatalog();
-  const matches = newMatches(rows, catalog);
   const checks = catalogFile ? [] : await checkLinks(rows, catalog);
+  const gone = new Set(checks.filter((check) => check.state === 'missing').map((check) => check.url));
+  const matches = newMatches(rows, catalog, gone);
 
   if (write) {
     const edits = matches.filter((match) => match.confident).map((match) => ({
       row: match.row.index,
       column: column('buy_links'),
-      value: appendLink(match.row.buyLinks, LABEL, match.url),
+      value: replaceHifigoLink(match.row.buyLinks, match.url, gone),
     }));
     writeFileSync(csvPath, editCsvCells(csv, table, edits));
   }

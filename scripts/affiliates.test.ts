@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import { affiliatePrograms, splitShopLinks, withAffiliate, type AffiliateProgram } from '../src/utils/affiliates';
 import { appendLink, csvCells, editCsvCells } from './affiliates/csv-edit';
-import { handleOf, matchProducts, newMatches, type Row, type ShopifyProduct } from './affiliates/hifigo';
+import { handleOf, matchProducts, newMatches, replaceHifigoLink, type Row, type ShopifyProduct } from './affiliates/hifigo';
 
 const programs: AffiliateProgram[] = [{ store: 'HiFiGo', hosts: ['hifigo.com'], params: { rfsn: '123.abc' } }];
 
@@ -67,4 +67,12 @@ test('editing one CSV cell leaves the rest of the file untouched', () => {
   const edited = editCsvCells(small, parsed, [{ row: 1, column: 2, value: appendLink('', 'HiFiGo', 'https://hifigo.com/products/hiby-r4') }]);
   assert.equal(edited, 'Brand,Model,buy_links\nFiiO,M21,"A|https://a.com"\nHiBy,R4,HiFiGo|https://hifigo.com/products/hiby-r4\n');
   assert.equal(appendLink('A|https://a.com', 'B', 'https://b.com'), 'A|https://a.com; B|https://b.com');
+});
+
+test('a dead HiFiGo link is replaced, other shops are kept', () => {
+  const dead = 'https://hifigo.com/products/old-handle';
+  assert.equal(replaceHifigoLink(`Amazon US|https://www.amazon.com/dp/B0; HiFiGo|${dead}`, 'https://hifigo.com/products/new', new Set([dead])), 'Amazon US|https://www.amazon.com/dp/B0; HiFiGo|https://hifigo.com/products/new');
+  const rows = [row(0, 'FiiO', 'M23', { buyLinks: `HiFiGo|${dead}` })];
+  assert.equal(newMatches(rows, [product('FiiO M23 Player', 'fiio-m23-player')]).length, 0, 'a working link is left alone');
+  assert.equal(newMatches(rows, [product('FiiO M23 Player', 'fiio-m23-player')], new Set([dead]))[0]?.confident, true);
 });

@@ -20586,6 +20586,11 @@
       {
         "label": "Linsoul",
         "url": "https://www.linsoul.com/products/xduoo-x5"
+      },
+      {
+        "label": "HiFiGo",
+        "url": "https://hifigo.com/products/xduoo-x5?rfsn=8393475.dcd124",
+        "affiliate": true
       }
     ],
     "lastUpdated": "2026-08-12T11:17:37+08:00",
@@ -21103,6 +21108,11 @@
       {
         "label": "Linsoul",
         "url": "https://www.linsoul.com/products/fiio-m33-r2r"
+      },
+      {
+        "label": "HiFiGo",
+        "url": "https://hifigo.com/products/fiio-m33-r2r?rfsn=8393475.dcd124",
+        "affiliate": true
       }
     ],
     "lastUpdated": "2026-07-20T09:40:18.367Z",
@@ -25732,7 +25742,13 @@
     "storageExpansionMax": "4TB total across 2 slots",
     "officialUrl": "https://store.hiby.com/products/hiby-rs2-ii",
     "officialStoreUrl": "https://store.hiby.com/products/hiby-rs2-ii",
-    "buyLinks": [],
+    "buyLinks": [
+      {
+        "label": "HiFiGo",
+        "url": "https://hifigo.com/products/hiby-rs2-ii-r2r?rfsn=8393475.dcd124",
+        "affiliate": true
+      }
+    ],
     "lastUpdated": "2026-10-21T11:21:59+08:00",
     "lastUpdatedCommit": "",
     "buyNotes": "",
