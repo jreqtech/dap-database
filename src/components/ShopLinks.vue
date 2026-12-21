@@ -23,7 +23,7 @@ const links = computed(() => splitShopLinks(props.dap.officialStoreUrl, props.da
           <a :href="link.url" target="_blank" :rel="shopRel(link)">{{ link.label }}<ExternalLink :size="13" aria-hidden="true" /></a><span class="shops__tag">Affiliate link</span><span v-if="index < links.affiliate.length - 1">,</span>
         </template>
       </p>
-      <p class="shops__disclosure">Buying through an affiliate link may earn JReqTech a small commission at no extra cost to you. It helps keep the database free.</p>
+      <p class="shops__disclosure">Only links marked Affiliate link earn JReqTech a commission, at no extra cost to you. All other shop links are plain.</p>
     </template>
   </div>
 </template>
