@@ -1,21 +1,31 @@
 <script setup lang="ts">
+import { computed } from 'vue';
 import type { Dap } from '@app/types/dap';
-import { formatCompactPrice, hasValue } from '@app/utils/formatters';
+import { hasValue } from '@app/utils/formatters';
 import { getStatusBadgeMeta } from '@app/utils/dapDisplay';
 import { dapDetailHash } from '@app/utils/slugs';
 import { outputsShort, readSpec } from '../specs';
-import { compareIds, shelves } from '../store';
+import { price } from '../money';
+import { compareIds, shelves, visible } from '../store';
 import CompareButton from './CompareButton.vue';
+import PriceText from './PriceText.vue';
 import ProductPhoto from './ProductPhoto.vue';
 
 const dacOf = (dap: Dap) => {
   const value = readSpec('dac', dap);
   return value.state === 'missing' ? 'DAC not listed' : value.text;
 };
+/* Converted prices can be too long to sit beside the button. Every tile then stacks the two, so rows still line up. */
+const priceWidth = computed(() => {
+  const converted = visible.value.map((dap) => price(dap.msrpUsd)).filter((item) => item.approximate);
+  if (!converted.length) return undefined;
+  const longest = Math.max(...converted.map((item) => item.text.length));
+  return longest > 14 ? 'very-long' : longest > 9 ? 'long' : 'medium';
+});
 </script>
 
 <template>
-  <div class="catalog">
+  <div class="catalog" :data-prices="priceWidth">
     <section v-for="(shelf, index) in shelves" :key="`${shelf.name}-${index}`" class="shelf">
       <h2 v-if="shelf.name" class="shelf__name">{{ shelf.name }} <span>{{ shelf.daps.length }}</span></h2>
       <ul class="grid">
@@ -31,7 +41,7 @@ const dacOf = (dap: Dap) => {
             <span>{{ outputsShort(dap).text }}</span>
           </p>
           <div class="tile__foot">
-            <strong v-if="hasValue(dap.msrpUsd)">{{ formatCompactPrice(dap.msrpUsd) }}</strong><span v-else class="quiet">No price</span>
+            <strong v-if="hasValue(dap.msrpUsd)"><PriceText :msrp="dap.msrpUsd" /></strong><span v-else class="quiet">No price</span>
             <CompareButton :dap="dap" />
           </div>
         </li>

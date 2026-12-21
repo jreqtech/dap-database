@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue';
+import { price, shownCurrency } from '../money';
 import { daps, filters, matchIds, rangeLabel, scales, setRange, type Scale } from '../store';
 
 const props = defineProps<{ scaleKey: Scale['key'] }>();
@@ -92,12 +93,22 @@ function cancel() {
   hover.value = null;
 }
 
+/* Limits are always in US dollars. With another currency chosen, the readout says so and adds the estimate. */
+const isConverted = computed(() => props.scaleKey === 'price' && shownCurrency.value !== 'USD');
+const estimate = computed(() => {
+  const low = min.value && price(Number(min.value)).text;
+  const high = max.value && price(Number(max.value)).text;
+  return low && high ? `${low} to ${high}` : low ? `${low} and up` : `up to ${high}`;
+});
+
 const readout = computed(() => {
   if (hover.value !== null && hover.value <= last.value) {
     const column = columns.value[hover.value];
     const count = column.lit === column.total ? `${column.total}` : `${column.lit} of ${column.total}`;
     return `${bins.value[hover.value].label}: ${count} ${column.total === 1 ? 'player' : 'players'}`;
   }
+  if (isConverted.value && !isRanged.value) return 'Any price. Limits are in US dollars.';
+  if (isConverted.value) return `${rangeLabel(scale.value)} (≈ ${estimate.value}). Leaves out ${unlisted.value} with ${scale.value.missing}.`;
   if (isRanged.value && unlisted.value) return `Leaves out ${unlisted.value} with ${scale.value.missing}.`;
   return rangeLabel(scale.value) || `Any ${scale.value.label === 'RAM' ? 'RAM' : scale.value.label.toLowerCase()}`;
 });

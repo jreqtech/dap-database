@@ -1,14 +1,16 @@
 <script setup lang="ts">
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue';
 import { ArrowLeft, Check, ExternalLink, X } from 'lucide-vue-next';
-import { formatCompactPrice, hasValue } from '@app/utils/formatters';
+import { hasValue } from '@app/utils/formatters';
 import { getStatusBadgeMeta } from '@app/utils/dapDisplay';
 import { dapDisplayName } from '@app/utils/dapSpecs';
 import { dapDetailHash } from '@app/utils/slugs';
 import { playerGroups } from '../specs';
+import { price } from '../money';
 import { chips, dapBySlug, daps, visible } from '../store';
 import CompareButton from './CompareButton.vue';
 import Ports from './Ports.vue';
+import PriceText from './PriceText.vue';
 import ScaleDrawing from './ScaleDrawing.vue';
 import ProductPhoto from './ProductPhoto.vue';
 import SourceNote from './SourceNote.vue';
@@ -64,8 +66,8 @@ onBeforeUnmount(() => window.removeEventListener('keydown', keys));
       <div class="player__intro">
         <h1 ref="title" tabindex="-1"><span>{{ dap.brand }}</span> {{ dap.model }}<small v-if="dap.variant">{{ dap.variant }}</small></h1>
         <p class="player__price">
-          <strong v-if="hasValue(dap.msrpUsd)">{{ formatCompactPrice(dap.msrpUsd) }}</strong>
-          <span>{{ hasValue(dap.msrpUsd) ? 'list price (MSRP)' : 'No listed price' }}</span>
+          <strong v-if="hasValue(dap.msrpUsd)"><PriceText :msrp="dap.msrpUsd" /></strong>
+          <span>{{ !hasValue(dap.msrpUsd) ? 'No listed price' : price(dap.msrpUsd).approximate ? `from ${price(dap.msrpUsd).usd} list price (MSRP)` : 'list price (MSRP)' }}</span>
         </p>
         <div class="player__ports"><h2>Headphone outputs</h2><Ports :dap="dap" named /></div>
         <dl class="player__facts">
@@ -87,7 +89,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', keys));
       <div class="player__specs">
         <SpecList v-for="group in playerGroups" :key="group.key" :group="group" :dap="dap" />
       </div>
-      <p class="key">“Not listed” means nothing is recorded. “No” and “None” mean it is recorded as absent.</p>
+      <p class="key">“Not listed” means nothing is recorded. “?” means the record is unknown or contradicts itself. “No” and “None” mean it is recorded as absent.</p>
 
       <div class="player__more">
         <section class="player__size"><h2>Size next to a bank card</h2><ScaleDrawing :daps="[dap]" /></section>

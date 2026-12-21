@@ -16,7 +16,7 @@ Open http://localhost:5199/. It uses the root `node_modules`, so run `npm instal
 
 Check types: `npx vue-tsc --noEmit -p prototypes/true-scale/tsconfig.json`
 
-Check displayed values against the data: `npx tsx --tsconfig prototypes/true-scale/tsconfig.json --test prototypes/true-scale/scripts/specs.test.ts`
+Run the prototype's tests: `npx tsx --tsconfig prototypes/true-scale/tsconfig.json --test prototypes/true-scale/scripts/*.test.ts`
 
 ## Direction
 
@@ -26,7 +26,7 @@ Check displayed values against the data: `npx tsx --tsconfig prototypes/true-sca
 
 **Filters stay out of the way.** The most used ones are menus in the bar. "All filters" opens a panel with every filter. Range charts are small and appear only inside those menus.
 
-**True size is a separate mode.** Compare has a "True size" view that draws outlines from the listed dimensions. Product photos are never used for scale, because many are angled or show several units.
+**Size is a separate mode.** Compare has a "Size" view that draws outlines from the listed dimensions. Product photos are never used for scale, because many are angled or show several units.
 
 **Orange only means compare.**
 
@@ -53,6 +53,13 @@ Only recorded values can count as a difference in Compare.
 
 `src/photo-bounds.json` holds the measured edges of each product photo, used to crop empty margins.
 After adding photos, run `node prototypes/true-scale/scripts/photo-bounds.mjs`.
+
+## Theme and currency
+
+- **Theme:** System (default), Light or Dark. A short script in `index.html` sets it before anything is drawn. `src/theme.ts` handles later changes. Colors are the variables at the top of `src/styles.css`.
+- **Currency:** USD by default. Conversions are for display only. Filters, sorting and Compare always use the recorded USD price.
+- **Rates:** from [Frankfurter](https://frankfurter.dev) (central bank reference rates, no key). Nothing is requested until someone opens the selector or has another currency saved. Rates are cached for 12 hours. If the provider fails, cached rates stay in use for up to 7 days, then prices return to USD.
+- **Currency list:** every currency the provider lists, without its crypto and metals.
 
 Your preview choices are stored under `true-scale-prototype:` in the browser, separate from the live app.
 

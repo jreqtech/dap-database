@@ -9,11 +9,13 @@ import { dapDisplayName } from '@app/utils/dapSpecs';
 import { chips, clearFilters, compareHash, compareIds, dapBySlug, daps, filters, route, sort, sortById, sortOptions, grouped, groupBy, view, visible } from './store';
 import CompareDock from './components/CompareDock.vue';
 import ComparePage from './components/ComparePage.vue';
+import CurrencyMenu from './components/CurrencyMenu.vue';
 import FilterBar from './components/FilterBar.vue';
 import PlayerPage from './components/PlayerPage.vue';
 import PlayerTable from './components/PlayerTable.vue';
 import ProductGrid from './components/ProductGrid.vue';
 import SiteFooter from './components/SiteFooter.vue';
+import ThemeMenu from './components/ThemeMenu.vue';
 
 const search = ref<HTMLInputElement | null>(null);
 function showResults() {
@@ -112,6 +114,7 @@ const rawFields = computed(() => {
       <a :href="compareHash" :aria-current="route.name === 'compare' ? 'page' : undefined">Compare<b v-if="compareIds.length">{{ compareIds.length }}</b></a>
       <a class="top__suggest" href="https://github.com/jreqtech/dap-database/issues/new?template=missing-dap.yml" target="_blank" rel="noopener noreferrer">Suggest a player</a>
     </nav>
+    <div class="top__settings"><CurrencyMenu /><ThemeMenu /></div>
   </header>
 
   <main v-show="route.name === 'players'" class="list" :class="{ 'has-dock': compareIds.length }">

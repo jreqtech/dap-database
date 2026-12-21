@@ -5,7 +5,9 @@ import type { Dap } from '@app/types/dap';
 import { dapDisplayName } from '@app/utils/dapSpecs';
 import { dapDetailHash } from '@app/utils/slugs';
 import { compareGroups, compareValues } from '../specs';
+import { load, save } from '../storage';
 import { compareIds, dapById, MAX_COMPARE } from '../store';
+import PriceText from './PriceText.vue';
 import PlayerPicker from './PlayerPicker.vue';
 import ProductPhoto from './ProductPhoto.vue';
 import ScaleDrawing from './ScaleDrawing.vue';
@@ -19,7 +21,8 @@ const modes = [
   { id: 'mark', label: 'Mark differences' },
   { id: 'only', label: 'Only differences' },
 ] as const;
-const mode = ref<(typeof modes)[number]['id']>('mark');
+const mode = ref<(typeof modes)[number]['id']>(modes.find((item) => item.id === load('compare-mode', 'mark'))?.id ?? 'mark');
+watch(mode, (value) => save('compare-mode', value));
 const view = ref<'specs' | 'size'>('specs');
 const showIncomplete = ref(false);
 
@@ -111,7 +114,7 @@ watch([view, compareIds], async () => {
       <div class="compare__tools">
         <div class="segments" role="group" aria-label="View">
           <button type="button" :aria-pressed="view === 'specs'" @click="view = 'specs'">Specs</button>
-          <button type="button" :aria-pressed="view === 'size'" @click="view = 'size'">True size</button>
+          <button type="button" :aria-pressed="view === 'size'" @click="view = 'size'">Size</button>
         </div>
         <template v-if="view === 'specs' && picks.length > 1">
           <label class="select"><span class="sr-only">Differences</span><select v-model="mode"><option v-for="item in modes" :key="item.id" :value="item.id">{{ item.label }}</option></select></label>
@@ -155,7 +158,7 @@ watch([view, compareIds], async () => {
               <tr class="compare-table__group" role="row"><th :colspan="picks.length + 1" role="columnheader" scope="colgroup"><span>{{ group.label }}</span></th></tr>
               <tr v-for="row in group.rows" :key="row.key" role="row" :class="row.result">
                 <th role="rowheader" scope="row"><span>{{ row.label }}<span v-if="row.result === 'differs' && mode === 'mark'" class="sr-only"> (differs)</span></span></th>
-                <td v-for="(value, index) in row.values" :key="picks[index].id" role="cell"><SpecText :value="value" /></td>
+                <td v-for="(value, index) in row.values" :key="picks[index].id" role="cell"><PriceText v-if="row.key === 'msrp' && value.state === 'known'" :msrp="picks[index].msrpUsd" /><SpecText v-else :value="value" /></td>
               </tr>
             </tbody>
           </table>
@@ -163,10 +166,10 @@ watch([view, compareIds], async () => {
         <p v-if="onlyDifferences && !count('differs')" class="compare__none">No recorded values differ.</p>
         <p class="key">
           <template v-if="onlyDifferences && count('incomplete')">
-            {{ count('incomplete') }} specs can’t be compared because a value is missing or unclear.
+            {{ count('incomplete') }} specs can’t be compared because a value is not listed or unclear.
             <button type="button" class="text-button" @click="showIncomplete = !showIncomplete">{{ showIncomplete ? 'Hide them' : 'Show them' }}</button>
           </template>
-          <template v-else>“Not listed” means nothing is recorded, so it never counts as a difference. “No” and “None” mean it is recorded as absent.</template>
+          <template v-else>“Not listed” means nothing is recorded. “?” means the record is unknown or contradicts itself. Neither counts as a difference. “No” and “None” mean it is recorded as absent.</template>
         </p>
       </template>
 

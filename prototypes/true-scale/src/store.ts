@@ -5,28 +5,12 @@ import { filterDaps, numberFromMixed, sortDaps, uniqueSorted } from '@app/utils/
 import { verificationGroup } from '@app/utils/dapDisplay';
 import { dapSlug } from '@app/utils/slugs';
 import { sizeOf } from './scale';
+import { load, save } from './storage';
 
 export const daps = rawDaps as unknown as Dap[];
 export const dapById = new Map(daps.map((dap) => [dap.id, dap]));
 export const dapBySlug = new Map(daps.map((dap) => [dapSlug(dap), dap]));
 const sizes = new Map(daps.map((dap) => [dap.id, sizeOf(dap)]));
-
-const STORE = 'true-scale-prototype';
-export function load<T>(key: string, fallback: T): T {
-  try {
-    const raw = localStorage.getItem(`${STORE}:${key}`);
-    return raw ? (JSON.parse(raw) as T) : fallback;
-  } catch {
-    return fallback;
-  }
-}
-export function save(key: string, value: unknown) {
-  try {
-    localStorage.setItem(`${STORE}:${key}`, JSON.stringify(value));
-  } catch {
-    // Storage can be blocked. The choice then lasts for this visit only.
-  }
-}
 
 /* Filters. The app's own filterDaps does the matching; height is added on top. */
 export type Filters = DapFilters & { sizeMin: string; sizeMax: string };

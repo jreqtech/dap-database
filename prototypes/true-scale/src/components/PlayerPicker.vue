@@ -1,9 +1,10 @@
 <script setup lang="ts">
 import { computed, ref, useId, watch } from 'vue';
 import type { Dap } from '@app/types/dap';
-import { formatCompactPrice, hasValue } from '@app/utils/formatters';
+import { hasValue } from '@app/utils/formatters';
 import { dapDisplayName } from '@app/utils/dapSpecs';
 import { compareIds, daps } from '../store';
+import PriceText from './PriceText.vue';
 import ProductPhoto from './ProductPhoto.vue';
 
 const props = defineProps<{ label: string; placeholder: string }>();
@@ -86,7 +87,7 @@ function keys(event: KeyboardEvent) {
           <span class="picker__photo"><ProductPhoto :dap="item.dap" decorative /></span>
           <span>
             <b>{{ dapDisplayName(item.dap) }}</b>
-            <small>{{ hasValue(item.dap.releaseYear) ? item.dap.releaseYear : 'Year not listed' }}, {{ hasValue(item.dap.msrpUsd) ? formatCompactPrice(item.dap.msrpUsd) : 'no listed price' }}</small>
+            <small>{{ hasValue(item.dap.releaseYear) ? item.dap.releaseYear : 'Year not listed' }}, <PriceText v-if="hasValue(item.dap.msrpUsd)" :msrp="item.dap.msrpUsd" /><template v-else>no listed price</template></small>
           </span>
         </li>
       </ul>

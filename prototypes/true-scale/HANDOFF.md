@@ -1,6 +1,6 @@
 # Redesign handoff
 
-Status on 21 December 2026: **approved as the visual baseline.** Make further visual changes only when functionality, responsiveness or accessibility needs them.
+Status on 21 December 2026: **approved as the visual baseline**, with the feature pass below added on top. Make further visual changes only when functionality, responsiveness or accessibility needs them.
 
 The approved interface lives only in this folder. The production app in `src/` does not use it yet. Moving it into production is the next stage of work. Setup, addresses and the data model are in [README.md](README.md).
 
@@ -8,8 +8,18 @@ The approved interface lives only in this folder. The production app in `src/` d
 
 - **Catalog (`#/`):** grid and table views share the same filters and sort. The filter bar shows Price, Year, Brand, Outputs and System, and "All filters" opens all 12. Grouping by year is optional and off by default.
 - **Player page (`#/dap/<slug>`):** two-column hero, grouped spec sections, a size drawing from the listed dimensions, and sources. Left and right arrows step through the current results, and Esc returns to the same place in the list.
-- **Compare (`#/compare?daps=a,b,c`):** up to three players. A slim sticky header keeps names in view, and one Change menu per player handles replace and remove. "Only differences" and highlighting count only recorded values. A separate "True size" view draws outlines from the listed dimensions.
+- **Compare (`#/compare?daps=a,b,c`):** up to three players. A slim sticky header keeps names in view, and one Change menu per player handles replace and remove. "Only differences" and highlighting count only recorded values. A separate "Size" view draws outlines from the listed dimensions.
 - **Data audit (`#/sheet`):** private tool with no links to it. It is hidden, not protected.
+
+## Added in the feature pass
+
+- **Theme:** System, Light and Dark, from an icon in the header. In dark, photos keep a light background, because most show dark players cut out for a white page.
+- **Currency:** a searchable selector in the header. Converted prices carry "≈", and the recorded USD price is in the tooltip and on the player page. The rate date is in the selector.
+- **Compare:** the chosen difference mode is remembered. A value recorded as "unknown" now reads as unclear instead of "Not listed". The key explains all the states.
+- **Size drawing:** says it is not a photo, names any player it can't draw and why, and notes assumed units. "True size" and "Actual size" became "Size" and "Near life size", so the labels don't promise accuracy. Three players fit side by side on phones.
+- **Table:** up to five saved column sets, kept in the browser, next to the four built-in ones.
+- **Footer:** pricing disclaimer added as its own paragraph.
+- **"Last verified" dates:** deferred. See [VERIFICATION-DATES.md](VERIFICATION-DATES.md).
 
 ## Key design decisions
 
@@ -17,7 +27,7 @@ The approved interface lives only in this folder. The production app in `src/` d
 2. **Little on the tile, everything on the player page.** Tiles show two specs at most. Model names are never truncated, and long DAC names wrap.
 3. **Shelf as a hint only.** A thin ledge under each photo remains. It turns orange when a player is picked for compare.
 4. **Orange only means compare.** Blue is for focus and links. Everything else is neutral.
-5. **Photos are never used for scale.** Many are angled or show several units. True size uses the listed dimensions.
+5. **Photos are never used for scale.** Many are angled or show several units. The size drawing uses the listed dimensions.
 6. **Missing values have four kinds:** recorded, recorded as absent, not listed, and unclear. They look different, and only recorded values count as differences in Compare.
 7. **Desktop scale.** Header, heading, filter bar and grid share one centred 1600px column (`--shell` in `src/styles.css`).
 
@@ -35,6 +45,7 @@ Type sizes on desktop: model name 18px, specs 14px, price 17px.
 
 ## Checks done
 
+- Feature pass, 21 December 2026, in Chrome only: 65 project tests and 32 prototype tests pass, and both type checks and both builds succeed. Scripted browser checks covered every feature, plus contrast (4.5:1 for text) and overflow in both themes at 320, 390, 430, 768, 1024, 1366, 1920 and 2560px.
 - Type check passes: `npx vue-tsc --noEmit -p prototypes/true-scale/tsconfig.json`.
 - In the previous pass, the 65 project tests, 5 data tests (`scripts/specs.test.ts`) and 59 scripted interaction checks passed. The final desktop scaling change was CSS only.
 - No overflow, clipped text or misaligned rows at widths from 320 to 2560px, in Chromium only.
@@ -49,6 +60,9 @@ Type sizes on desktop: model name 18px, specs 14px, price 17px.
 - **Shop notes:** some read like internal notes (for example on the FiiO M33 R2R), and visitors can see them.
 
 ### Known limits
+
+- Active filter chips and the table start at the page edge, not at the 1600px column, on very wide screens. This was already so in the approved baseline.
+- Rates come from a free public service with no uptime promise. The fallback covers outages, and the provider can be self-hosted.
 
 - Not tested on real phones, in Safari or Firefox, or with a screen reader.
 - Very long names, such as "R6 Pro Max 10th Anniversary Edition", make the mobile compare header taller.

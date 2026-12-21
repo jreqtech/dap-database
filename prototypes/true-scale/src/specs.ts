@@ -5,7 +5,7 @@ import { displaySizeValue, gbValue, hoursValue } from '@app/utils/dapSpecs';
 /**
  * What the database says about one spec of one player.
  * known: a recorded value. no: recorded as absent or unsupported.
- * missing: nothing recorded. unclear: the record is marked uncertain or contradicts itself.
+ * missing: nothing recorded. unclear: the record says unknown, is marked uncertain, or contradicts itself.
  */
 export type SpecState = 'known' | 'no' | 'missing' | 'unclear';
 export interface SpecValue { text: string; state: SpecState; hint?: string; list?: string[] }
@@ -18,12 +18,15 @@ const missing = (): SpecValue => ({ text: 'Not listed', state: 'missing' });
 const unclear = (text: string, hint: string): SpecValue => ({ text, state: 'unclear', hint });
 
 const isNone = (value: unknown) => /^(none|no|false|not supported|unsupported)$/i.test(String(value ?? '').trim());
+/** Someone looked and could not tell. That says more than a blank does. */
+const isUnknown = (value: unknown) => /^(unknown|tbd|tba|unconfirmed)$/i.test(String(value ?? '').trim());
 const spaced = (value: string) => value.trim()
   .replace(/(\d)\s*(mm|cm|kHz|MHz|GHz|mW|GB|TB|MB|kg|g)\b/g, '$1 $2')
   .replace(/(?<!\+)\s*\/\s*/g, ' / ')
   .replace(/\s+/g, ' ');
 
 function text(value: MixedSpecValue | undefined, none = 'None', format: (raw: string) => string = (raw) => raw): SpecValue {
+  if (isUnknown(value)) return unclear('Unknown', 'Recorded as unknown or not confirmed.');
   if (!hasValue(value)) return missing();
   const raw = String(value).trim();
   return isNone(raw) ? no(none) : known(format(raw));
@@ -58,6 +61,7 @@ export function outputsShort(dap: Dap): SpecValue {
   const full = headphoneOutputs(dap);
   return full.state === 'known' ? known(`${headphonePorts(dap).map((port) => port.size).join(' + ')} mm`) : full.state === 'missing' ? { ...full, text: 'Outputs not listed' } : full;
 }
+export const balanced44 = (dap: Dap) => flag(dap.has44mm);
 const hasNoBalanced = (dap: Dap) => portsRecorded(dap) && !dap.has25mm && !dap.has44mm && !dap.balancedOutputType.trim();
 const balancedOutput = (dap: Dap) => (hasNoBalanced(dap) ? no('No balanced output') : text(dap.balancedOutputType, 'None', spaced));
 
