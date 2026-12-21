@@ -1,0 +1,10 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "allowImportingTsExtensions": false,
+    "types": ["vite/client"],
+    "paths": { "@app/*": ["../../src/*"] }
+  },
+  "include": ["src/**/*.ts", "src/**/*.vue"],
+  "references": []
+}
