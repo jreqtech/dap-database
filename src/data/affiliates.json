@@ -5,6 +5,12 @@
       "network": "Refersion",
       "hosts": ["hifigo.com"],
       "params": { "rfsn": "8393475.dcd124" }
+    },
+    {
+      "store": "Linsoul",
+      "network": "UpPromote",
+      "hosts": ["linsoul.com"],
+      "params": { "sca_ref": "11811544.Nzaze8ARTE" }
     }
   ]
 }

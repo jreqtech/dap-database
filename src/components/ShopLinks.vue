@@ -18,12 +18,10 @@ const links = computed(() => splitShopLinks(props.dap.officialStoreUrl, props.da
     </ul>
     <template v-if="links.affiliate.length">
       <p class="shops__affiliate">
-        <span>Support the site:</span>
-        <template v-for="(link, index) in links.affiliate" :key="link.url">
-          <a :href="link.url" target="_blank" :rel="shopRel(link)">{{ link.label }}<ExternalLink :size="13" aria-hidden="true" /></a><span class="shops__tag">Affiliate link</span><span v-if="index < links.affiliate.length - 1">,</span>
-        </template>
+        <span>Support the site<span class="shops__tag">Affiliate links</span></span>
+        <a v-for="link in links.affiliate" :key="link.url" :href="link.url" target="_blank" :rel="shopRel(link)">{{ link.label }}<ExternalLink :size="13" aria-hidden="true" /></a>
       </p>
-      <p class="shops__disclosure">Only links marked Affiliate link earn JReqTech a commission, at no extra cost to you. All other shop links are plain.</p>
+      <p class="shops__disclosure">Only the affiliate links earn JReqTech a commission, at no extra cost to you. All other shop links are plain.</p>
     </template>
   </div>
 </template>

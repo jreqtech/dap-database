@@ -20,7 +20,7 @@ const social = [
     <div>
       <p>Specs are best-effort and source-backed where possible. Values may vary by region, firmware, revision, gain setting, output mode, or measurement method.</p>
       <p>Prices are based on USD MSRP where available. Currency conversions are approximate and do not reflect actual retail prices, taxes, or regional availability.</p>
-      <p>Only shop links marked Affiliate link earn JReqTech a commission, at no extra cost to you. All other shop links are plain.</p>
+      <p>Only shop links marked as affiliate links earn JReqTech a commission, at no extra cost to you. All other shop links are plain.</p>
       <nav aria-label="Project links"><a v-for="[label, url] in links" :key="label" :href="url" target="_blank" rel="noopener noreferrer">{{ label }}</a></nav>
     </div>
     <div class="site-footer__maker">

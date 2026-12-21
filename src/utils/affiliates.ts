@@ -12,7 +12,11 @@ export interface AffiliateProgram {
   params: Record<string, string>;
 }
 
-export const affiliatePrograms: AffiliateProgram[] = config.programs;
+// JSON imports type each program's params separately, so rebuild them as plain string maps.
+export const affiliatePrograms: AffiliateProgram[] = config.programs.map((program) => ({
+  ...program,
+  params: Object.fromEntries(Object.entries(program.params).filter((entry): entry is [string, string] => typeof entry[1] === 'string')),
+}));
 
 function hostMatches(hostname: string, host: string): boolean {
   const name = hostname.toLowerCase();
