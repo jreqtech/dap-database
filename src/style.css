@@ -10,6 +10,8 @@
   --quiet: #525a64;
   --blue: #2348c5;
   --blue-soft: #e9eefc;
+  /* Discontinued players: a muted brick, so the label reads as status without shouting like an error. */
+  --brick: #9a3412;
   --on-blue: #fff;
   --on-ink: #fff;
   --orange: #ff7a1f;
@@ -50,6 +52,7 @@
   --quiet: #a7adb8;
   --blue: #9db2ff;
   --blue-soft: #252e4d;
+  --brick: #f0a283;
   --on-blue: #10131c;
   --on-ink: #15171b;
   --photo-well: #d3d6dc;
@@ -63,7 +66,7 @@
   --float: 0 0 0 1px rgb(255 255 255 / 0.16), 0 12px 32px rgb(0 0 0 / 0.55);
 }
 /* Text that sits on a photo well keeps the light theme's colors. */
-[data-theme='dark'] :is(.tile__photo, .photo) { --quiet: #474c55; --blue: #2348c5; }
+[data-theme='dark'] :is(.tile__photo, .photo) { --quiet: #474c55; --blue: #2348c5; --brick: #9a3412; }
 [data-theme='dark'] :is(.thumb, .picker__photo, .dock, .compare__photo) .photo { background: var(--photo-well); border-radius: 4px; }
 *, *::before, *::after { box-sizing: border-box; }
 html { scrollbar-gutter: stable; }
@@ -105,6 +108,7 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
 .switch input:checked::before { transform: translateX(14px); }
 .status { font-size: 13px; line-height: 1.4; color: var(--quiet); }
 .status--upcoming { color: var(--blue); font-weight: 600; }
+.status--discontinued { color: var(--brick); font-weight: 600; }
 
 /* Photos: any product, whole and centred, in whatever box it is given. */
 .photo { display: grid; place-items: center; width: 100%; height: 100%; container-type: size; }
@@ -245,6 +249,9 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
 .tile { position: relative; display: grid; grid-row: span 5; grid-template-rows: subgrid; grid-template-columns: minmax(0, 1fr); row-gap: 0; padding-bottom: var(--row); }
 .tile__photo { position: relative; height: 224px; padding: 30px 20px 16px; border-radius: var(--radius) var(--radius) 0 0; border-bottom: 3px solid var(--ledge); background: var(--photo-well); transition: border-color 0.15s; }
 .tile__photo .status { position: absolute; top: 7px; left: 10px; }
+/* A discontinued player's photo is faded a little, so the shelf shows what is no longer current at a glance. Hover brings it back. */
+.tile.is-discontinued .photo { opacity: 0.6; filter: grayscale(0.5); transition: opacity 0.15s, filter 0.15s; }
+.tile.is-discontinued:hover .photo { opacity: 1; filter: none; }
 .tile:hover .tile__photo { border-color: var(--ink); }
 .tile.is-picked .tile__photo { border-color: var(--orange); }
 .tile__top { display: flex; justify-content: space-between; gap: 8px; padding-top: 10px; font-size: 14px; color: var(--quiet); font-variant-numeric: tabular-nums; }
