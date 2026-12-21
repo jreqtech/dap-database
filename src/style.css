@@ -16,7 +16,9 @@
   --on-ink: #fff;
   /* Compare picks use the coral from the JReqTech logo; blue stays with shop links and filters. */
   --pick: #e5534a;
-  --on-pick: #1f0907;
+  /* Solid coral fills are a shade deeper so white text on them reads cleanly (4.6:1). */
+  --pick-fill: #cf453c;
+  --on-pick: #fff;
   /* Named for their job, because dark needs different values from the ones above. */
   --photo-well: var(--well);
   --pressed: var(--page);
@@ -90,12 +92,12 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
 .button:hover:not(:disabled), .compare-button:hover { border-color: var(--ink); }
 .button--main { background: var(--ink); border-color: var(--ink); color: var(--on-ink); }
 .button--plain { background: none; border-color: transparent; }
-.button--compare { background: var(--pick); border-color: var(--pick); color: var(--on-pick); font-weight: 600; }
+.button--compare { background: var(--pick-fill); border-color: var(--pick-fill); color: var(--on-pick); font-weight: 600; }
 .icon-button { display: inline-grid; place-items: center; width: 36px; height: 36px; padding: 0; border: 0; border-radius: var(--radius); background: none; flex: none; }
 .icon-button:hover:not(:disabled) { background: var(--well); }
 .text-button { padding: 4px 0; border: 0; background: none; color: var(--blue); text-decoration: underline; text-underline-offset: 3px; }
 .compare-button { min-height: 34px; padding: 0 11px 0 8px; gap: 4px; font-size: 14px; }
-.compare-button.is-on { background: var(--pick); border-color: var(--pick); color: var(--on-pick); }
+.compare-button.is-on { background: var(--pick-fill); border-color: var(--pick-fill); color: var(--on-pick); }
 .compare-button--compact { width: 32px; padding: 0; }
 .segments { display: inline-flex; flex: none; padding: 3px; border-radius: var(--radius); background: var(--well); }
 .segments button { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 32px; padding: 0 12px; border: 0; border-radius: 5px; background: none; color: var(--quiet); font-weight: 500; white-space: nowrap; }
@@ -149,7 +151,7 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
 .top nav a { padding: 8px 11px; border-radius: var(--radius); color: var(--quiet); font-weight: 500; text-decoration: none; white-space: nowrap; }
 .top nav a:hover { background: var(--well); }
 .top nav a[aria-current] { color: var(--ink); font-weight: 650; }
-.top nav b { margin-left: 6px; padding: 1px 7px; border-radius: 9px; background: var(--pick); color: var(--on-pick); font-size: 13px; }
+.top nav b { margin-left: 6px; padding: 1px 7px; border-radius: 9px; background: var(--pick-fill); color: var(--on-pick); font-size: 13px; }
 
 /* Theme and currency: small header buttons, each with a panel */
 .top__settings { display: flex; gap: 2px; margin: 0 -9px 0 -14px; }
