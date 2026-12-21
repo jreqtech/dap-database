@@ -20,13 +20,15 @@ test('the HiFiGo program carries a Refersion code', () => {
   assert.match(hifigo?.params.rfsn ?? '', /^\d+\.[a-z0-9]+$/);
 });
 
-test('regular shops come before affiliate shops', () => {
+test('every shop gets a plain link, and affiliate shops also get a coded link', () => {
   const links = splitShopLinks('https://fiio.com/m21', [
     { label: 'HiFiGo', url: 'https://hifigo.com/products/fiio-m21?rfsn=1', affiliate: true },
     { label: 'Amazon US', url: 'https://www.amazon.com/dp/B0' },
-  ]);
-  assert.deepEqual(links.regular.map((link) => link.label), ['Official store', 'Amazon US']);
-  assert.deepEqual(links.affiliate.map((link) => link.label), ['HiFiGo']);
+  ], programs);
+  assert.deepEqual(links.regular.map((link) => link.label), ['Official store', 'HiFiGo', 'Amazon US']);
+  assert.equal(links.regular[1].url, 'https://hifigo.com/products/fiio-m21', 'the regular HiFiGo button has no code');
+  assert.equal(links.regular[1].affiliate, undefined);
+  assert.deepEqual(links.affiliate.map((link) => link.url), ['https://hifigo.com/products/fiio-m21?rfsn=1']);
 });
 
 const row = (index: number, brand: string, model: string, extra: Partial<Row> = {}): Row => ({ index, brand, model, variant: '', buyLinks: '', officialStoreUrl: '', ...extra });

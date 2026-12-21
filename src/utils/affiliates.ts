@@ -37,10 +37,26 @@ export function withAffiliate(link: BuyLink, programs: AffiliateProgram[] = affi
   return { label: link.label, url: url.toString(), affiliate: true };
 }
 
-/** Regular shop links first and prominent, affiliate links after them. */
-export function splitShopLinks(officialStoreUrl: string, buyLinks: BuyLink[]): { regular: BuyLink[]; affiliate: BuyLink[] } {
+/** The link without its affiliate code. */
+export function withoutAffiliate(link: BuyLink, programs: AffiliateProgram[] = affiliatePrograms): BuyLink {
+  const program = affiliateProgramFor(link.url, programs);
+  if (!program) return { label: link.label, url: link.url };
+  const url = new URL(link.url);
+  for (const key of Object.keys(program.params)) url.searchParams.delete(key);
+  return { label: link.label, url: url.toString() };
+}
+
+/**
+ * Regular shop links first and prominent, affiliate links after them. A shop with an affiliate
+ * program appears in both: a plain link among the regular shops, and the coded link on the affiliate line,
+ * so readers can choose whether to support the site.
+ */
+export function splitShopLinks(officialStoreUrl: string, buyLinks: BuyLink[], programs: AffiliateProgram[] = affiliatePrograms): { regular: BuyLink[]; affiliate: BuyLink[] } {
   const all = [...(officialStoreUrl ? [{ label: 'Official store', url: officialStoreUrl }] : []), ...buyLinks];
-  return { regular: all.filter((link) => !link.affiliate), affiliate: all.filter((link) => link.affiliate) };
+  return {
+    regular: all.map((link) => (link.affiliate ? withoutAffiliate(link, programs) : link)),
+    affiliate: all.filter((link) => link.affiliate),
+  };
 }
 
 export const shopRel = (link: BuyLink) => (link.affiliate ? 'sponsored noopener noreferrer' : 'noopener noreferrer nofollow');
