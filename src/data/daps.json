@@ -15943,10 +15943,16 @@
     "cellular": false,
     "has4g": false,
     "has5g": false,
-    "bluetoothVersion": "5.0",
-    "bluetoothCodecs": [],
+    "bluetoothVersion": "5.1",
+    "bluetoothCodecs": [
+      "LDAC",
+      "aptX",
+      "UAT",
+      "AAC",
+      "SBC"
+    ],
     "usbDac": true,
-    "lineOut": false,
+    "lineOut": true,
     "coaxOut": false,
     "opticalOut": false,
     "balancedOutputType": "4.4mm",
@@ -15959,8 +15965,13 @@
     "dimensions": "86.9 x 60.6 x 21.6 mm",
     "pcmMax": "32-bit/384kHz",
     "dsdMax": "DSD256",
-    "mqa": false,
-    "streamingServices": [],
+    "mqa": true,
+    "streamingServices": [
+      "TIDAL",
+      "Qobuz",
+      "AirPlay receiver",
+      "DLNA"
+    ],
     "playerFeatures": [],
     "wifiBands": "2.4GHz",
     "usbPort": "USB-C / USB 2.0",
@@ -15978,7 +15989,7 @@
         "url": "https://www.linsoul.com/products/hiby-r3-pro-ii"
       }
     ],
-    "lastUpdated": "2026-07-22T13:14:27.913Z",
+    "lastUpdated": "2026-12-21T17:00:00+08:00",
     "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [
@@ -15999,7 +16010,7 @@
     "sourceUrl": "https://store.hiby.com/products/hiby-r3pro-ii",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official HiBy product page and manual. Exact naming is R3Pro II / R3 Pro II; this is distinct from R3 Pro, R3 II, and R3 Pro Saber. Headfonics confirms dimensions, weight, OS and battery life. | Official page confirms dual CS43198 DACs, 4x OPA1622 headphone amps, X1600E SoC, 160g weight, HiByOS Linux-based OS, and 21h tested playback. Exact R3 Pro II specification table lists 3.5mm PO maximum output power as 121mW and 4.4mm BAL maximum output power as 480mW; structured SE Power uses 121mW at 32Ω, while the existing BAL value remains 480mW at 32Ω. USB is USB-C with USB 2.0/OTG support, used for charging, data transfer, USB audio input/output, and S/PDIF output via adapter.",
+    "notes": "Verified - Official HiBy product page and manual. Exact naming is R3Pro II / R3 Pro II; this is distinct from R3 Pro, R3 II, and R3 Pro Saber. Headfonics confirms dimensions, weight, OS and battery life. | Official page confirms dual CS43198 DACs, 4x OPA1622 headphone amps, X1600E SoC, 160g weight, HiByOS Linux-based OS, and 21h tested playback. Exact R3 Pro II specification table lists 3.5mm PO maximum output power as 121mW and 4.4mm BAL maximum output power as 480mW; structured SE Power uses 121mW at 32Ω, while the existing BAL value remains 480mW at 32Ω. USB is USB-C with USB 2.0/OTG support, used for charging, data transfer, USB audio input/output, and S/PDIF output via adapter. | Dec 2026 correction: HiBy's June 2025 launch coverage (https://www.notebookcheck.net/HiBy-launches-petite-R3Pro-II-DAP-with-Ultrasuede-back-dual-DACs-quad-amps-DSD-LDAC-and-microSD-card-slot.1034048.0.html) and the Headfonics review list Bluetooth 5.1 with LDAC/aptX/UAT/AAC/SBC, a 3.5mm output switchable to line out, MQA 8x decoding, built-in TIDAL and Qobuz, and AirPlay/DLNA receiving; the official store page also lists line out. Bluetooth Version, Bluetooth Codecs, Line Out, MQA and Streaming Services were updated accordingly. Wi-Fi Bands (2.4GHz) is not confirmed by these sources. S/PDIF is available through USB-C with an adapter, so Coax Out stays FALSE.",
     "colors": [
       "Black",
       "White",
@@ -25701,6 +25712,385 @@
         "credit": "HiBy",
         "sourceUrl": "",
         "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "sony-nw-zx900",
+    "brand": "Sony",
+    "model": "NW-ZX900",
+    "variant": "",
+    "releaseYear": 2026,
+    "status": "Upcoming",
+    "msrpUsd": 1899.99,
+    "soc": "",
+    "os": "Android 16",
+    "ramGb": null,
+    "storageGb": 64,
+    "microSd": true,
+    "batteryMah": null,
+    "dac": "S-Master HX",
+    "amp": "S-Master HX",
+    "has25mm": false,
+    "has35mm": true,
+    "has44mm": true,
+    "has635mm": false,
+    "sePowerMw": 50,
+    "balPowerMw": 250,
+    "bluetooth": true,
+    "wifi": true,
+    "cellular": false,
+    "has4g": false,
+    "has5g": false,
+    "bluetoothVersion": "5.4",
+    "bluetoothCodecs": [
+      "TX: SBC",
+      "LDAC",
+      "aptX",
+      "aptX HD",
+      "aptX Adaptive",
+      "AAC",
+      "LC3"
+    ],
+    "usbDac": true,
+    "lineOut": null,
+    "coaxOut": null,
+    "opticalOut": null,
+    "balancedOutputType": "4.4mm",
+    "sePowerLoad": "16 ohms (JEITA, High Gain)",
+    "balPowerLoad": "16 ohms (JEITA, High Gain)",
+    "seOutputImpedanceOhm": "",
+    "balOutputImpedanceOhm": "",
+    "displaySize": "5.0in",
+    "weight": "345g",
+    "dimensions": "77.2 x 139.8 x 17.5 mm",
+    "pcmMax": "32-bit/384kHz",
+    "dsdMax": "DSD256",
+    "mqa": true,
+    "streamingServices": [
+      "Third-party Android apps"
+    ],
+    "playerFeatures": [
+      {
+        "label": "CUE Sheets",
+        "supported": true
+      },
+      {
+        "label": "Folder Browsing",
+        "supported": true
+      }
+    ],
+    "wifiBands": "2.4GHz / 5GHz",
+    "usbPort": "USB-C 3.2 Gen 1",
+    "batteryLifeHours": "40",
+    "storageExpansionMax": "",
+    "officialUrl": "https://www.sony.jp/walkman/products/NW-ZX900/spec.html",
+    "officialStoreUrl": "https://electronics.sony.com/audio/walkman-digital-recorders/walkman-mp3-players/p/nwzx900",
+    "buyLinks": [],
+    "lastUpdated": "2026-12-21T16:30:00+08:00",
+    "lastUpdatedCommit": "",
+    "buyNotes": "",
+    "reviewLinks": [],
+    "reviewNotes": "",
+    "sourceUrl": "https://www.sony.jp/walkman/products/NW-ZX900/spec.html",
+    "sourceType": "Official",
+    "verificationStatus": "Verified - Official",
+    "notes": "Verified - Official: Sony Japan's NW-ZX900 specification page confirms Android 16, 64GB storage (about 33GB user-available), microSD/microSDHC/microSDXC support, 5.0in 1920 x 1080 touchscreen, S-Master HX digital amplifier, USB DAC function, 3.5mm stereo mini and 4.4mm balanced headphone outputs, JEITA practical output of 50mW + 50mW single-ended and 250mW + 250mW balanced into 16 ohms in high gain, Wi-Fi 802.11 a/b/g/n/ac/ax on 2.4/5/6GHz, transmit-only Bluetooth 5.4 with SBC/LDAC/aptX/aptX HD/aptX Adaptive/AAC/LC3, USB-C (USB 3.2 Gen1), PCM up to 32-bit/384kHz (WAV/AIFF), DSD up to 11.2896MHz (DSD256), MQA, about 40h MP3 128kbps playback (36h FLAC 192kHz/24-bit; 27h DSD256 balanced), about 345g weight and 76.8 x 139.8 x 17.5 mm dimensions. Aluminium-alloy main chassis with a gold-plated OFC rear chassis. Sony's Oct 15, 2026 US announcement (https://www.prnewswire.com/news-releases/sony-electronics-updates-its-premium-walkman-lineup-including-new-signature-series-walkman-nw-wm1zm3-nw-wm1am3-and-nw-zx900-digital-media-players-302909288.html) opened US preorders at the listed MSRP with no firm ship date, so Status is Upcoming until US shipping is confirmed. All three 2026 Walkmans add a DSD Remastering Engine that converts PCM, including streamed audio, to 11.2MHz DSD. Sony publishes no SoC, RAM or battery mAh for these models, so those fields stay blank. Line Out, Coax Out and Optical Out are not listed in Sony's spec and stay blank. | Maintainer-supplied Sony US spec sheet (Dec 21, 2026) matches the Japan spec and lists dimensions as approx. 77.2 x 139.8 x 17.5 mm (maximum width), TFT display with white LED backlight, 10-band equalizer, Vinyl Processor, and music browsing by Folder and Cue sheet. | Wi-Fi Bands uses the Sony US / English-region 2.4GHz / 5GHz listing per maintainer decision; Sony Japan additionally lists 6GHz.",
+    "colors": [],
+    "images": [
+      {
+        "url": "",
+        "filename": "sony-nw-zx900.webp",
+        "alt": "Sony NW-ZX900 digital audio player",
+        "credit": "Sony",
+        "sourceUrl": "",
+        "type": ""
+      }
+    ]
+  },
+  {
+    "id": "sony-nw-wm1am3",
+    "brand": "Sony",
+    "model": "NW-WM1AM3",
+    "variant": "",
+    "releaseYear": 2026,
+    "status": "Upcoming",
+    "msrpUsd": 2999.99,
+    "soc": "",
+    "os": "Android 16",
+    "ramGb": null,
+    "storageGb": 128,
+    "microSd": true,
+    "batteryMah": null,
+    "dac": "S-Master HX",
+    "amp": "S-Master HX",
+    "has25mm": false,
+    "has35mm": true,
+    "has44mm": true,
+    "has635mm": false,
+    "sePowerMw": 60,
+    "balPowerMw": 250,
+    "bluetooth": true,
+    "wifi": true,
+    "cellular": false,
+    "has4g": false,
+    "has5g": false,
+    "bluetoothVersion": "5.4",
+    "bluetoothCodecs": [
+      "TX: SBC",
+      "LDAC",
+      "aptX",
+      "aptX HD",
+      "aptX Adaptive",
+      "AAC",
+      "LC3"
+    ],
+    "usbDac": true,
+    "lineOut": null,
+    "coaxOut": null,
+    "opticalOut": null,
+    "balancedOutputType": "4.4mm",
+    "sePowerLoad": "16 ohms (JEITA, High Gain)",
+    "balPowerLoad": "16 ohms (JEITA, High Gain)",
+    "seOutputImpedanceOhm": "",
+    "balOutputImpedanceOhm": "",
+    "displaySize": "5.5in",
+    "weight": "425g",
+    "dimensions": "86 x 157.6 x 23.2 mm",
+    "pcmMax": "32-bit/384kHz",
+    "dsdMax": "DSD256",
+    "mqa": true,
+    "streamingServices": [
+      "Third-party Android apps"
+    ],
+    "playerFeatures": [
+      {
+        "label": "CUE Sheets",
+        "supported": true
+      },
+      {
+        "label": "Folder Browsing",
+        "supported": true
+      }
+    ],
+    "wifiBands": "2.4GHz / 5GHz",
+    "usbPort": "USB-C 3.2 Gen 1",
+    "batteryLifeHours": "35",
+    "storageExpansionMax": "",
+    "officialUrl": "https://www.sony.jp/walkman/products/NW-WM1AM3/spec.html",
+    "officialStoreUrl": "https://electronics.sony.com/audio/walkman-digital-recorders/walkman-mp3-players/p/nwwm1am3",
+    "buyLinks": [],
+    "lastUpdated": "2026-12-21T16:30:00+08:00",
+    "lastUpdatedCommit": "",
+    "buyNotes": "",
+    "reviewLinks": [],
+    "reviewNotes": "",
+    "sourceUrl": "https://www.sony.jp/walkman/products/NW-WM1AM3/spec.html",
+    "sourceType": "Official",
+    "verificationStatus": "Verified - Official",
+    "notes": "Verified - Official: Sony Japan's NW-WM1AM3 specification page confirms Android 16, 128GB storage (about 91GB user-available), microSD/microSDHC/microSDXC support, 5.5in 1920 x 1080 touchscreen, S-Master HX digital amplifier, USB DAC function, 3.5mm stereo mini and 4.4mm balanced headphone outputs, JEITA practical output of 60mW + 60mW single-ended and 250mW + 250mW balanced into 16 ohms in high gain, Wi-Fi 802.11 a/b/g/n/ac/ax on 2.4/5/6GHz, transmit-only Bluetooth 5.4 with SBC/LDAC/aptX/aptX HD/aptX Adaptive/AAC/LC3, USB-C (USB 3.2 Gen1), PCM up to 32-bit/384kHz, DSD up to 11.2896MHz (DSD256), MQA, about 35h MP3 128kbps playback, about 425g weight and 79.9 x 156.9 x 23.2 mm dimensions (86.0 x 157.6 x 23.2 mm maximum). Aluminium-alloy main chassis with a gold-plated OFC rear chassis. Signature Series model. Sony's Oct 15, 2026 US announcement (https://www.prnewswire.com/news-releases/sony-electronics-updates-its-premium-walkman-lineup-including-new-signature-series-walkman-nw-wm1zm3-nw-wm1am3-and-nw-zx900-digital-media-players-302909288.html) opened US preorders at the listed MSRP with no firm ship date, so Status is Upcoming until US shipping is confirmed. All three 2026 Walkmans add a DSD Remastering Engine that converts PCM, including streamed audio, to 11.2MHz DSD. Sony publishes no SoC, RAM or battery mAh for these models, so those fields stay blank. Line Out, Coax Out and Optical Out are not listed in Sony's spec and stay blank. | Maintainer-supplied Sony US spec sheet (Dec 21, 2026) matches the Japan spec and lists dimensions as approx. 86 x 157.6 x 23.2 mm (maximum outer size), TFT display with white LED backlight, 10-band equalizer, Vinyl Processor, and music browsing by Folder and Cue sheet. | Wi-Fi Bands uses the Sony US / English-region 2.4GHz / 5GHz listing per maintainer decision; Sony Japan additionally lists 6GHz.",
+    "colors": [],
+    "images": [
+      {
+        "url": "",
+        "filename": "sony-nw-wm1am3.webp",
+        "alt": "Sony NW-WM1AM3 digital audio player",
+        "credit": "Sony",
+        "sourceUrl": "",
+        "type": ""
+      }
+    ]
+  },
+  {
+    "id": "sony-nw-wm1zm3",
+    "brand": "Sony",
+    "model": "NW-WM1ZM3",
+    "variant": "",
+    "releaseYear": 2026,
+    "status": "Upcoming",
+    "msrpUsd": 5899.99,
+    "soc": "",
+    "os": "Android 16",
+    "ramGb": null,
+    "storageGb": 256,
+    "microSd": true,
+    "batteryMah": null,
+    "dac": "S-Master HX",
+    "amp": "S-Master HX",
+    "has25mm": false,
+    "has35mm": true,
+    "has44mm": true,
+    "has635mm": false,
+    "sePowerMw": 60,
+    "balPowerMw": 250,
+    "bluetooth": true,
+    "wifi": true,
+    "cellular": false,
+    "has4g": false,
+    "has5g": false,
+    "bluetoothVersion": "5.4",
+    "bluetoothCodecs": [
+      "TX: SBC",
+      "LDAC",
+      "aptX",
+      "aptX HD",
+      "aptX Adaptive",
+      "AAC",
+      "LC3"
+    ],
+    "usbDac": true,
+    "lineOut": null,
+    "coaxOut": null,
+    "opticalOut": null,
+    "balancedOutputType": "4.4mm",
+    "sePowerLoad": "16 ohms (JEITA, High Gain)",
+    "balPowerLoad": "16 ohms (JEITA, High Gain)",
+    "seOutputImpedanceOhm": "",
+    "balOutputImpedanceOhm": "",
+    "displaySize": "5.5in",
+    "weight": "670g",
+    "dimensions": "79.9 x 156.9 x 23.2 mm",
+    "pcmMax": "32-bit/384kHz",
+    "dsdMax": "DSD256",
+    "mqa": true,
+    "streamingServices": [
+      "Third-party Android apps"
+    ],
+    "playerFeatures": [
+      {
+        "label": "CUE Sheets",
+        "supported": true
+      },
+      {
+        "label": "Folder Browsing",
+        "supported": true
+      }
+    ],
+    "wifiBands": "2.4GHz / 5GHz",
+    "usbPort": "USB-C 3.2 Gen 1",
+    "batteryLifeHours": "35",
+    "storageExpansionMax": "",
+    "officialUrl": "https://www.sony.jp/walkman/products/NW-WM1ZM3/spec.html",
+    "officialStoreUrl": "https://electronics.sony.com/audio/walkman-digital-recorders/walkman-mp3-players/p/nwwm1zm3",
+    "buyLinks": [],
+    "lastUpdated": "2026-12-21T16:30:00+08:00",
+    "lastUpdatedCommit": "",
+    "buyNotes": "",
+    "reviewLinks": [],
+    "reviewNotes": "",
+    "sourceUrl": "https://www.sony.jp/walkman/products/NW-WM1ZM3/spec.html",
+    "sourceType": "Official",
+    "verificationStatus": "Verified - Official",
+    "notes": "Verified - Official: Sony Japan's NW-WM1ZM3 specification page confirms Android 16, 256GB storage (about 207GB user-available), microSD/microSDHC/microSDXC support, 5.5in 1920 x 1080 touchscreen, S-Master HX digital amplifier, USB DAC function, 3.5mm stereo mini and 4.4mm balanced headphone outputs, JEITA practical output of 60mW + 60mW single-ended and 250mW + 250mW balanced into 16 ohms in high gain, Wi-Fi 802.11 a/b/g/n/ac/ax on 2.4/5/6GHz, transmit-only Bluetooth 5.4 with SBC/LDAC/aptX/aptX HD/aptX Adaptive/AAC/LC3, USB-C (USB 3.2 Gen1), PCM up to 32-bit/384kHz, DSD up to 11.2896MHz (DSD256), MQA, about 35h MP3 128kbps playback, about 670g weight and 79.9 x 156.9 x 23.2 mm dimensions (86.0 x 157.6 x 23.2 mm maximum). Gold-plated 4N OFC main and rear chassis with Kimber Kable internal wiring. Signature Series flagship. Sony's Oct 15, 2026 US announcement (https://www.prnewswire.com/news-releases/sony-electronics-updates-its-premium-walkman-lineup-including-new-signature-series-walkman-nw-wm1zm3-nw-wm1am3-and-nw-zx900-digital-media-players-302909288.html) opened US preorders at the listed MSRP with no firm ship date, so Status is Upcoming until US shipping is confirmed. All three 2026 Walkmans add a DSD Remastering Engine that converts PCM, including streamed audio, to 11.2MHz DSD. Sony publishes no SoC, RAM or battery mAh for these models, so those fields stay blank. Line Out, Coax Out and Optical Out are not listed in Sony's spec and stay blank. | Maintainer-supplied Sony US spec sheet (Dec 21, 2026) lists 256GB with about 215GB usable, Android 16, 60mW/250mW JEITA output, Vinyl Processor, and music browsing by Folder and Cue sheet. Its Wi-Fi band (2.4/5GHz), Bluetooth 5.0, 5.0in 720p display, 80.5 x 142.5 x 21.0 mm, 490g and battery figures conflict with Sony Japan's NW-WM1ZM3 page and match an earlier WM1Z-series sheet, so those fields keep the Sony Japan values. | Wi-Fi Bands uses the Sony US / English-region 2.4GHz / 5GHz listing per maintainer decision; Sony Japan additionally lists 6GHz.",
+    "colors": [],
+    "images": [
+      {
+        "url": "",
+        "filename": "sony-nw-wm1zm3.webp",
+        "alt": "Sony NW-WM1ZM3 digital audio player",
+        "credit": "Sony",
+        "sourceUrl": "",
+        "type": ""
+      }
+    ]
+  },
+  {
+    "id": "astell-and-kern-pd5",
+    "brand": "Astell&Kern",
+    "model": "PD5",
+    "variant": "",
+    "releaseYear": 2026,
+    "status": "Active",
+    "msrpUsd": 950,
+    "soc": "Octa-core",
+    "os": "Android-based",
+    "ramGb": null,
+    "storageGb": 64,
+    "microSd": true,
+    "batteryMah": 4000,
+    "dac": "Octa CS43198 (switchable Quad/Octa-DAC)",
+    "amp": "",
+    "has25mm": false,
+    "has35mm": true,
+    "has44mm": true,
+    "has635mm": false,
+    "sePowerMw": null,
+    "balPowerMw": null,
+    "bluetooth": true,
+    "wifi": true,
+    "cellular": false,
+    "has4g": false,
+    "has5g": false,
+    "bluetoothVersion": "5.3",
+    "bluetoothCodecs": [
+      "SBC",
+      "AAC",
+      "aptX HD",
+      "LDAC",
+      "LHDC"
+    ],
+    "usbDac": null,
+    "lineOut": null,
+    "coaxOut": null,
+    "opticalOut": null,
+    "balancedOutputType": "4.4mm",
+    "sePowerLoad": "",
+    "balPowerLoad": "",
+    "seOutputImpedanceOhm": "0.6",
+    "balOutputImpedanceOhm": "1.2",
+    "displaySize": "4.1in",
+    "weight": "198g",
+    "dimensions": "69.7 x 119.7 x 16.1 mm",
+    "pcmMax": "32-bit/384kHz",
+    "dsdMax": "DSD256",
+    "mqa": null,
+    "streamingServices": [
+      "Roon Ready",
+      "Qobuz Connect"
+    ],
+    "playerFeatures": [
+      {
+        "label": "ReplayGain",
+        "supported": true
+      }
+    ],
+    "wifiBands": "2.4GHz / 5GHz",
+    "usbPort": "USB-C",
+    "batteryLifeHours": "28",
+    "storageExpansionMax": "1.5TB",
+    "officialUrl": "https://www.astellnkern.com/en/product/view.php?idx=180",
+    "officialStoreUrl": "https://astellnkern.co.uk/products/pd5",
+    "buyLinks": [
+      {
+        "label": "Bloom Audio",
+        "url": "https://bloomaudio.com/collections/astell-kern/products/astell-kern-pd5"
+      }
+    ],
+    "lastUpdated": "2026-12-21T16:30:00+08:00",
+    "lastUpdatedCommit": "",
+    "buyNotes": "",
+    "reviewLinks": [
+      {
+        "label": "TechRadar",
+        "url": "https://www.techradar.com/audio/portable-media-players/astell-and-kern-pd5-review"
+      }
+    ],
+    "reviewNotes": "",
+    "sourceUrl": "https://www.astellnkern.com/en/product/view.php?idx=180",
+    "sourceType": "Official",
+    "verificationStatus": "Verified - Official",
+    "notes": "Verified - Official: Astell&Kern's PD5 product page confirms an octa-core CPU, 64GB internal NAND, one microSD slot up to 1.5TB, 4000mAh Li-polymer battery, about 28h playback in Quad-DAC mode (FLAC 16-bit/44.1kHz, volume 50, LCD off) and about 15h in Octa-DAC mode, PD 3.0 charging in about 2.5h, eight Cirrus Logic CS43198 DACs switchable between Quad-DAC and Octa-DAC modes, TERATON ALPHA output technology, 3.5mm unbalanced and 4.4mm 5-pole balanced outputs, Bluetooth 5.3 with SBC/AAC/aptX HD/LDAC/LHDC plus Bluetooth sink mode, dual-band 802.11 a/b/g/n/ac Wi-Fi, Roon Ready and Qobuz Connect, 4.1in 720 x 1280 curved touchscreen, PCM up to 32-bit/384kHz, native DSD256, 0.6 ohm unbalanced and 1.2 ohm balanced output impedance, 198g weight, 69.7 x 119.7 x 16.1 mm dimensions, Silver finish and USD 950 list price. Output is published as no-load voltage only (Quad-DAC 3Vrms unbalanced / 6Vrms balanced; Octa-DAC 4Vrms / 8Vrms), so structured mW fields remain blank. EnviroTune ambient-noise compensation, Digital Audio Remaster upsampling, four DAC filters, crossfeed and ReplayGain are listed. RAM and MQA are not stated. First shown at the Hong Kong AV Show in August 2026; Bloom Audio lists it in stock at USD 1,049.99.",
+    "colors": [
+      "Silver"
+    ],
+    "images": [
+      {
+        "url": "",
+        "filename": "astell-kern-pd5.webp",
+        "alt": "Astell&Kern PD5 digital audio player",
+        "credit": "Astell&Kern",
+        "sourceUrl": "",
+        "type": ""
       }
     ]
   }
