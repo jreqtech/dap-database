@@ -47,4 +47,6 @@ onBeforeUnmount(() => { document.removeEventListener('click', outside); document
       </template>
     </div>
   </div>
+  <!-- Holds Buy's place so Compare sits in the same spot on every tile. -->
+  <span v-else class="buy-menu__none">No shops</span>
 </template>

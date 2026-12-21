@@ -255,6 +255,7 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
 .tile:hover .tile__photo { border-color: var(--ink); }
 .tile.is-picked .tile__photo { border-color: var(--orange); }
 .tile__top { display: flex; justify-content: space-between; gap: 8px; padding-top: 10px; font-size: 14px; color: var(--quiet); font-variant-numeric: tabular-nums; }
+.tile__top span + span { font-size: 13px; opacity: 0.75; }
 .tile__name { padding-top: 1px; font-size: 18px; line-height: 1.25; overflow-wrap: anywhere; }
 .tile__name a { text-decoration: none; }
 .tile__name a::after { content: ''; position: absolute; inset: 0 0 var(--row); border-radius: var(--radius); }
@@ -270,6 +271,13 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
 .tile__foot .compare-button { position: relative; z-index: 1; }
 .tile__actions { position: relative; z-index: 2; display: flex; gap: 6px; }
 .buy-menu { position: relative; }
+.buy-menu__none { display: inline-flex; align-items: center; justify-content: center; min-height: 34px; font-size: 13px; color: var(--quiet); white-space: nowrap; }
+/* Buy and its placeholder share one width, so Compare lines up across every tile. */
+.tile__actions > .buy-menu, .tile__actions > .buy-menu__none { flex: none; width: 68px; }
+.tile__actions .buy-menu__button { width: 100%; justify-content: center; }
+/* On tiles, Compare is the quieter action: no border until hovered or picked, so Buy leads. */
+.tile__foot .compare-button:not(.is-on) { border-color: transparent; background: none; color: var(--quiet); }
+.tile__foot .compare-button:not(.is-on):hover { border-color: var(--ledge); color: var(--ink); }
 .buy-menu__button { display: inline-flex; align-items: center; gap: 4px; min-height: 34px; padding: 0 10px 0 12px; border: 1px solid var(--ledge); border-radius: var(--radius); background: var(--page); color: var(--ink); font-size: 14px; font-weight: 500; cursor: pointer; }
 .buy-menu__button:hover, .buy-menu__button[aria-expanded='true'] { border-color: var(--ink); }
 .buy-menu__panel { position: absolute; left: 0; bottom: calc(100% + 6px); z-index: 20; width: max-content; min-width: 190px; max-width: 260px; padding: 8px; border: 1px solid var(--ledge); border-radius: var(--radius); background: var(--page); box-shadow: 0 10px 28px rgb(0 0 0 / 0.16); }
@@ -607,7 +615,7 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
   .tile__foot { gap: 4px; }
   .tile__foot > :first-child { line-height: 40px; }
   .tile__foot .compare-button { min-height: 40px; padding: 0 9px 0 6px; gap: 3px; }
-  .tile__foot .buy-menu__button { min-height: 40px; }
+  .tile__foot .buy-menu__button, .tile__foot .buy-menu__none { min-height: 40px; }
   .neighbours__keys { display: none; }
   .dock { gap: 6px 12px; }
   .dock ul { flex-wrap: nowrap; gap: 8px; width: 100%; }
@@ -624,6 +632,11 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
   .compare__photo { width: 34px; height: 42px; }
   .tile__foot .compare-button { padding: 0 9px; }
   .tile__foot .compare-button svg { display: none; }
+  .tile__actions { gap: 4px; }
+  .tile__foot .compare-button:not(.is-on) { padding: 0 4px; }
+  .tile__foot .compare-button:not(.is-on) svg { display: inline; }
+  .tile__actions > .buy-menu, .tile__actions > .buy-menu__none { width: 60px; }
+  .buy-menu__button { padding: 0 6px 0 8px; }
 }
 /* Two columns get too tight here, so each player becomes a row: photo beside its details. */
 @media (max-width: 359px) {
