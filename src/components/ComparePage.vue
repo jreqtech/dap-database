@@ -122,6 +122,7 @@ watch([view, compareIds], async () => {
         </template>
         <p v-else-if="view === 'specs'" class="quiet">Add a second player to see what differs.</p>
       </div>
+      <p class="compare__scroll-hint">Scroll sideways to see every player and specification.</p>
 
       <div ref="bar" class="compare__bar" @keydown.esc="closeMenu">
         <div ref="names" class="compare__names" @scroll.passive="follow(names, table)">

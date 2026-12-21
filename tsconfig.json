@@ -6,6 +6,8 @@
     "lib": ["ES2022", "DOM", "DOM.Iterable"],
     "skipLibCheck": true,
     "moduleResolution": "Bundler",
+    "baseUrl": ".",
+    "paths": { "@app/*": ["src/*"] },
     "allowImportingTsExtensions": true,
     "resolveJsonModule": true,
     "isolatedModules": true,
@@ -14,5 +16,6 @@
     "strict": true
   },
   "include": ["src/**/*.ts", "src/**/*.vue", "scripts/**/*.ts"],
+  "exclude": ["scripts/**/*.test.ts"],
   "references": [{ "path": "./tsconfig.node.json" }]
 }

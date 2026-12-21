@@ -1,5 +1,5 @@
 /* Choices are kept in this browser only, apart from the live app's own keys. */
-const STORE = 'true-scale-prototype';
+const STORE = 'dap-database';
 
 export function load<T>(key: string, fallback: T): T {
   try {
