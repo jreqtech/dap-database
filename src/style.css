@@ -1,12 +1,13 @@
 /* A clean catalog. The thin ledge under each photo is what remains of the shelf; it turns orange when a player is picked for compare. */
 :root {
   color-scheme: light;
+  --canvas: #f3f2ed;
   --page: #fff;
   --well: #f3f4f6;
   --line: #e3e5e9;
   --ledge: #cbd0d7;
   --ink: #17191d;
-  --quiet: #5b616b;
+  --quiet: #525a64;
   --blue: #2348c5;
   --blue-soft: #e9eefc;
   --on-blue: #fff;
@@ -33,11 +34,12 @@
   font-size: 16px;
   line-height: 1.45;
   color: var(--ink);
-  background: var(--page);
+  background: var(--canvas);
 }
 /* Dark keeps every size and position. Photos stay on a light well: most show dark players cut out on white, which vanish on a dark one. */
 :root[data-theme='dark'] {
   color-scheme: dark;
+  --canvas: #15171b;
   --page: #15171b;
   --well: #21242a;
   --line: #30343b;
@@ -106,6 +108,8 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
 .photo { display: grid; place-items: center; width: 100%; height: 100%; container-type: size; }
 .photo__fit { position: relative; display: block; width: min(100cqw, 100cqh * var(--ratio)); aspect-ratio: var(--ratio); overflow: hidden; }
 .photo img { position: absolute; max-width: none; display: block; }
+/* On the light canvas the photo is the only raised surface; its text sits straight on the canvas. */
+:root:not([data-theme='dark']) :is(.tile__photo, .player__photo, .neighbours__photo) { background: var(--page); }
 /* A photo that fills its file has its own backdrop. Multiply lets a white one disappear into the well. */
 .photo .has-backdrop { mix-blend-mode: multiply; }
 .photo__none { font-size: 13px; color: var(--quiet); }
@@ -124,7 +128,7 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
 .key .text-button { padding: 0; }
 
 /* Top bar */
-.top { position: relative; z-index: 30; display: flex; align-items: center; gap: 24px; padding: 11px var(--shell-edge); border-bottom: 1px solid var(--line); }
+.top { position: relative; z-index: 30; display: flex; align-items: center; gap: 24px; padding: 11px var(--shell-edge); border-bottom: 1px solid var(--line); background: var(--page); }
 .top__name { font-size: 19px; font-weight: 700; letter-spacing: -0.02em; text-decoration: none; white-space: nowrap; }
 .top__search { position: relative; display: flex; align-items: center; flex: 1; max-width: 520px; }
 .top__search svg { position: absolute; left: 12px; color: var(--quiet); }
@@ -163,7 +167,7 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
 .price { position: relative; white-space: nowrap; }
 
 /* Catalog heading and filter bar */
-.list > h1 { padding: 22px var(--shell-edge) 2px; font-size: 27px; }
+.list > h1 { padding: 22px var(--shell-edge) 2px; font-size: 27px; background: var(--page); }
 .list > h1 span { margin-left: 5px; color: var(--quiet); font-weight: 400; font-variant-numeric: tabular-nums; }
 .controls { position: sticky; top: 0; z-index: 20; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 20px; padding: 10px var(--shell-edge); background: var(--page); border-bottom: 1px solid var(--line); }
 .filters { display: flex; align-items: center; gap: 6px; }
@@ -276,7 +280,7 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
 .column-editor__save p:empty { display: none; }
 .table-tools .segments { max-width: 100%; overflow-x: auto; }
 /* Positioned, so text for screen readers inside it scrolls with the table and can't widen the page. */
-.table-scroll { position: relative; overflow: auto; max-height: calc(100vh - 140px); border: 1px solid var(--line); border-radius: var(--radius); }
+.table-scroll { position: relative; overflow: auto; max-height: calc(100vh - 140px); border: 1px solid var(--line); border-radius: var(--radius); background: var(--page); }
 .player-table { width: 100%; border-collapse: separate; border-spacing: 0; table-layout: fixed; font-size: 15px; font-variant-numeric: tabular-nums; }
 .player-table th, .player-table td { padding: 5px 10px; border-bottom: 1px solid var(--line); text-align: left; font-weight: 400; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .player-table thead th { position: sticky; top: 0; z-index: 3; height: 42px; background: var(--well); font-weight: 600; }
