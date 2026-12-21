@@ -28,6 +28,8 @@
   /* Catalog content width: the heading, filter bar and grid share this column on wide screens. */
   --shell: 1600px;
   --shell-edge: max(var(--edge), (100% - var(--shell)) / 2 + var(--edge));
+  /* The player and compare pages are narrower, so their lines stay readable. */
+  --reading-edge: max(var(--edge), (100% - 1440px) / 2 + var(--edge));
   --radius: 7px;
   --float: 0 0 0 1px rgb(23 25 29 / 0.09), 0 12px 32px rgb(23 25 29 / 0.16);
   font-family: 'Hanken Grotesk', 'Segoe UI', system-ui, sans-serif;
@@ -108,8 +110,8 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
 .photo { display: grid; place-items: center; width: 100%; height: 100%; container-type: size; }
 .photo__fit { position: relative; display: block; width: min(100cqw, 100cqh * var(--ratio)); aspect-ratio: var(--ratio); overflow: hidden; }
 .photo img { position: absolute; max-width: none; display: block; }
-/* On the light canvas the photo is the only raised surface; its text sits straight on the canvas. */
-:root:not([data-theme='dark']) :is(.tile__photo, .player__photo, .neighbours__photo) { background: var(--page); }
+/* Shelves of players sit on the light canvas, where the photo is the only raised surface. Pages for reading are white and keep the gray well. */
+:root:not([data-theme='dark']) :is(.tile__photo, .neighbours__photo) { background: var(--page); }
 /* A photo that fills its file has its own backdrop. Multiply lets a white one disappear into the well. */
 .photo .has-backdrop { mix-blend-mode: multiply; }
 .photo__none { font-size: 13px; color: var(--quiet); }
@@ -308,6 +310,7 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
 .dock__room { color: var(--quiet); font-size: 15px; }
 
 /* Player page */
+.player { background: var(--page); }
 .player__stage { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); column-gap: clamp(28px, 5vw, 80px); max-width: 1440px; margin-inline: auto; padding: 12px var(--edge) 0; }
 .back { grid-column: 1 / -1; justify-self: start; display: inline-flex; align-items: center; gap: 7px; min-height: 40px; margin-bottom: 6px; color: var(--quiet); text-decoration: none; }
 .back:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
@@ -326,7 +329,7 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
 .player__actions { display: flex; flex-wrap: wrap; gap: 10px; }
 .player__actions .compare-button { min-height: 42px; padding: 0 16px 0 12px; font-size: 16px; }
 .player__actions .button { min-height: 42px; }
-.player__body { max-width: 1440px; margin: 0 auto; padding: 44px var(--edge) 40px; }
+.player__body { max-width: 1440px; margin: 0 auto; padding: 44px var(--edge) 20px; }
 .player__jump { display: none; }
 .player__body h2, .spec-list h2 { outline: none; scroll-margin-top: 16px; }
 .player__body h2, .neighbours h2 { margin-bottom: 12px; font-size: 20px; }
@@ -365,7 +368,7 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
 .drawing__problems { max-width: 74ch; margin-top: 8px; font-size: 15px; }
 
 /* More players */
-.neighbours { max-width: 1440px; margin: 0 auto; padding: 0 var(--edge) 44px; }
+.neighbours { padding: 20px var(--reading-edge) 44px; background: var(--canvas); }
 .neighbours ul { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 14px; }
 .neighbours a { display: block; text-decoration: none; }
 .neighbours__photo { display: block; height: 116px; padding: 12px; border-radius: var(--radius) var(--radius) 0 0; border-bottom: 3px solid var(--ledge); background: var(--photo-well); }
@@ -376,7 +379,7 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
 .neighbours__keys { margin-top: 12px; font-size: 14px; }
 
 /* Compare page */
-.compare { max-width: 1440px; margin-inline: auto; padding: 22px var(--edge) 48px; }
+.compare { padding: 22px var(--reading-edge) 48px; background: var(--page); }
 .compare__head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 30px; }
 .compare__head h1 { font-size: 27px; }
 .compare__head .picker { flex: 0 1 400px; }
@@ -387,7 +390,7 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
 .compare__scroll-hint { display: none; }
 .compare__columns { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); padding-left: var(--label); }
 .compare__player { display: flex; align-items: center; gap: 12px; min-width: 0; padding: 8px 20px 8px 0; }
-.compare__photo { flex: none; width: 56px; height: 60px; padding: 5px; border-radius: var(--radius); background: var(--photo-well); }
+.compare__photo { flex: none; width: 120px; height: 120px; padding: 10px; border-radius: var(--radius); background: var(--photo-well); }
 .compare__player h2 { flex: 1; min-width: 0; font-size: 18px; overflow-wrap: anywhere; }
 .compare__player h2 a { text-decoration: none; }
 .compare__player h2 a:hover { text-decoration: underline; text-underline-offset: 3px; }
@@ -446,7 +449,13 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
   .tile__specs { padding-top: 6px; }
   .tile__foot { padding-top: 12px; }
 }
-@media (max-width: 1359px) { .grid { --columns: 4; } }
+@media (max-width: 1359px) {
+  .grid { --columns: 4; }
+  /* Three columns: a smaller photo and an icon-only button leave room for the name. */
+  .compare--3 .compare__photo { width: 84px; height: 88px; padding: 6px; }
+  .compare--3 .compare__change { padding: 0 8px; }
+  .compare--3 .compare__change span { display: none; }
+}
 @media (max-width: 1180px) {
   .player__specs, .player__more { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .top__suggest { display: none; }
@@ -455,13 +464,15 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
   .grid { --columns: 3; --row: 28px; column-gap: 20px; }
   .compare { --label: 148px; }
   .compare__player { gap: 9px; padding-right: 14px; }
-  .compare__photo { width: 40px; height: 48px; padding: 3px; }
+  .compare__photo { width: 72px; height: 80px; padding: 5px; }
+  .compare--3 .compare__photo { width: 64px; height: 72px; padding: 4px; }
   .compare__player h2 { font-size: 16px; }
   .compare__change { padding: 0 8px; }
   .compare__change span { display: none; }
   .compare-table th, .compare-table td { padding-right: 14px; font-size: 15px; }
 }
 @media (max-width: 860px) {
+  .compare--3 .compare__photo { width: 40px; height: 48px; padding: 3px; }
   .compare__scroll-hint { display: block; margin: 4px 0 8px; color: var(--quiet); font-size: 13px; }
   .top { flex-wrap: wrap; gap: 8px 14px; }
   .top__search { order: 3; flex: 1 1 calc(100% - 140px); max-width: none; }
@@ -517,7 +528,8 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
   .compare__names::-webkit-scrollbar, .compare__scroll::-webkit-scrollbar { display: none; }
   .compare__columns, .compare-table tr { display: grid; grid-template-columns: repeat(var(--n), var(--column-width)); width: calc(var(--n) * var(--column-width)); }
   .compare__player { gap: 6px; padding: 6px 8px 6px 0; }
-  .compare__photo { width: 26px; height: 36px; padding: 0; background: none; }
+  .compare__photo { width: 44px; height: 48px; padding: 0; background: none; }
+  .compare--3 .compare__photo { width: 26px; height: 36px; padding: 0; }
   .compare__player h2 { font-size: 15px; line-height: 1.15; }
   .compare__player h2 a > span, .compare__player h2 small { font-size: 13px; }
   .compare__change { justify-content: center; width: 32px; min-height: 40px; padding: 0; }
@@ -581,11 +593,13 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
   .compare--3 .compare__photo { display: none; }
 }
 @media (max-width: 380px) {
+  .compare__photo { width: 34px; height: 42px; }
   .tile__foot .compare-button { padding: 0 9px; }
   .tile__foot .compare-button svg { display: none; }
 }
 /* Two columns get too tight here, so each player becomes a row: photo beside its details. */
 @media (max-width: 359px) {
+  .compare__photo { width: 26px; height: 36px; }
   .compare__tools .segments button { padding: 0 7px; font-size: 15px; }
   .compare__tools .select select { padding: 0 3px; font-size: 14px; }
   .grid { --columns: 1; --row: 18px; }
