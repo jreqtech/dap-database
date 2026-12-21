@@ -86,6 +86,8 @@ See [docs/source-data-notes.md](docs/source-data-notes.md) for verification labe
 
 ## License And Attribution
 
+© JReqTech. Licensed CC BY-NC for others; commercial rights reserved.
+
 - Application code is licensed under the [MIT License](LICENSE).
 - Curated database content maintained by JReqTech is licensed under [Creative Commons Attribution-NonCommercial 4.0 International](DATA_LICENSE.md), unless otherwise stated.
 - Product images, trademarks, brand names, and manufacturer-owned materials remain owned by their respective rights holders.
