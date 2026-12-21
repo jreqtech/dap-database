@@ -15943,10 +15943,16 @@
     "cellular": false,
     "has4g": false,
     "has5g": false,
-    "bluetoothVersion": "5.0",
-    "bluetoothCodecs": [],
+    "bluetoothVersion": "5.1",
+    "bluetoothCodecs": [
+      "LDAC",
+      "aptX",
+      "UAT",
+      "AAC",
+      "SBC"
+    ],
     "usbDac": true,
-    "lineOut": false,
+    "lineOut": true,
     "coaxOut": false,
     "opticalOut": false,
     "balancedOutputType": "4.4mm",
@@ -15959,8 +15965,13 @@
     "dimensions": "86.9 x 60.6 x 21.6 mm",
     "pcmMax": "32-bit/384kHz",
     "dsdMax": "DSD256",
-    "mqa": false,
-    "streamingServices": [],
+    "mqa": true,
+    "streamingServices": [
+      "TIDAL",
+      "Qobuz",
+      "AirPlay receiver",
+      "DLNA"
+    ],
     "playerFeatures": [],
     "wifiBands": "2.4GHz",
     "usbPort": "USB-C / USB 2.0",
@@ -15978,7 +15989,7 @@
         "url": "https://www.linsoul.com/products/hiby-r3-pro-ii"
       }
     ],
-    "lastUpdated": "2026-07-22T13:14:27.913Z",
+    "lastUpdated": "2026-12-21T17:00:00+08:00",
     "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [
@@ -15999,7 +16010,7 @@
     "sourceUrl": "https://store.hiby.com/products/hiby-r3pro-ii",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official HiBy product page and manual. Exact naming is R3Pro II / R3 Pro II; this is distinct from R3 Pro, R3 II, and R3 Pro Saber. Headfonics confirms dimensions, weight, OS and battery life. | Official page confirms dual CS43198 DACs, 4x OPA1622 headphone amps, X1600E SoC, 160g weight, HiByOS Linux-based OS, and 21h tested playback. Exact R3 Pro II specification table lists 3.5mm PO maximum output power as 121mW and 4.4mm BAL maximum output power as 480mW; structured SE Power uses 121mW at 32Ω, while the existing BAL value remains 480mW at 32Ω. USB is USB-C with USB 2.0/OTG support, used for charging, data transfer, USB audio input/output, and S/PDIF output via adapter.",
+    "notes": "Verified - Official HiBy product page and manual. Exact naming is R3Pro II / R3 Pro II; this is distinct from R3 Pro, R3 II, and R3 Pro Saber. Headfonics confirms dimensions, weight, OS and battery life. | Official page confirms dual CS43198 DACs, 4x OPA1622 headphone amps, X1600E SoC, 160g weight, HiByOS Linux-based OS, and 21h tested playback. Exact R3 Pro II specification table lists 3.5mm PO maximum output power as 121mW and 4.4mm BAL maximum output power as 480mW; structured SE Power uses 121mW at 32Ω, while the existing BAL value remains 480mW at 32Ω. USB is USB-C with USB 2.0/OTG support, used for charging, data transfer, USB audio input/output, and S/PDIF output via adapter. | Dec 2026 correction: HiBy's June 2025 launch coverage (https://www.notebookcheck.net/HiBy-launches-petite-R3Pro-II-DAP-with-Ultrasuede-back-dual-DACs-quad-amps-DSD-LDAC-and-microSD-card-slot.1034048.0.html) and the Headfonics review list Bluetooth 5.1 with LDAC/aptX/UAT/AAC/SBC, a 3.5mm output switchable to line out, MQA 8x decoding, built-in TIDAL and Qobuz, and AirPlay/DLNA receiving; the official store page also lists line out. Bluetooth Version, Bluetooth Codecs, Line Out, MQA and Streaming Services were updated accordingly. Wi-Fi Bands (2.4GHz) is not confirmed by these sources. S/PDIF is available through USB-C with an adapter, so Coax Out stays FALSE.",
     "colors": [
       "Black",
       "White",
