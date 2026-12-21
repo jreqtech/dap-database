@@ -7,6 +7,7 @@ import { dapDetailHash } from '@app/utils/slugs';
 import { outputsShort, readSpec } from '../specs';
 import { price } from '../money';
 import { compareIds, shelves, visible } from '../store';
+import BuyMenu from './BuyMenu.vue';
 import CompareButton from './CompareButton.vue';
 import PriceText from './PriceText.vue';
 import ProductPhoto from './ProductPhoto.vue';
@@ -42,7 +43,7 @@ const priceWidth = computed(() => {
           </p>
           <div class="tile__foot">
             <strong v-if="hasValue(dap.msrpUsd)"><PriceText :msrp="dap.msrpUsd" /></strong><span v-else class="quiet">No price</span>
-            <CompareButton :dap="dap" />
+            <span class="tile__actions"><BuyMenu :dap="dap" /><CompareButton :dap="dap" /></span>
           </div>
         </li>
       </ul>
