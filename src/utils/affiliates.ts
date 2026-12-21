@@ -10,6 +10,8 @@ export interface AffiliateProgram {
   network?: string;
   hosts: string[];
   params: Record<string, string>;
+  /** Wording a program requires on pages that carry its links (Amazon Associates requires its own sentence). */
+  disclosure?: string;
 }
 
 // JSON imports type each program's params separately, so rebuild them as plain string maps.
@@ -61,6 +63,11 @@ export function splitShopLinks(officialStoreUrl: string, buyLinks: BuyLink[], pr
     regular: all.map((link) => (link.affiliate ? withoutAffiliate(link, programs) : link)),
     affiliate: all.filter((link) => link.affiliate),
   };
+}
+
+/** Required disclosure sentences for the programs among these links. */
+export function requiredDisclosures(links: BuyLink[], programs: AffiliateProgram[] = affiliatePrograms): string[] {
+  return [...new Set(links.map((link) => affiliateProgramFor(link.url, programs)?.disclosure).filter((text): text is string => Boolean(text)))];
 }
 
 export const shopRel = (link: BuyLink) => (link.affiliate ? 'sponsored noopener noreferrer' : 'noopener noreferrer nofollow');

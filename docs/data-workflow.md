@@ -74,7 +74,7 @@ Keep store URLs plain in the CSV. Affiliate codes live in `src/data/affiliates.j
 
 The site shows regular shops (the official store and non-affiliate retailers) as buttons, and affiliate shops after them as smaller text links labeled "Affiliate", with a disclosure line. Affiliate links use `rel="sponsored"`.
 
-To change or add a code, edit `src/data/affiliates.json` and regenerate the data. HiFiGo uses Refersion (`rfsn` parameter). Linsoul uses UpPromote (`sca_ref` parameter).
+To change or add a code, edit `src/data/affiliates.json` and regenerate the data. HiFiGo uses Refersion (`rfsn` parameter). Linsoul uses UpPromote (`sca_ref` parameter). Amazon US uses Amazon Associates (`tag` parameter); a program's `disclosure` sentence (Amazon requires one) is shown next to its links. Only amazon.com links get the tag; other Amazon regions need their own Associates IDs.
 
 ### HiFiGo Link Check
 

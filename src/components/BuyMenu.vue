@@ -3,11 +3,12 @@ import { computed, onBeforeUnmount, onMounted, ref } from 'vue';
 import { ExternalLink, ShoppingBag } from 'lucide-vue-next';
 import type { Dap } from '@app/types/dap';
 import { dapDisplayName } from '@app/utils/dapSpecs';
-import { shopRel, splitShopLinks } from '@app/utils/affiliates';
+import { requiredDisclosures, shopRel, splitShopLinks } from '@app/utils/affiliates';
 
 /** A shopping-bag button for catalog tiles (a bag, not a cart: nothing is added to a cart here). Disabled when no shop is listed. Opens the player's shops: plain links first, affiliate links after, labeled. */
 const props = defineProps<{ dap: Dap }>();
 const links = computed(() => splitShopLinks(props.dap.officialStoreUrl, props.dap.buyLinks));
+const extra = computed(() => requiredDisclosures(links.value.affiliate));
 const open = ref(false);
 const root = ref<HTMLElement | null>(null);
 const alignRight = ref(false);
@@ -51,7 +52,7 @@ onBeforeUnmount(() => { document.removeEventListener('click', outside); document
         <ul>
           <li v-for="link in links.affiliate" :key="link.url"><a :href="link.url" target="_blank" :rel="shopRel(link)">{{ link.label }}<ExternalLink :size="13" aria-hidden="true" /></a></li>
         </ul>
-        <p class="buy-menu__note">Only affiliate links earn JReqTech a commission.</p>
+        <p class="buy-menu__note">Only affiliate links earn JReqTech a commission.<template v-for="text in extra" :key="text">{{ ` ${text}` }}</template></p>
       </template>
     </div>
   </div>

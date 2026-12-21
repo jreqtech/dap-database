@@ -74,7 +74,8 @@
     "buyLinks": [
       {
         "label": "Amazon US",
-        "url": "https://www.amazon.com/dp/B0BZS29BVS"
+        "url": "https://www.amazon.com/dp/B0BZS29BVS?tag=jreqtech05-20",
+        "affiliate": true
       }
     ],
     "lastUpdated": "2026-07-23T15:02:00+08:00",
@@ -725,7 +726,8 @@
     "buyLinks": [
       {
         "label": "Amazon US",
-        "url": "https://www.amazon.com/dp/B0F6VR9TF2"
+        "url": "https://www.amazon.com/dp/B0F6VR9TF2?tag=jreqtech05-20",
+        "affiliate": true
       }
     ],
     "lastUpdated": "2026-07-23T03:10:02.451Z",
@@ -1426,7 +1428,8 @@
     "buyLinks": [
       {
         "label": "Amazon US",
-        "url": "https://www.amazon.com/dp/B0B2RC74C8"
+        "url": "https://www.amazon.com/dp/B0B2RC74C8?tag=jreqtech05-20",
+        "affiliate": true
       }
     ],
     "lastUpdated": "2026-07-20T13:47:30+08:00",
@@ -1635,7 +1638,8 @@
     "buyLinks": [
       {
         "label": "Amazon US",
-        "url": "https://www.amazon.com/dp/B0BZCZV6C5"
+        "url": "https://www.amazon.com/dp/B0BZCZV6C5?tag=jreqtech05-20",
+        "affiliate": true
       }
     ],
     "lastUpdated": "2026-07-20T13:47:30+08:00",
@@ -1743,7 +1747,8 @@
     "buyLinks": [
       {
         "label": "Amazon US",
-        "url": "https://www.amazon.com/dp/B09JWN12D5"
+        "url": "https://www.amazon.com/dp/B09JWN12D5?tag=jreqtech05-20",
+        "affiliate": true
       }
     ],
     "lastUpdated": "2026-07-20T13:47:30+08:00",
@@ -2662,7 +2667,8 @@
     "buyLinks": [
       {
         "label": "Amazon Store",
-        "url": "https://www.amazon.com/stores/HiBy/HiBy/page/D8ADD03D-2210-486E-929B-ECC04BB251EC"
+        "url": "https://www.amazon.com/stores/HiBy/HiBy/page/D8ADD03D-2210-486E-929B-ECC04BB251EC?tag=jreqtech05-20",
+        "affiliate": true
       },
       {
         "label": "HiBy AliExpress",
@@ -2964,7 +2970,8 @@
       },
       {
         "label": "Amazon US",
-        "url": "https://www.amazon.com/dp/B0DKTF38HX"
+        "url": "https://www.amazon.com/dp/B0DKTF38HX?tag=jreqtech05-20",
+        "affiliate": true
       }
     ],
     "lastUpdated": "2026-07-23T14:25:00+08:00",
@@ -3414,7 +3421,8 @@
     "buyLinks": [
       {
         "label": "Amazon US",
-        "url": "https://www.amazon.com/dp/B0D9821S9D"
+        "url": "https://www.amazon.com/dp/B0D9821S9D?tag=jreqtech05-20",
+        "affiliate": true
       }
     ],
     "lastUpdated": "2026-07-20T13:47:30+08:00",
@@ -3728,7 +3736,8 @@
     "buyLinks": [
       {
         "label": "Amazon US",
-        "url": "https://www.amazon.com/dp/B0CKM5XVLP"
+        "url": "https://www.amazon.com/dp/B0CKM5XVLP?tag=jreqtech05-20",
+        "affiliate": true
       }
     ],
     "lastUpdated": "2026-07-22T09:05:13.074Z",
@@ -4611,7 +4620,8 @@
     "buyLinks": [
       {
         "label": "Amazon US",
-        "url": "https://www.amazon.com/dp/B0FFSGSC9V"
+        "url": "https://www.amazon.com/dp/B0FFSGSC9V?tag=jreqtech05-20",
+        "affiliate": true
       }
     ],
     "lastUpdated": "2026-07-20T13:47:30+08:00",
@@ -4706,7 +4716,8 @@
     "buyLinks": [
       {
         "label": "Amazon US",
-        "url": "https://www.amazon.com/dp/B072C4YPCG"
+        "url": "https://www.amazon.com/dp/B072C4YPCG?tag=jreqtech05-20",
+        "affiliate": true
       }
     ],
     "lastUpdated": "2026-07-20T13:47:30+08:00",
@@ -4795,7 +4806,8 @@
     "buyLinks": [
       {
         "label": "Amazon US",
-        "url": "https://www.amazon.com/dp/B0GF7GS39W"
+        "url": "https://www.amazon.com/dp/B0GF7GS39W?tag=jreqtech05-20",
+        "affiliate": true
       }
     ],
     "lastUpdated": "2026-07-23T14:29:00+08:00",
@@ -6151,7 +6163,8 @@
     "buyLinks": [
       {
         "label": "Amazon US",
-        "url": "https://www.amazon.com/dp/B0BPQTF39Q"
+        "url": "https://www.amazon.com/dp/B0BPQTF39Q?tag=jreqtech05-20",
+        "affiliate": true
       }
     ],
     "lastUpdated": "2026-07-20T13:47:30+08:00",
@@ -6256,7 +6269,8 @@
       },
       {
         "label": "Amazon US",
-        "url": "https://www.amazon.com/dp/B0GZ8HXF48"
+        "url": "https://www.amazon.com/dp/B0GZ8HXF48?tag=jreqtech05-20",
+        "affiliate": true
       }
     ],
     "lastUpdated": "2026-07-20T13:47:30+08:00",
@@ -6359,7 +6373,8 @@
       },
       {
         "label": "Amazon US",
-        "url": "https://www.amazon.com/dp/B0DRSWJJCC"
+        "url": "https://www.amazon.com/dp/B0DRSWJJCC?tag=jreqtech05-20",
+        "affiliate": true
       }
     ],
     "lastUpdated": "2026-07-20T13:47:30+08:00",
@@ -6887,7 +6902,8 @@
       },
       {
         "label": "Amazon US",
-        "url": "https://www.amazon.com/dp/B0F7DQCC1Q"
+        "url": "https://www.amazon.com/dp/B0F7DQCC1Q?tag=jreqtech05-20",
+        "affiliate": true
       }
     ],
     "lastUpdated": "2026-07-23T14:38:00+08:00",
@@ -7700,7 +7716,8 @@
     "buyLinks": [
       {
         "label": "Amazon US",
-        "url": "https://www.amazon.com/dp/B0BS8493WY"
+        "url": "https://www.amazon.com/dp/B0BS8493WY?tag=jreqtech05-20",
+        "affiliate": true
       }
     ],
     "lastUpdated": "2026-07-23T15:12:00+08:00",
@@ -7890,7 +7907,8 @@
     "buyLinks": [
       {
         "label": "Amazon US",
-        "url": "https://www.amazon.com/dp/B0B354TW13"
+        "url": "https://www.amazon.com/dp/B0B354TW13?tag=jreqtech05-20",
+        "affiliate": true
       }
     ],
     "lastUpdated": "2026-07-22T13:22:56.419Z",
@@ -7984,7 +8002,8 @@
     "buyLinks": [
       {
         "label": "Amazon US",
-        "url": "https://www.amazon.com/Sony-NW-WM1ZM2-Signature-Premium-Digital/dp/B0B45DJ5RQ"
+        "url": "https://www.amazon.com/Sony-NW-WM1ZM2-Signature-Premium-Digital/dp/B0B45DJ5RQ?tag=jreqtech05-20",
+        "affiliate": true
       },
       {
         "label": "Audio46",
@@ -8193,7 +8212,8 @@
     "buyLinks": [
       {
         "label": "Amazon US",
-        "url": "https://www.amazon.com/Sony-NW-ZX707-Portable-Touchscreen-Bluetooth/dp/B0BS78BJBX"
+        "url": "https://www.amazon.com/Sony-NW-ZX707-Portable-Touchscreen-Bluetooth/dp/B0BS78BJBX?tag=jreqtech05-20",
+        "affiliate": true
       },
       {
         "label": "Sweetwater",
@@ -8287,7 +8307,8 @@
     "buyLinks": [
       {
         "label": "Amazon US",
-        "url": "https://www.amazon.com/dp/B07VWK4FP3"
+        "url": "https://www.amazon.com/dp/B07VWK4FP3?tag=jreqtech05-20",
+        "affiliate": true
       }
     ],
     "lastUpdated": "2026-07-22T13:25:17.694Z",
@@ -8384,7 +8405,8 @@
     "buyLinks": [
       {
         "label": "Amazon US",
-        "url": "https://www.amazon.com/dp/B0C86RZMX8"
+        "url": "https://www.amazon.com/dp/B0C86RZMX8?tag=jreqtech05-20",
+        "affiliate": true
       }
     ],
     "lastUpdated": "2026-07-23T14:42:00+08:00",
@@ -8477,7 +8499,8 @@
       },
       {
         "label": "Amazon US",
-        "url": "https://www.amazon.com/dp/B0CKSXLFNW"
+        "url": "https://www.amazon.com/dp/B0CKSXLFNW?tag=jreqtech05-20",
+        "affiliate": true
       }
     ],
     "lastUpdated": "2026-07-23T03:13:11.086Z",
@@ -8574,7 +8597,8 @@
       },
       {
         "label": "Amazon US",
-        "url": "https://www.amazon.com/dp/B0DM4SM46M"
+        "url": "https://www.amazon.com/dp/B0DM4SM46M?tag=jreqtech05-20",
+        "affiliate": true
       }
     ],
     "lastUpdated": "2026-07-20T14:58:19+08:00",
@@ -19956,7 +19980,8 @@
     "buyLinks": [
       {
         "label": "Amazon US",
-        "url": "https://www.amazon.com/dp/B0FKGBJHJB"
+        "url": "https://www.amazon.com/dp/B0FKGBJHJB?tag=jreqtech05-20",
+        "affiliate": true
       }
     ],
     "lastUpdated": "2026-07-20T16:58:09+08:00",
@@ -24343,7 +24368,8 @@
     "buyLinks": [
       {
         "label": "Amazon US",
-        "url": "https://www.amazon.com/SHANLING-Digital-JAN6418-AK4498EX-Qualcomm/dp/B0FR2MV8PC"
+        "url": "https://www.amazon.com/SHANLING-Digital-JAN6418-AK4498EX-Qualcomm/dp/B0FR2MV8PC?tag=jreqtech05-20",
+        "affiliate": true
       }
     ],
     "lastUpdated": "2026-07-20T09:22:44.757Z",

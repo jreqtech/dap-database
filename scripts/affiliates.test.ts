@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
-import { affiliatePrograms, splitShopLinks, withAffiliate, type AffiliateProgram } from '../src/utils/affiliates';
+import { affiliatePrograms, requiredDisclosures, splitShopLinks, withAffiliate, type AffiliateProgram } from '../src/utils/affiliates';
 import { appendLink, csvCells, editCsvCells } from './affiliates/csv-edit';
 import { handleOf, matchProducts, newMatches, replaceHifigoLink, type Row, type ShopifyProduct } from './affiliates/hifigo';
 
@@ -13,6 +13,12 @@ test('adds the affiliate code to links for a program store only', () => {
   assert.equal(withAffiliate({ label: 'HiFiGo', url: 'https://hifigo.com/products/x?rfsn=old' }, programs).url, 'https://hifigo.com/products/x?rfsn=123.abc');
   assert.deepEqual(withAffiliate({ label: 'Amazon', url: 'https://www.amazon.com/dp/B0' }, programs), { label: 'Amazon', url: 'https://www.amazon.com/dp/B0' });
   assert.equal(withAffiliate({ label: 'Fake', url: 'https://nothifigo.com/x' }, programs).affiliate, undefined);
+});
+
+test('Amazon US links get the Associates tag and its required disclosure; other Amazon regions do not', () => {
+  assert.equal(withAffiliate({ label: 'Amazon US', url: 'https://www.amazon.com/dp/B0C' }).url, 'https://www.amazon.com/dp/B0C?tag=jreqtech05-20');
+  assert.equal(withAffiliate({ label: 'Amazon AU', url: 'https://www.amazon.com.au/dp/B0C' }).affiliate, undefined);
+  assert.deepEqual(requiredDisclosures([withAffiliate({ label: 'Amazon US', url: 'https://www.amazon.com/dp/B0C' })]), ['As an Amazon Associate I earn from qualifying purchases.']);
 });
 
 test('the HiFiGo program carries a Refersion code', () => {
