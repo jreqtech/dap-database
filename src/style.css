@@ -280,12 +280,9 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
 .buy-menu { position: relative; }
 .buy-menu__button { position: relative; }
 /* Buy and its placeholder share one width, so Compare lines up across every tile. */
-/* On tiles, Compare is the quieter action: no border until hovered or picked, so Buy leads. */
-.tile__foot .compare-button:not(.is-on) { border-color: transparent; background: none; color: var(--quiet); }
-.tile__foot .compare-button:not(.is-on):hover { border-color: var(--ledge); color: var(--ink); }
-.buy-menu__button { display: inline-flex; align-items: center; justify-content: center; width: 36px; min-height: 34px; padding: 0; border: 1px solid var(--ledge); border-radius: var(--radius); background: var(--page); color: var(--ink); cursor: pointer; }
-.buy-menu__button:hover:not([aria-disabled]), .buy-menu__button[aria-expanded='true'] { border-color: var(--ink); }
-.buy-menu__button[aria-disabled] { color: var(--ledge); border-style: dashed; cursor: default; }
+.buy-menu__button { display: inline-flex; align-items: center; justify-content: center; width: 34px; min-height: 34px; padding: 0; border: 0; border-radius: var(--radius); background: none; color: var(--quiet); cursor: pointer; }
+.buy-menu__button:hover:not([aria-disabled]), .buy-menu__button[aria-expanded='true'] { background: var(--well); color: var(--ink); }
+.buy-menu__button[aria-disabled] { color: var(--ledge); cursor: default; }
 /* A small label above the bag on hover or keyboard focus (and on tap, which focuses it), hidden while the menu is open.
    aria-disabled rather than disabled, so the empty bag can still show why it does nothing. */
 .buy-menu__button::after { content: attr(data-tip); position: absolute; left: 50%; bottom: calc(100% + 6px); z-index: 21; padding: 4px 8px; border-radius: 6px; background: var(--ink); color: var(--on-ink); font-size: 12px; font-weight: 500; line-height: 1.3; white-space: nowrap; transform: translateX(-50%); opacity: 0; pointer-events: none; transition: opacity 0.12s 0.15s; }
@@ -644,8 +641,6 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
   .tile__foot .compare-button { padding: 0 9px; }
   .tile__foot .compare-button svg { display: none; }
   .tile__actions { gap: 4px; }
-  .tile__foot .compare-button:not(.is-on) { padding: 0 4px; }
-  .tile__foot .compare-button:not(.is-on) svg { display: inline; }
 }
 /* Two columns get too tight here, so each player becomes a row: photo beside its details. */
 @media (max-width: 359px) {
