@@ -263,7 +263,8 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
 .tile__name small { margin-left: 5px; font-size: 15px; font-weight: 400; letter-spacing: 0; color: var(--quiet); }
 .tile__specs { padding-top: 5px; font-size: 14px; line-height: 1.45; color: var(--quiet); }
 .tile__specs span { display: block; overflow-wrap: anywhere; text-wrap: pretty; }
-.tile__foot { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 8px; padding-top: 10px; }
+/* Price on its own line, buttons under it, on every tile, so long prices never push the buttons around. */
+.tile__foot { display: flex; flex-direction: column; align-items: start; justify-content: end; gap: 4px; padding-top: 10px; }
 .tile__foot > :first-child { line-height: 34px; white-space: nowrap; }
 .tile__foot strong { font-size: 17px; font-weight: 650; font-variant-numeric: tabular-nums; }
 .tile__foot .compare-button { position: relative; z-index: 1; }
@@ -279,9 +280,6 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
 .buy-menu__label { display: flex; align-items: center; gap: 6px; margin: 8px 8px 2px; padding-top: 8px; border-top: 1px solid var(--line); font-size: 13px; color: var(--quiet); }
 .buy-menu__panel .buy-menu__label + ul a { color: var(--blue); font-size: 14px; }
 .buy-menu__note { margin: 4px 8px 2px; font-size: 12px; color: var(--quiet); }
-[data-prices='very-long'] .tile__foot { flex-direction: column; align-items: start; justify-content: end; gap: 2px; }
-@media (max-width: 1180px), (min-width: 1360px) and (max-width: 1480px) { [data-prices='long'] .tile__foot { flex-direction: column; align-items: start; justify-content: end; gap: 2px; } }
-@media (max-width: 680px) { [data-prices='medium'] .tile__foot { flex-direction: column; align-items: start; justify-content: end; gap: 2px; } }
 
 /* Table */
 .table-view { padding: 16px var(--edge) 40px; }
@@ -609,6 +607,7 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
   .tile__foot { gap: 4px; }
   .tile__foot > :first-child { line-height: 40px; }
   .tile__foot .compare-button { min-height: 40px; padding: 0 9px 0 6px; gap: 3px; }
+  .tile__foot .buy-menu__button { min-height: 40px; }
   .neighbours__keys { display: none; }
   .dock { gap: 6px 12px; }
   .dock ul { flex-wrap: nowrap; gap: 8px; width: 100%; }
