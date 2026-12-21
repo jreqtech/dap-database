@@ -13,6 +13,7 @@ import { appendLink, csvCells, editCsvCells } from './csv-edit';
  *
  *   npm run affiliates:hifigo                  report only (tmp/hifigo-links-report.md)
  *   npm run affiliates:hifigo -- --write       also add confident matches to daps.csv
+ *   npm run affiliates:hifigo -- --prune       also remove HiFiGo links that return 404
  *   npm run affiliates:hifigo -- --catalog f   use a saved products.json instead of fetching
  */
 
@@ -128,10 +129,16 @@ export function newMatches(rows: Row[], products: ShopifyProduct[], gone: Set<st
   return matchProducts(rows.filter((row) => hifigoLinks(row).every((url) => gone.has(url))), products, rows);
 }
 
+/** The row's buy links without the given URLs. */
+export function removeLinks(buyLinks: string, gone: Set<string>): string {
+  const items = buyLinks.split(';').map((item) => item.trim()).filter(Boolean);
+  const kept = items.filter((item) => !gone.has(item.slice(item.indexOf('|') + 1).trim()));
+  return kept.length === items.length ? buyLinks : kept.join('; ');
+}
+
 /** The row's buy links with dead HiFiGo links removed and the new one added. */
 export function replaceHifigoLink(buyLinks: string, url: string, gone: Set<string>): string {
-  const kept = buyLinks.split(';').map((item) => item.trim()).filter((item) => item && !gone.has(item.slice(item.indexOf('|') + 1).trim()));
-  return appendLink(kept.join('; '), LABEL, url);
+  return appendLink(removeLinks(buyLinks, gone), LABEL, url);
 }
 
 async function getJson(url: string): Promise<{ status: number; body: unknown }> {
@@ -211,6 +218,7 @@ async function main() {
   const csvPath = resolve(root, 'src/data/daps.csv');
   const args = process.argv.slice(2);
   const write = args.includes('--write');
+  const prune = args.includes('--prune');
   const catalogFile = args.includes('--catalog') ? args[args.indexOf('--catalog') + 1] : '';
 
   const csv = readFileSync(csvPath, 'utf8');
@@ -232,12 +240,13 @@ async function main() {
   const gone = new Set(checks.filter((check) => check.state === 'missing').map((check) => check.url));
   const matches = newMatches(rows, catalog, gone);
 
-  if (write) {
-    const edits = matches.filter((match) => match.confident).map((match) => ({
-      row: match.row.index,
-      column: column('buy_links'),
-      value: replaceHifigoLink(match.row.buyLinks, match.url, gone),
-    }));
+  if (write || prune) {
+    const replaced = new Map(write ? matches.filter((match) => match.confident).map((match) => [match.row.index, match.url]) : []);
+    const edits = rows.flatMap((row) => {
+      const url = replaced.get(row.index);
+      const value = url ? replaceHifigoLink(row.buyLinks, url, gone) : prune ? removeLinks(row.buyLinks, gone) : row.buyLinks;
+      return value === row.buyLinks ? [] : [{ row: row.index, column: column('buy_links'), value }];
+    });
     writeFileSync(csvPath, editCsvCells(csv, table, edits));
   }
 

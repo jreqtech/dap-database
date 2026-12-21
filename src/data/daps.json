@@ -1634,11 +1634,6 @@
     "officialStoreUrl": "https://www.aliexpress.com/item/1005001651566947.html",
     "buyLinks": [
       {
-        "label": "HiFiGo",
-        "url": "https://hifigo.com/products/fiio-m15s?rfsn=8393475.dcd124",
-        "affiliate": true
-      },
-      {
         "label": "Amazon US",
         "url": "https://www.amazon.com/dp/B0BZCZV6C5"
       }
@@ -1746,11 +1741,6 @@
     "officialUrl": "https://www.fiio.com/m17_parameters",
     "officialStoreUrl": "",
     "buyLinks": [
-      {
-        "label": "HiFiGo",
-        "url": "https://hifigo.com/products/fiio-m17?rfsn=8393475.dcd124",
-        "affiliate": true
-      },
       {
         "label": "Amazon US",
         "url": "https://www.amazon.com/dp/B09JWN12D5"
@@ -1966,13 +1956,7 @@
     "storageExpansionMax": "2TB",
     "officialUrl": "https://www.fiio.com/m23_parameters",
     "officialStoreUrl": "https://www.aliexpress.com/item/3256806585212542.html",
-    "buyLinks": [
-      {
-        "label": "HiFiGo",
-        "url": "https://hifigo.com/products/fiio-m23?rfsn=8393475.dcd124",
-        "affiliate": true
-      }
-    ],
+    "buyLinks": [],
     "lastUpdated": "2026-07-20T13:47:30+08:00",
     "lastUpdatedCommit": "43ec4695c444866b7a20731ab85adfe5b916ad31",
     "buyNotes": "FiiO release post identifies this as the M23 AliExpress Official Store link.",
@@ -2072,13 +2056,7 @@
     "storageExpansionMax": "2TB",
     "officialUrl": "https://www.fiio.com/m23_parameters",
     "officialStoreUrl": "https://www.aliexpress.com/item/3256806585212542.html",
-    "buyLinks": [
-      {
-        "label": "HiFiGo",
-        "url": "https://hifigo.com/products/fiio-m23?rfsn=8393475.dcd124",
-        "affiliate": true
-      }
-    ],
+    "buyLinks": [],
     "lastUpdated": "2026-07-23T14:09:00+08:00",
     "lastUpdatedCommit": "43ec4695c444866b7a20731ab85adfe5b916ad31",
     "buyNotes": "FiiO release post identifies this as the M23 AliExpress Official Store link for both M23 material versions.",
@@ -3125,11 +3103,6 @@
     "officialStoreUrl": "https://guide.hiby.com/en/docs/products/audio_player/hiby_r3ii_2025/spec",
     "buyLinks": [
       {
-        "label": "HiFiGo",
-        "url": "https://hifigo.com/products/hiby-r3ii-2025?rfsn=8393475.dcd124",
-        "affiliate": true
-      },
-      {
         "label": "Linsoul",
         "url": "https://www.linsoul.com/products/hiby-r3ii-2025"
       }
@@ -3434,11 +3407,6 @@
     "officialUrl": "https://store.hiby.com/products/hiby-r4",
     "officialStoreUrl": "https://store.hiby.com/products/hiby-r4",
     "buyLinks": [
-      {
-        "label": "HiFiGo",
-        "url": "https://hifigo.com/products/hiby-r4?rfsn=8393475.dcd124",
-        "affiliate": true
-      },
       {
         "label": "Amazon US",
         "url": "https://www.amazon.com/dp/B0D9821S9D"
@@ -3753,11 +3721,6 @@
     "officialStoreUrl": "https://store.hiby.com/products/r6-pro-ii-gen-2",
     "buyLinks": [
       {
-        "label": "HiFiGo",
-        "url": "https://hifigo.com/products/hiby-r6-pro-ii?rfsn=8393475.dcd124",
-        "affiliate": true
-      },
-      {
         "label": "Amazon US",
         "url": "https://www.amazon.com/dp/B0CKM5XVLP"
       }
@@ -4063,13 +4026,7 @@
     "storageExpansionMax": "under 2TB",
     "officialUrl": "https://store.hiby.com/products/hiby-rs6-aluminum-alloy-ver",
     "officialStoreUrl": "https://store.hiby.com/products/hiby-rs6-aluminum-alloy-ver",
-    "buyLinks": [
-      {
-        "label": "HiFiGo",
-        "url": "https://hifigo.com/products/hiby-rs6?rfsn=8393475.dcd124",
-        "affiliate": true
-      }
-    ],
+    "buyLinks": [],
     "lastUpdated": "2026-07-20T13:47:30+08:00",
     "lastUpdatedCommit": "43ec4695c444866b7a20731ab85adfe5b916ad31",
     "buyNotes": "",
@@ -4448,13 +4405,7 @@
     "storageExpansionMax": "512GB",
     "officialUrl": "https://www.hidizs.net/products/ap80-pro-fully-balanced-lossless-music-player",
     "officialStoreUrl": "https://www.hidizs.net/products/ap80-pro-fully-balanced-lossless-music-player",
-    "buyLinks": [
-      {
-        "label": "HiFiGo",
-        "url": "https://hifigo.com/products/hidizs-ap80-pro-fully-balanced-portable-music-player-dap?rfsn=8393475.dcd124",
-        "affiliate": true
-      }
-    ],
+    "buyLinks": [],
     "lastUpdated": "2026-07-20T13:47:30+08:00",
     "lastUpdatedCommit": "43ec4695c444866b7a20731ab85adfe5b916ad31",
     "buyNotes": "",
@@ -4651,11 +4602,6 @@
     "officialUrl": "https://www.hidizs.net/products/ap80-pro-x-fully-balanced-lossless-music-player-ayfk",
     "officialStoreUrl": "",
     "buyLinks": [
-      {
-        "label": "HiFiGo",
-        "url": "https://hifigo.com/products/hidizs-ap80-pro-x-portable-balanced-mqa-music-player?rfsn=8393475.dcd124",
-        "affiliate": true
-      },
       {
         "label": "Amazon US",
         "url": "https://www.amazon.com/dp/B0FFSGSC9V"
@@ -5568,13 +5514,7 @@
     "storageExpansionMax": "2TB",
     "officialUrl": "https://ibasso.com/product/dx180/",
     "officialStoreUrl": "https://ibasso.com/product/dx180/",
-    "buyLinks": [
-      {
-        "label": "HiFiGo",
-        "url": "https://hifigo.com/products/ibasso-dx180?rfsn=8393475.dcd124",
-        "affiliate": true
-      }
-    ],
+    "buyLinks": [],
     "lastUpdated": "2026-07-23T14:34:00+08:00",
     "lastUpdatedCommit": "43ec4695c444866b7a20731ab85adfe5b916ad31",
     "buyNotes": "Official iBasso store product page added; existing HiFiGo buy link kept.",
@@ -9983,13 +9923,7 @@
     "storageExpansionMax": "1TB",
     "officialUrl": "https://en.cayin.cn/features/7/15/623.html",
     "officialStoreUrl": "",
-    "buyLinks": [
-      {
-        "label": "HiFiGo",
-        "url": "https://hifigo.com/products/cayin-n3ultra?rfsn=8393475.dcd124",
-        "affiliate": true
-      }
-    ],
+    "buyLinks": [],
     "lastUpdated": "2026-07-20T13:47:30+08:00",
     "lastUpdatedCommit": "43ec4695c444866b7a20731ab85adfe5b916ad31",
     "buyNotes": "",
@@ -10585,13 +10519,7 @@
     "storageExpansionMax": "1TB",
     "officialUrl": "https://en.cayin.cn/features/7/15/592.html",
     "officialStoreUrl": "",
-    "buyLinks": [
-      {
-        "label": "HiFiGo",
-        "url": "https://hifigo.com/products/cayin-n7?rfsn=8393475.dcd124",
-        "affiliate": true
-      }
-    ],
+    "buyLinks": [],
     "lastUpdated": "2026-07-20T13:47:30+08:00",
     "lastUpdatedCommit": "43ec4695c444866b7a20731ab85adfe5b916ad31",
     "buyNotes": "",
@@ -10686,13 +10614,7 @@
     "storageExpansionMax": "512GB",
     "officialUrl": "https://en.cayin.cn/features/7/15/338.html",
     "officialStoreUrl": "",
-    "buyLinks": [
-      {
-        "label": "HiFiGo",
-        "url": "https://hifigo.com/products/cayinn8-vacuum-tube-dap-portable-player-dsd256-pcm32bit-384khz?rfsn=8393475.dcd124",
-        "affiliate": true
-      }
-    ],
+    "buyLinks": [],
     "lastUpdated": "2026-07-23T00:00:00+08:00",
     "lastUpdatedCommit": "25c558d8646de64396e1590c6ba4cf9ac6caf705",
     "buyNotes": "",
@@ -11174,13 +11096,7 @@
     "storageExpansionMax": "2TB",
     "officialUrl": "http://m.lotoo.cn/en/6k-index.html",
     "officialStoreUrl": "",
-    "buyLinks": [
-      {
-        "label": "HiFiGo",
-        "url": "https://hifigo.com/products/lotoo-paw-6000-hifi-high-res-lossless-digital-music-player-dap?rfsn=8393475.dcd124",
-        "affiliate": true
-      }
-    ],
+    "buyLinks": [],
     "lastUpdated": "2026-07-23T00:00:00+08:00",
     "lastUpdatedCommit": "25c558d8646de64396e1590c6ba4cf9ac6caf705",
     "buyNotes": "",
@@ -11283,13 +11199,7 @@
     "storageExpansionMax": "1TB",
     "officialUrl": "",
     "officialStoreUrl": "",
-    "buyLinks": [
-      {
-        "label": "HiFiGo",
-        "url": "https://hifigo.com/products/luxury-precision-p6-64gb-pcm1704k-r2r-dac-portable-music-player-dap?rfsn=8393475.dcd124",
-        "affiliate": true
-      }
-    ],
+    "buyLinks": [],
     "lastUpdated": "2026-07-23T02:37:48.877Z",
     "lastUpdatedCommit": "",
     "buyNotes": "",
@@ -11384,13 +11294,7 @@
     "storageExpansionMax": "1TB",
     "officialUrl": "",
     "officialStoreUrl": "",
-    "buyLinks": [
-      {
-        "label": "HiFiGo",
-        "url": "https://hifigo.com/products/luxury-precision-p6-pro-discrete-r2r-portable-audio-player?rfsn=8393475.dcd124",
-        "affiliate": true
-      }
-    ],
+    "buyLinks": [],
     "lastUpdated": "2026-07-22T14:20:44.120Z",
     "lastUpdatedCommit": "",
     "buyNotes": "",
@@ -12129,13 +12033,7 @@
     "storageExpansionMax": "2TB",
     "officialUrl": "https://guide.hiby.com/en/docs/products/audio_player/hiby_r2ii/spec",
     "officialStoreUrl": "",
-    "buyLinks": [
-      {
-        "label": "HiFiGo",
-        "url": "https://hifigo.com/products/hiby-r2-ii?rfsn=8393475.dcd124",
-        "affiliate": true
-      }
-    ],
+    "buyLinks": [],
     "lastUpdated": "2026-07-20T09:27:42.877Z",
     "lastUpdatedCommit": "089c7b0f71b01dbd6211f339442c8327b925230e",
     "buyNotes": "",
@@ -12756,13 +12654,7 @@
     "storageExpansionMax": "2TB",
     "officialUrl": "",
     "officialStoreUrl": "",
-    "buyLinks": [
-      {
-        "label": "HiFiGo",
-        "url": "https://hifigo.com/products/hiby-r6-2020-new-version?rfsn=8393475.dcd124",
-        "affiliate": true
-      }
-    ],
+    "buyLinks": [],
     "lastUpdated": "2026-07-20T13:47:30+08:00",
     "lastUpdatedCommit": "43ec4695c444866b7a20731ab85adfe5b916ad31",
     "buyNotes": "",
@@ -14047,13 +13939,7 @@
     "storageExpansionMax": "256GB",
     "officialUrl": "",
     "officialStoreUrl": "",
-    "buyLinks": [
-      {
-        "label": "HiFiGo",
-        "url": "https://hifigo.com/products/luxury-and-precision-lp6-32bit-384khz-hifi-lossless-dsd-music-player?rfsn=8393475.dcd124",
-        "affiliate": true
-      }
-    ],
+    "buyLinks": [],
     "lastUpdated": "2026-07-23T16:18:00+08:00",
     "lastUpdatedCommit": "43ec4695c444866b7a20731ab85adfe5b916ad31",
     "buyNotes": "",
@@ -16017,11 +15903,6 @@
     "officialStoreUrl": "",
     "buyLinks": [
       {
-        "label": "HiFiGo",
-        "url": "https://hifigo.com/products/hiby-r3-pro-ii?rfsn=8393475.dcd124",
-        "affiliate": true
-      },
-      {
         "label": "Linsoul",
         "url": "https://www.linsoul.com/products/hiby-r3-pro-ii"
       }
@@ -16344,13 +16225,7 @@
     "storageExpansionMax": "2TB",
     "officialUrl": "",
     "officialStoreUrl": "",
-    "buyLinks": [
-      {
-        "label": "HiFiGo",
-        "url": "https://hifigo.com/products/hiby-r8-flagship-portable-4g-music-player?rfsn=8393475.dcd124",
-        "affiliate": true
-      }
-    ],
+    "buyLinks": [],
     "lastUpdated": "2026-07-23T00:00:00+08:00",
     "lastUpdatedCommit": "25c558d8646de64396e1590c6ba4cf9ac6caf705",
     "buyNotes": "HiFiGo listing describes the 4G / 6GB / 128GB configuration; used only for shared audio/output specs on this 4GB / 64GB aluminum-alloy row.",

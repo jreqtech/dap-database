@@ -84,7 +84,7 @@ To change or add a code, edit `src/data/affiliates.json` and regenerate the data
 - possible matches to check by hand (a longer model name such as "Pro II" follows, several listings fit, or the model has more than one row),
 - existing links that are gone or sold out.
 
-It changes nothing unless you pass `--write`, which adds only the confident matches to `buy_links`. Review the diff, then run `npm run generate:data`.
+It changes nothing unless you pass `--write`, which adds only the confident matches to `buy_links` (replacing a dead HiFiGo link on the same player), or `--prune`, which removes HiFiGo links that return 404. Review the diff, then run `npm run generate:data`.
 
 The HiFiGo Link Check workflow runs this report every Monday and keeps one open issue labeled `affiliate-links` up to date. It never edits the database.
 
