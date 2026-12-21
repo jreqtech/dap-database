@@ -1,21 +1,19 @@
 <script setup lang="ts">
-import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue';
+import { computed, defineAsyncComponent, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue';
 import { LayoutGrid, Search, Table2, X } from 'lucide-vue-next';
-import csv from '@app/data/daps.csv?raw';
-import DapDetailsModal from '@app/components/DapDetailsModal.vue';
-import SpreadsheetView from '@app/components/SpreadsheetView.vue';
-import type { Dap } from '@app/types/dap';
 import { dapDisplayName } from '@app/utils/dapSpecs';
 import { chips, clearFilters, compareHash, compareIds, dapBySlug, daps, filters, route, sort, sortById, sortOptions, grouped, groupBy, view, visible } from './store';
 import CompareDock from './components/CompareDock.vue';
-import ComparePage from './components/ComparePage.vue';
 import CurrencyMenu from './components/CurrencyMenu.vue';
 import FilterBar from './components/FilterBar.vue';
-import PlayerPage from './components/PlayerPage.vue';
 import PlayerTable from './components/PlayerTable.vue';
 import ProductGrid from './components/ProductGrid.vue';
 import SiteFooter from './components/SiteFooter.vue';
 import ThemeMenu from './components/ThemeMenu.vue';
+
+const ComparePage = defineAsyncComponent(() => import('./components/ComparePage.vue'));
+const PlayerPage = defineAsyncComponent(() => import('./components/PlayerPage.vue'));
+const DataSheetRoute = defineAsyncComponent(() => import('./components/DataSheetRoute.vue'));
 
 const search = ref<HTMLInputElement | null>(null);
 function showResults() {
@@ -67,39 +65,6 @@ watch([route, player], () => {
 const sortId = computed(() => `${sort.value.key}:${sort.value.direction}`);
 const isListedSort = computed(() => sortOptions.some((option) => option.id === sortId.value));
 
-/* The audit keeps the app's own component and logic. audit.css gives it the new look. */
-const auditDap = ref<Dap | null>(null);
-watch(route, () => { auditDap.value = null; });
-function parseCsv(text: string): string[][] {
-  const rows: string[][] = [[]];
-  let cell = '';
-  let quoted = false;
-  for (let i = 0; i < text.length; i += 1) {
-    const char = text[i];
-    if (char === '"') {
-      if (quoted && text[i + 1] === '"') {
-        cell += '"';
-        i += 1;
-      } else {
-        quoted = !quoted;
-      }
-    } else if (!quoted && (char === ',' || char === '\n' || char === '\r')) {
-      rows[rows.length - 1].push(cell);
-      cell = '';
-      if (char === '\r' && text[i + 1] === '\n') i += 1;
-      if (char !== ',') rows.push([]);
-    } else {
-      cell += char;
-    }
-  }
-  rows[rows.length - 1].push(cell);
-  return rows;
-}
-const csvRows = parseCsv(csv.trimEnd());
-const rawFields = computed(() => {
-  const cells = csvRows[daps.findIndex((dap) => dap.id === auditDap.value?.id) + 1] ?? [];
-  return csvRows[0].map((label, index) => ({ label, value: cells[index] ?? '' }));
-});
 </script>
 
 <template>
@@ -151,10 +116,7 @@ const rawFields = computed(() => {
 
   <PlayerPage v-if="route.name === 'player'" :slug="route.slug" />
   <ComparePage v-else-if="route.name === 'compare'" />
-  <div v-else-if="route.name === 'sheet'" class="audit">
-    <SpreadsheetView :csv="csv" :daps="daps" @open-dap="auditDap = $event" />
-    <DapDetailsModal :dap="auditDap" sheet-mode :raw-fields="rawFields" @close="auditDap = null" />
-  </div>
+  <DataSheetRoute v-else-if="route.name === 'sheet'" />
 
   <SiteFooter v-if="route.name !== 'sheet'" :class="{ 'has-dock': compareIds.length && route.name !== 'compare' }" />
   <CompareDock v-if="route.name === 'players' || route.name === 'player'" />

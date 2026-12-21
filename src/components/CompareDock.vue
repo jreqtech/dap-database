@@ -18,7 +18,8 @@ const picks = computed(() => compareIds.value.map((id) => dapById.get(id)!));
     </ul>
     <div class="dock__actions">
       <button type="button" class="button button--plain" @click="compareIds = []">Clear</button>
-      <a class="button button--compare" :href="compareHash">{{ picks.length === 1 ? 'Open compare' : `Compare ${picks.length} players` }}</a>
+      <a v-if="picks.length >= 2" class="button button--compare" :href="compareHash">Open compare</a>
+      <span v-else class="dock__wait">Select 1 more to compare</span>
       <span v-if="picks.length < MAX_COMPARE" class="dock__room">Room for {{ MAX_COMPARE - picks.length }} more</span>
     </div>
   </aside>

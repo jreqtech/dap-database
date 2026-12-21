@@ -14,11 +14,11 @@ The approved Vue/TypeScript application is now the maintained production UI. The
 | Details | Accessible modal with technical specs, source, review, buying, feature and raw audit views | Linkable detail page with grouped specs, source and research notes, reviews, buying links/notes, playback features, size drawing, and keyboard navigation. The CSV audit sheet still opens the original raw-field modal |
 | Compare | Linkable two/three-player table, product identifiers, sticky mobile names, differences and source links | Linkable up to three players, sticky identifiers, replace/remove controls, difference modes, unknown/missing/unsupported states, size drawing, sources, reviews and shops |
 | Table | Sortable table with four presets, reorder/visibility customization and local persistence | Same four presets and customization, plus up to five saved sets |
-| Routes | `#/`, `#/dap/<slug>`, and `#/compare?daps=<slug,...>`; `#/sheet` audit address | Same addresses and slug lookup; header keeps a Data sheet link |
+| Routes | `#/`, `#/dap/<slug>`, and `#/compare?daps=<slug,...>`; `#/sheet` audit address | Same addresses and slug lookup. `#/sheet` remains direct-access only and is absent from public navigation |
 | Contributions | Missing DAP and correction issue links | Both workflows remain in the footer; missing-DAP link is also in the header |
 | Accessibility | Labels, keyboard support, dialog behavior, and horizontally scrollable comparison | Named filter controls and regions, focus handling for detail navigation, keyboard shortcuts, accessible size and comparison regions, and mobile scroll guidance |
 
-The earlier uncommitted redesign added a direct compare action to each card and a mobile horizontal-scroll hint. The approved grid already has a compare-selection button and dock, so its compare action remains available; the mobile comparison hint has been carried over. The earlier navigation's Data sheet link is also retained.
+The earlier uncommitted redesign added a direct compare action to each card and a mobile horizontal-scroll hint. The approved grid already has a compare-selection button and dock, so its compare action remains available; the mobile comparison hint has been carried over. The internal Data Sheet is intentionally omitted from public navigation while retaining its direct route.
 
 ## Data and pricing
 
@@ -26,7 +26,8 @@ The UI reads the existing JSON generated from the CSV. No product records, sourc
 
 ## Validation status
 
-- `npm test`: 97 tests passed, including currency, presets, size, spec-state, and theme checks against production files.
-- `npm run build`: type-check and production build passed. Vite reports the existing large JavaScript chunk advisory.
+- `npm test`: 101 tests passed, including currency calendar-date validation, compare-tray navigation, presets, size, spec-state, and theme checks against production files.
+- `npm run build`: type-check and production build passed. Player, compare and Data Sheet routes are lazy-loaded. The initial JavaScript fell from 1,559.95 kB minified / 353.23 kB gzip to 975.31 kB / 206.99 kB. The initial entry and Data Sheet chunk (565.19 kB / 141.74 kB) both exceed Vite's 500 kB threshold; the Data Sheet bundle is excluded from the initial catalog load.
+- Browser viewport checks: pending. No rendered screenshot or browser interaction result is claimed.
 - Browser viewport checks at 320, 390, 430, 768, 1280, 1440, 1920, and 2560px: pending. Chrome and Edge headless startup could not create an isolated browser profile in this environment. No rendered screenshot or browser interaction result is claimed.
 - Safari, Firefox, real phones and screen readers remain untested.

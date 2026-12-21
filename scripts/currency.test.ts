@@ -35,6 +35,18 @@ test('damaged answers are refused, and damaged rows are left out', () => {
   assert.deepEqual(Object.keys(partly.rates).filter((code) => ['CAD', 'GBP', 'INR'].includes(code)), []);
 });
 
+test('impossible calendar dates are rejected in provider answers and cached rates', () => {
+  const currencies = [['USD', 'US dollar'], ['PHP', 'Philippine peso']]
+    .map(([iso_code, name]) => ({ iso_code, name, type: 'currency' }));
+  assert.throws(() => parseRates([{ date: '2026-02-31', base: 'USD', quote: 'PHP', rate: 65 }], currencies, NOW));
+  assert.equal(isUsable({
+    fetchedAt: NOW,
+    rates: { PHP: { code: 'PHP', name: 'Philippine peso', rate: 65, date: '2026-02-31' } },
+  }, NOW), false);
+  assert.equal(parseRates([{ date: '2024-02-29', base: 'USD', quote: 'PHP', rate: 65 }], currencies, NOW).rates.PHP.date, '2024-02-29');
+  assert.throws(() => parseRates([{ date: '2025-02-29', base: 'USD', quote: 'PHP', rate: 65 }], currencies, NOW));
+});
+
 test('conversion multiplies the USD price and says it is approximate', () => {
   assert.deepEqual(priceText(649.99, table.rates.PHP), { text: '₱41,693', approximate: true, usd: '$649.99' });
   assert.deepEqual(priceText(649.99, table.rates.JPY), { text: '¥104,973', approximate: true, usd: '$649.99' });
