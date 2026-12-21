@@ -29,7 +29,7 @@ const priceWidth = computed(() => {
     <section v-for="(shelf, index) in shelves" :key="`${shelf.name}-${index}`" class="shelf">
       <h2 v-if="shelf.name" class="shelf__name">{{ shelf.name }} <span>{{ shelf.daps.length }}</span></h2>
       <ul class="grid">
-        <li v-for="dap in shelf.daps" :key="dap.id" class="tile" :class="{ 'is-picked': compareIds.includes(dap.id) }">
+        <li v-for="dap in shelf.daps" :key="dap.id" class="tile" :class="{ 'is-picked': compareIds.includes(dap.id), 'is-discontinued': dap.status.toLowerCase() === 'discontinued' }">
           <div class="tile__photo">
             <ProductPhoto :dap="dap" decorative />
             <span v-if="dap.status.toLowerCase() !== 'active'" class="status" :class="`status--${dap.status.toLowerCase()}`" :title="getStatusBadgeMeta(dap.status).title">{{ dap.status }}</span>
