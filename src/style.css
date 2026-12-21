@@ -255,7 +255,7 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
 .tile:hover .tile__photo { border-color: var(--ink); }
 .tile.is-picked .tile__photo { border-color: var(--orange); }
 .tile__top { display: flex; justify-content: space-between; gap: 8px; padding-top: 10px; font-size: 14px; color: var(--quiet); font-variant-numeric: tabular-nums; }
-.tile__top span + span { font-size: 13px; opacity: 0.75; }
+.tile__top span + span { font-size: 13px; }
 .tile__name { padding-top: 1px; font-size: 18px; line-height: 1.25; overflow-wrap: anywhere; }
 .tile__name a { text-decoration: none; }
 .tile__name a::after { content: ''; position: absolute; inset: 0 0 var(--row); border-radius: var(--radius); }
