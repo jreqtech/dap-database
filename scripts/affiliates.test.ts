@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import { affiliatePrograms, requiredDisclosures, splitShopLinks, withAffiliate, type AffiliateProgram } from '../src/utils/affiliates';
 import { appendLink, csvCells, editCsvCells } from './affiliates/csv-edit';
-import { handleOf, matchProducts, newMatches, replaceHifigoLink, type Row, type ShopifyProduct } from './affiliates/hifigo';
+import { handleOf, matchProducts, newMatches, replaceStoreLink, type Row, type ShopifyProduct } from './affiliates/shop-links';
 
 const programs: AffiliateProgram[] = [{ store: 'HiFiGo', hosts: ['hifigo.com'], params: { rfsn: '123.abc' } }];
 
@@ -55,6 +55,12 @@ test('matches HiFiGo products to players by brand and the longest model name', (
   assert.equal(found(3)[0]?.url, 'https://hifigo.com/products/ak-sp3000');
 });
 
+test('a sold-out listing is flagged for a person, not added', () => {
+  const [match] = matchProducts([row(0, 'Cayin', 'N8iii')], [{ title: 'Cayin N8iii', handle: 'cayin-n8iii', variants: [{ available: false }] }]);
+  assert.equal(match.confident, false);
+  assert.match(match.reason, /sold out/);
+});
+
 test('skips players that already have a HiFiGo link and flags duplicate listings', () => {
   const rows = [row(0, 'FiiO', 'M21', { buyLinks: 'HiFiGo|https://hifigo.com/products/fiio-m21' }), row(1, 'FiiO', 'JM21')];
   const matches = newMatches(rows, [product('FiiO M21', 'fiio-m21'), product('FiiO JM21', 'fiio-jm21'), product('FiiO JM21 Gift Set', 'fiio-jm21-set')]);
@@ -79,7 +85,7 @@ test('editing one CSV cell leaves the rest of the file untouched', () => {
 
 test('a dead HiFiGo link is replaced, other shops are kept', () => {
   const dead = 'https://hifigo.com/products/old-handle';
-  assert.equal(replaceHifigoLink(`Amazon US|https://www.amazon.com/dp/B0; HiFiGo|${dead}`, 'https://hifigo.com/products/new', new Set([dead])), 'Amazon US|https://www.amazon.com/dp/B0; HiFiGo|https://hifigo.com/products/new');
+  assert.equal(replaceStoreLink(`Amazon US|https://www.amazon.com/dp/B0; HiFiGo|${dead}`, 'https://hifigo.com/products/new', new Set([dead])), 'Amazon US|https://www.amazon.com/dp/B0; HiFiGo|https://hifigo.com/products/new');
   const rows = [row(0, 'FiiO', 'M23', { buyLinks: `HiFiGo|${dead}` })];
   assert.equal(newMatches(rows, [product('FiiO M23 Player', 'fiio-m23-player')]).length, 0, 'a working link is left alone');
   assert.equal(newMatches(rows, [product('FiiO M23 Player', 'fiio-m23-player')], new Set([dead]))[0]?.confident, true);

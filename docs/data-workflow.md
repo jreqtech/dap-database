@@ -76,17 +76,17 @@ The site shows regular shops (the official store and non-affiliate retailers) as
 
 To change or add a code, edit `src/data/affiliates.json` and regenerate the data. HiFiGo uses Refersion (`rfsn` parameter). Linsoul uses UpPromote (`sca_ref` parameter). Amazon US uses Amazon Associates (`tag` parameter); a program's `disclosure` sentence (Amazon requires one) is shown next to its links. Only amazon.com links get the tag; other Amazon regions need their own Associates IDs.
 
-### HiFiGo Link Check
+### Shop Link Check
 
-`npm run affiliates:hifigo` reads HiFiGo's portable player collection (a Shopify catalog), matches products to players by brand and model, and checks the HiFiGo links already in the CSV. It writes `tmp/hifigo-links-report.md` with:
+`npm run shops:links -- --store <hifigo|linsoul|bloom|moon>` reads that shop's whole Shopify catalog, skips accessories, amp cards, used and open-box listings, matches products to players by brand and the longest model name, and checks that shop's links already in the CSV. It writes `tmp/<store>-links-report.md` with:
 
-- new links it is confident about,
-- possible matches to check by hand (a longer model name such as "Pro II" follows, several listings fit, or the model has more than one row),
+- new links it is confident about (in stock, one listing, one database row),
+- possible matches to check by hand (a longer model name such as "Pro II" follows, several listings fit, the model has more than one row, or the listing is sold out),
 - existing links that are gone or sold out.
 
-It changes nothing unless you pass `--write`, which adds only the confident matches to `buy_links` (replacing a dead HiFiGo link on the same player), or `--prune`, which removes HiFiGo links that return 404. Review the diff, then run `npm run generate:data`.
+It changes nothing unless you pass `--write`, which adds only the confident matches to `buy_links` (replacing a dead link to the same shop), or `--prune`, which removes that shop's links that return 404. Review the diff, then run `npm run generate:data`. `npm run affiliates:hifigo` is a shortcut for the HiFiGo check.
 
-The HiFiGo Link Check workflow runs this report every Monday and keeps one open issue labeled `affiliate-links` up to date. It never edits the database.
+The Shop Link Check workflow runs this for every shop each Monday and keeps one open issue per shop, labeled `affiliate-links`, up to date. It never edits the database.
 
 ## Optional Player Features
 

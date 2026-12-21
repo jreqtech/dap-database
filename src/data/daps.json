@@ -301,6 +301,10 @@
       {
         "label": "Moon Audio",
         "url": "https://www.moon-audio.com/products/a-ultima-sp3000m-dap-music-player"
+      },
+      {
+        "label": "Bloom Audio",
+        "url": "https://bloomaudio.com/products/astell-kern-ak-sp3000m-dap"
       }
     ],
     "lastUpdated": "2026-07-23T14:02:00+08:00",
@@ -3423,6 +3427,11 @@
         "label": "Amazon US",
         "url": "https://www.amazon.com/dp/B0D9821S9D?tag=jreqtech05-20",
         "affiliate": true
+      },
+      {
+        "label": "Linsoul",
+        "url": "https://www.linsoul.com/products/hiby-r4?sca_ref=11811544.Nzaze8ARTE",
+        "affiliate": true
       }
     ],
     "lastUpdated": "2026-07-20T13:47:30+08:00",
@@ -3842,6 +3851,11 @@
       {
         "label": "HiFiGo",
         "url": "https://hifigo.com/products/hiby-r8ii?rfsn=8393475.dcd124",
+        "affiliate": true
+      },
+      {
+        "label": "Linsoul",
+        "url": "https://www.linsoul.com/products/hiby-r8-ii?sca_ref=11811544.Nzaze8ARTE",
         "affiliate": true
       }
     ],
@@ -6066,6 +6080,10 @@
         "label": "HiFiGo",
         "url": "https://hifigo.com/products/ibasso-dx340?rfsn=8393475.dcd124",
         "affiliate": true
+      },
+      {
+        "label": "Bloom Audio",
+        "url": "https://bloomaudio.com/products/ibasso-dx340"
       }
     ],
     "lastUpdated": "2026-07-20T13:47:30+08:00",
@@ -7197,7 +7215,13 @@
     "storageExpansionMax": "2TB",
     "officialUrl": "https://en.shanling.com/article-IntroM6U.html",
     "officialStoreUrl": "",
-    "buyLinks": [],
+    "buyLinks": [
+      {
+        "label": "Amazon US",
+        "url": "https://www.amazon.com/dp/B0B9SHS5H2?tag=jreqtech05-20",
+        "affiliate": true
+      }
+    ],
     "lastUpdated": "2026-07-22T13:20:28.894Z",
     "lastUpdatedCommit": "",
     "buyNotes": "",
@@ -9355,6 +9379,10 @@
       {
         "label": "Astell&Kern UK",
         "url": "https://astellnkern.co.uk/products/pd20"
+      },
+      {
+        "label": "Bloom Audio",
+        "url": "https://bloomaudio.com/products/astell-kern-pd20"
       }
     ],
     "lastUpdated": "2026-07-20T09:40:18.367Z",
@@ -9669,6 +9697,10 @@
         "label": "HiFiGo",
         "url": "https://hifigo.com/products/ibasso-dx270-r2r-ultra?rfsn=8393475.dcd124",
         "affiliate": true
+      },
+      {
+        "label": "Bloom Audio",
+        "url": "https://bloomaudio.com/products/ibasso-dx270"
       }
     ],
     "lastUpdated": "2026-07-20T09:40:18.367Z",
@@ -9963,7 +9995,12 @@
     "storageExpansionMax": "1TB",
     "officialUrl": "https://en.cayin.cn/features/7/15/623.html",
     "officialStoreUrl": "",
-    "buyLinks": [],
+    "buyLinks": [
+      {
+        "label": "Bloom Audio",
+        "url": "https://bloomaudio.com/products/cayin-n3ultra-dap"
+      }
+    ],
     "lastUpdated": "2026-07-20T13:47:30+08:00",
     "lastUpdatedCommit": "43ec4695c444866b7a20731ab85adfe5b916ad31",
     "buyNotes": "",
@@ -10453,6 +10490,10 @@
         "label": "HiFiGo",
         "url": "https://hifigo.com/products/cayin-n6iii?rfsn=8393475.dcd124",
         "affiliate": true
+      },
+      {
+        "label": "Bloom Audio",
+        "url": "https://bloomaudio.com/products/cayin-n6iii-dap"
       }
     ],
     "lastUpdated": "2026-07-20T09:26:21.914Z",
@@ -16377,6 +16418,10 @@
         "label": "HiFiGo",
         "url": "https://hifigo.com/products/ibasso-dx260mk2?rfsn=8393475.dcd124",
         "affiliate": true
+      },
+      {
+        "label": "Bloom Audio",
+        "url": "https://bloomaudio.com/products/ibasso-dx260mk2"
       }
     ],
     "lastUpdated": "2026-07-23T03:17:38.580Z",
@@ -20252,7 +20297,13 @@
     "storageExpansionMax": "128GB",
     "officialUrl": "",
     "officialStoreUrl": "",
-    "buyLinks": [],
+    "buyLinks": [
+      {
+        "label": "Linsoul",
+        "url": "https://www.linsoul.com/products/xduoo-x2s?sca_ref=11811544.Nzaze8ARTE",
+        "affiliate": true
+      }
+    ],
     "lastUpdated": "2026-08-12T11:17:37+08:00",
     "lastUpdatedCommit": "",
     "buyNotes": "",
@@ -20509,6 +20560,10 @@
         "label": "HiFiGo",
         "url": "https://hifigo.com/products/xduoo-x5?rfsn=8393475.dcd124",
         "affiliate": true
+      },
+      {
+        "label": "Bloom Audio",
+        "url": "https://bloomaudio.com/products/xduoo-x5"
       }
     ],
     "lastUpdated": "2026-08-12T11:17:37+08:00",
@@ -21032,6 +21087,10 @@
         "label": "HiFiGo",
         "url": "https://hifigo.com/products/fiio-m33-r2r?rfsn=8393475.dcd124",
         "affiliate": true
+      },
+      {
+        "label": "Bloom Audio",
+        "url": "https://bloomaudio.com/products/fiio-m33"
       }
     ],
     "lastUpdated": "2026-07-20T09:40:18.367Z",
@@ -24853,6 +24912,10 @@
       {
         "label": "Moon Audio",
         "url": "https://www.moon-audio.com/products/sp4000t-quad-tube-reference-dap"
+      },
+      {
+        "label": "Bloom Audio",
+        "url": "https://bloomaudio.com/products/astell-kern-a-ultima-sp4000t"
       }
     ],
     "lastUpdated": "2026-07-20T12:18:02.596Z",
@@ -25493,6 +25556,11 @@
         "label": "HiFiGo",
         "url": "https://hifigo.com/products/shanling-onix-waltz-xm10-ltd?rfsn=8393475.dcd124",
         "affiliate": true
+      },
+      {
+        "label": "Linsoul",
+        "url": "https://www.linsoul.com/products/onix-waltz-xm10-ltd?sca_ref=11811544.Nzaze8ARTE",
+        "affiliate": true
       }
     ],
     "lastUpdated": "2026-07-23T13:52:00+08:00",
@@ -25668,6 +25736,11 @@
         "label": "HiFiGo",
         "url": "https://hifigo.com/products/hiby-rs2-ii-r2r?rfsn=8393475.dcd124",
         "affiliate": true
+      },
+      {
+        "label": "Linsoul",
+        "url": "https://www.linsoul.com/products/hiby-rs2-ii?sca_ref=11811544.Nzaze8ARTE",
+        "affiliate": true
       }
     ],
     "lastUpdated": "2026-10-21T11:21:59+08:00",
@@ -25765,7 +25838,16 @@
     "storageExpansionMax": "",
     "officialUrl": "https://www.sony.jp/walkman/products/NW-ZX900/spec.html",
     "officialStoreUrl": "https://electronics.sony.com/audio/walkman-digital-recorders/walkman-mp3-players/p/nwzx900",
-    "buyLinks": [],
+    "buyLinks": [
+      {
+        "label": "Bloom Audio",
+        "url": "https://bloomaudio.com/products/sony-nw-zx900-walkman"
+      },
+      {
+        "label": "Moon Audio",
+        "url": "https://www.moon-audio.com/products/sony-nw-zx900"
+      }
+    ],
     "lastUpdated": "2026-12-21T16:30:00+08:00",
     "lastUpdatedCommit": "",
     "buyNotes": "",
@@ -25858,7 +25940,16 @@
     "storageExpansionMax": "",
     "officialUrl": "https://www.sony.jp/walkman/products/NW-WM1AM3/spec.html",
     "officialStoreUrl": "https://electronics.sony.com/audio/walkman-digital-recorders/walkman-mp3-players/p/nwwm1am3",
-    "buyLinks": [],
+    "buyLinks": [
+      {
+        "label": "Bloom Audio",
+        "url": "https://bloomaudio.com/products/sony-nw-wm1am3-walkman"
+      },
+      {
+        "label": "Moon Audio",
+        "url": "https://www.moon-audio.com/products/sony-nw-wm1am3-walkman-digital-audio-player"
+      }
+    ],
     "lastUpdated": "2026-12-21T16:30:00+08:00",
     "lastUpdatedCommit": "",
     "buyNotes": "",
@@ -25951,7 +26042,16 @@
     "storageExpansionMax": "",
     "officialUrl": "https://www.sony.jp/walkman/products/NW-WM1ZM3/spec.html",
     "officialStoreUrl": "https://electronics.sony.com/audio/walkman-digital-recorders/walkman-mp3-players/p/nwwm1zm3",
-    "buyLinks": [],
+    "buyLinks": [
+      {
+        "label": "Bloom Audio",
+        "url": "https://bloomaudio.com/products/sony-nw-wm1zm3-walkman"
+      },
+      {
+        "label": "Moon Audio",
+        "url": "https://www.moon-audio.com/products/sony-nw-wm1zm3-flagship-hi-res-walkman-dap-moon-audio"
+      }
+    ],
     "lastUpdated": "2026-12-21T16:30:00+08:00",
     "lastUpdatedCommit": "",
     "buyNotes": "",
@@ -26043,6 +26143,10 @@
       {
         "label": "Bloom Audio",
         "url": "https://bloomaudio.com/collections/astell-kern/products/astell-kern-pd5"
+      },
+      {
+        "label": "Moon Audio",
+        "url": "https://www.moon-audio.com/products/astell-kern-pd5-digital-audio-player"
       }
     ],
     "lastUpdated": "2026-12-21T16:30:00+08:00",
