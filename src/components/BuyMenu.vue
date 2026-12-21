@@ -35,11 +35,11 @@ onBeforeUnmount(() => { document.removeEventListener('click', outside); document
     <button
       type="button"
       class="buy-menu__button"
-      :disabled="!links.regular.length"
+      :aria-disabled="links.regular.length ? undefined : 'true'"
       :aria-expanded="links.regular.length ? open : undefined"
-      :aria-label="links.regular.length ? `Where to buy ${dapDisplayName(dap)}` : `No shops listed for ${dapDisplayName(dap)}`"
-      :title="links.regular.length ? 'Where to buy' : 'No shops listed yet'"
-      @click="toggle"
+      :aria-label="links.regular.length ? `Where to buy ${dapDisplayName(dap)}` : `No shops listed yet for ${dapDisplayName(dap)}`"
+      :data-tip="links.regular.length ? 'Where to buy' : 'No shops listed yet'"
+      @click="links.regular.length && toggle()"
     >
       <ShoppingBag :size="16" aria-hidden="true" />
     </button>
