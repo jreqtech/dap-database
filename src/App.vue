@@ -112,7 +112,6 @@ const rawFields = computed(() => {
     <nav aria-label="Main">
       <a href="#/" :aria-current="route.name === 'players' || route.name === 'player' ? 'page' : undefined">Players</a>
       <a :href="compareHash" :aria-current="route.name === 'compare' ? 'page' : undefined">Compare<b v-if="compareIds.length">{{ compareIds.length }}</b></a>
-      <a href="#/sheet" :aria-current="route.name === 'sheet' ? 'page' : undefined">Data sheet</a>
       <a class="top__suggest" href="https://github.com/jreqtech/dap-database/issues/new?template=missing-dap.yml" target="_blank" rel="noopener noreferrer">Suggest a player</a>
     </nav>
     <div class="top__settings"><CurrencyMenu /><ThemeMenu /></div>
