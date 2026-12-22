@@ -620,8 +620,8 @@
     "balancedOutputType": "4.4mm",
     "sePowerLoad": "32 ohms",
     "balPowerLoad": "32 ohms",
-    "seOutputImpedanceOhm": "",
-    "balOutputImpedanceOhm": "",
+    "seOutputImpedanceOhm": "<1 ohms",
+    "balOutputImpedanceOhm": "<1.5 ohms",
     "seOutputVoltageVrms": "",
     "balOutputVoltageVrms": "",
     "displaySize": "4.7in",
@@ -655,10 +655,10 @@
         "affiliate": true
       }
     ],
-    "lastUpdated": "2026-07-23T03:09:02.153Z",
-    "lastUpdatedCommit": "43ec4695c444866b7a20731ab85adfe5b916ad31",
-    "lastVerified": "",
-    "lastVerifiedSource": "",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
+    "lastVerified": "2026-12-22",
+    "lastVerifiedSource": "https://www.fiio.com/jm21_parameters",
     "buyNotes": "FiiO release post identifies this as the JM21 4GB/64GB AliExpress Official Store link.",
     "reviewLinks": [
       {
@@ -670,7 +670,7 @@
     "sourceUrl": "https://www.fiio.com/jm21_parameters",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: FiiO's exact JM21 parameter page verifies Snapdragon 680, Android 13, dual CS43198 DACs, dual SGM8262 op-amps, microSD up to 2TB, 3.5mm SE and 4.4mm balanced outputs, 245mW SE and 700mW balanced at 32 ohms in high gain, Bluetooth 5.0 with the listed TX/RX codec sets, dual-band Wi-Fi, USB DAC, line out, coaxial out through the shared 3.5mm port, 4.7in display, 156g weight, 120.7 x 68 x 13 mm dimensions, local PCM up to 32-bit/384kHz, native DSD256, USB-C, Sky Blue / Black colors, and the 4GB/64GB configuration with 3100mAh battery and 16h SE / 12.5h balanced runtime. | Battery runtime detail from prior data: 16h SE / 12.5h BAL. Streaming services: FiiO states the JM21 uses custom Android 13 and allows installation of major streaming music apps or other third-party apps; the 4GB/64GB refresh announcement says all other specifications remain unchanged from the base JM21, so this Android streaming-app support applies to the refresh as well.",
+    "notes": "Verified - Official: FiiO's exact JM21 parameter page verifies Snapdragon 680, Android 13, dual CS43198 DACs, dual SGM8262 op-amps, microSD up to 2TB, 3.5mm SE and 4.4mm balanced outputs, 245mW SE and 700mW balanced at 32 ohms in high gain, Bluetooth 5.0 with the listed TX/RX codec sets, dual-band Wi-Fi, USB DAC, line out, coaxial out through the shared 3.5mm port, 4.7in display, 156g weight, 120.7 x 68 x 13 mm dimensions, local PCM up to 32-bit/384kHz, native DSD256, USB-C, Sky Blue / Black colors, and the 4GB/64GB configuration with 3100mAh battery and 16h SE / 12.5h balanced runtime. | Battery runtime detail from prior data: 16h SE / 12.5h BAL. Streaming services: FiiO states the JM21 uses custom Android 13 and allows installation of major streaming music apps or other third-party apps; the 4GB/64GB refresh announcement says all other specifications remain unchanged from the base JM21, so this Android streaming-app support applies to the refresh as well. | Data check 2026-12-22: Output impedance from the official parameter page.",
     "colors": [
       "Sky Blue",
       "Black"
@@ -732,8 +732,8 @@
     "balancedOutputType": "4.4mm",
     "sePowerLoad": "32 ohms",
     "balPowerLoad": "32 ohms",
-    "seOutputImpedanceOhm": "",
-    "balOutputImpedanceOhm": "",
+    "seOutputImpedanceOhm": "<1 ohms",
+    "balOutputImpedanceOhm": "<1.5 ohms",
     "seOutputVoltageVrms": "",
     "balOutputVoltageVrms": "",
     "displaySize": "4.7in",
@@ -767,10 +767,10 @@
         "affiliate": true
       }
     ],
-    "lastUpdated": "2026-07-23T03:10:02.451Z",
-    "lastUpdatedCommit": "43ec4695c444866b7a20731ab85adfe5b916ad31",
-    "lastVerified": "",
-    "lastVerifiedSource": "",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
+    "lastVerified": "2026-12-22",
+    "lastVerifiedSource": "https://www.fiio.com/jm21_parameters",
     "buyNotes": "FiiO Head-Fi sponsor post identifies this as the JM21 AliExpress official-store listing for the original version.",
     "reviewLinks": [
       {
@@ -786,7 +786,7 @@
     "sourceUrl": "https://www.fiio.com/jm21_parameters",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: FiiO's exact JM21 parameter page verifies Snapdragon 680, Android 13, dual CS43198 DACs, dual SGM8262 op-amps, microSD up to 2TB, 3.5mm SE and 4.4mm balanced outputs, 245mW SE and 700mW balanced at 32 ohms in high gain, Bluetooth 5.0 with the listed TX/RX codec sets, dual-band Wi-Fi, USB DAC, line out, coaxial out through the shared 3.5mm port, 4.7in display, 156g weight, 120.7 x 68 x 13 mm dimensions, local PCM up to 32-bit/384kHz, native DSD256, USB-C, Sky Blue / Black colors, and the 3GB/32GB configuration with 2400mAh battery and 12.5h SE / 9.5h balanced runtime. | Battery runtime detail from prior data: 12.5h SE / 9.5h BAL. Streaming services: FiiO states the JM21 uses custom Android 13 and allows installation of major streaming music apps or other third-party apps; FiiO recommends focusing on streaming music apps on the 3GB RAM model because Android 13 uses more memory.",
+    "notes": "Verified - Official: FiiO's exact JM21 parameter page verifies Snapdragon 680, Android 13, dual CS43198 DACs, dual SGM8262 op-amps, microSD up to 2TB, 3.5mm SE and 4.4mm balanced outputs, 245mW SE and 700mW balanced at 32 ohms in high gain, Bluetooth 5.0 with the listed TX/RX codec sets, dual-band Wi-Fi, USB DAC, line out, coaxial out through the shared 3.5mm port, 4.7in display, 156g weight, 120.7 x 68 x 13 mm dimensions, local PCM up to 32-bit/384kHz, native DSD256, USB-C, Sky Blue / Black colors, and the 3GB/32GB configuration with 2400mAh battery and 12.5h SE / 9.5h balanced runtime. | Battery runtime detail from prior data: 12.5h SE / 9.5h BAL. Streaming services: FiiO states the JM21 uses custom Android 13 and allows installation of major streaming music apps or other third-party apps; FiiO recommends focusing on streaming music apps on the 3GB RAM model because Android 13 uses more memory. | Data check 2026-12-22: Output impedance from the official parameter page.",
     "colors": [
       "Sky Blue",
       "Black"
@@ -846,7 +846,7 @@
     "balancedOutputType": "",
     "sePowerLoad": "32 ohms",
     "balPowerLoad": "",
-    "seOutputImpedanceOhm": "",
+    "seOutputImpedanceOhm": "<2 ohms",
     "balOutputImpedanceOhm": "",
     "seOutputVoltageVrms": "",
     "balOutputVoltageVrms": "",
@@ -866,10 +866,10 @@
     "officialUrl": "https://www.fiio.com/m7_parameters",
     "officialStoreUrl": "",
     "buyLinks": [],
-    "lastUpdated": "2026-07-20T13:47:30+08:00",
-    "lastUpdatedCommit": "43ec4695c444866b7a20731ab85adfe5b916ad31",
-    "lastVerified": "",
-    "lastVerifiedSource": "",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
+    "lastVerified": "2026-12-22",
+    "lastVerifiedSource": "https://www.fiio.com/m7_parameters",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -885,7 +885,7 @@
     "sourceUrl": "https://www.fiio.com/m7_parameters",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: FiiO's exact M7 parameter page verifies the Exynos 7270, deeply customized Android, ES9018Q2C, 768MB RAM, 4GB ROM, 1880mAh battery, one microSD slot with theoretical 2TB expansion, 3.5mm shared headphone/line output, 40mW at 32 ohms, Bluetooth 4.2 with the listed TX/RX codecs, no Wi-Fi, USB DAC, 3.2in display, 116g weight, 52 x 109 x 13 mm dimensions, PCM to 24-bit/192kHz, DSD64, USB-C, 20h 3.5mm playback, and Black / Silver / Red / Blue colors.",
+    "notes": "Verified - Official: FiiO's exact M7 parameter page verifies the Exynos 7270, deeply customized Android, ES9018Q2C, 768MB RAM, 4GB ROM, 1880mAh battery, one microSD slot with theoretical 2TB expansion, 3.5mm shared headphone/line output, 40mW at 32 ohms, Bluetooth 4.2 with the listed TX/RX codecs, no Wi-Fi, USB DAC, 3.2in display, 116g weight, 52 x 109 x 13 mm dimensions, PCM to 24-bit/192kHz, DSD64, USB-C, 20h 3.5mm playback, and Black / Silver / Red / Blue colors. | Data check 2026-12-22: Output impedance from the official parameter page.",
     "colors": [
       "Black",
       "Silver",
@@ -1918,8 +1918,8 @@
     "balancedOutputType": "4.4mm",
     "sePowerLoad": "32 ohms",
     "balPowerLoad": "32 ohms",
-    "seOutputImpedanceOhm": "",
-    "balOutputImpedanceOhm": "",
+    "seOutputImpedanceOhm": "<1 ohms",
+    "balOutputImpedanceOhm": "<1.5 ohms",
     "seOutputVoltageVrms": "",
     "balOutputVoltageVrms": "",
     "displaySize": "4.7in",
@@ -1948,10 +1948,10 @@
         "affiliate": true
       }
     ],
-    "lastUpdated": "2026-07-20T13:47:30+08:00",
-    "lastUpdatedCommit": "43ec4695c444866b7a20731ab85adfe5b916ad31",
-    "lastVerified": "",
-    "lastVerifiedSource": "",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
+    "lastVerified": "2026-12-22",
+    "lastVerifiedSource": "https://www.fiio.com/m21_parameters",
     "buyNotes": "FiiO Head-Fi sponsor post identifies this as the M21 AliExpress official-store listing.",
     "reviewLinks": [
       {
@@ -1967,7 +1967,7 @@
     "sourceUrl": "https://www.fiio.com/m21_parameters",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: FiiO's exact M21 parameter page verifies Snapdragon 680, Android 13, 4GB/64GB, quad CS43198 with OPA1692 and SGM8262-2 stages, 4000mAh battery, 3.5mm PO/LO/SPDIF and 4.4mm balanced PO/LO, Bluetooth 5.0 with listed TX/RX codecs, dual-band Wi-Fi, USB DAC, 4.7in display, 193g, 68 x 121 x 17 mm, local PCM to 32-bit/384kHz and DSD256, Android apps/AirPlay/DLNA, USB-C data plus dedicated USB-C power input, 15h SE / 12.5h balanced playback, 2TB microSD, and Titanium Gold / Dark Blue / Black colors. Structured power is intentionally blank because the official 32-ohm figures differ between High Gain and Super High Gain modes (290/720mW versus 405/950mW SE/balanced). | Battery runtime detail from prior data: 15h SE / 12.5h BAL. | Source audit pass5 FiiO: official output varies by gain; 3.5mm is 290 mW @32 ohms high gain and 405 mW @32 ohms super high gain, balanced is 720 mW @32 ohms high gain and 950 mW @32 ohms super high gain.",
+    "notes": "Verified - Official: FiiO's exact M21 parameter page verifies Snapdragon 680, Android 13, 4GB/64GB, quad CS43198 with OPA1692 and SGM8262-2 stages, 4000mAh battery, 3.5mm PO/LO/SPDIF and 4.4mm balanced PO/LO, Bluetooth 5.0 with listed TX/RX codecs, dual-band Wi-Fi, USB DAC, 4.7in display, 193g, 68 x 121 x 17 mm, local PCM to 32-bit/384kHz and DSD256, Android apps/AirPlay/DLNA, USB-C data plus dedicated USB-C power input, 15h SE / 12.5h balanced playback, 2TB microSD, and Titanium Gold / Dark Blue / Black colors. Structured power is intentionally blank because the official 32-ohm figures differ between High Gain and Super High Gain modes (290/720mW versus 405/950mW SE/balanced). | Battery runtime detail from prior data: 15h SE / 12.5h BAL. | Source audit pass5 FiiO: official output varies by gain; 3.5mm is 290 mW @32 ohms high gain and 405 mW @32 ohms super high gain, balanced is 720 mW @32 ohms high gain and 950 mW @32 ohms super high gain. | Data check 2026-12-22: Output impedance from the official parameter page.",
     "colors": [
       "Titanium Gold",
       "Dark Blue",
@@ -2030,8 +2030,8 @@
     "balancedOutputType": "4.4mm",
     "sePowerLoad": "32 ohms",
     "balPowerLoad": "32 ohms",
-    "seOutputImpedanceOhm": "",
-    "balOutputImpedanceOhm": "",
+    "seOutputImpedanceOhm": "<1 ohms",
+    "balOutputImpedanceOhm": "<2 ohms",
     "seOutputVoltageVrms": "",
     "balOutputVoltageVrms": "",
     "displaySize": "5.5in",
@@ -2055,10 +2055,10 @@
     "officialUrl": "https://www.fiio.com/m23_parameters",
     "officialStoreUrl": "https://www.aliexpress.com/item/3256806585212542.html",
     "buyLinks": [],
-    "lastUpdated": "2026-07-20T13:47:30+08:00",
-    "lastUpdatedCommit": "43ec4695c444866b7a20731ab85adfe5b916ad31",
-    "lastVerified": "",
-    "lastVerifiedSource": "",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
+    "lastVerified": "2026-12-22",
+    "lastVerifiedSource": "https://www.fiio.com/m23_parameters",
     "buyNotes": "FiiO release post identifies this as the M23 AliExpress Official Store link.",
     "reviewLinks": [
       {
@@ -2074,7 +2074,7 @@
     "sourceUrl": "https://www.fiio.com/m23_parameters",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: FiiO's exact M23 parameter page verifies Snapdragon 660, Android 10, AK4191EQ + AK4499EX, four-way THX AAA-78+, 4GB/64GB, 5500mAh, 3.5mm PO/LO/coax and 4.4mm balanced PO/LO, Bluetooth 5.0 with listed TX/RX codecs, dual-band Wi-Fi, USB DAC, dual USB-C, 5.5in display, 75.7 x 136.5 x 18.1 mm, local PCM to 32-bit/384kHz and DSD256, MQA 8x, Android apps/AirPlay/DLNA/Roon Ready, 10.5h SE / 9h balanced playback, 2TB microSD, and Deep Blue material/finish. Official weight for this variant is about 299g. Structured power uses the highest clearly labeled official 32-ohm values while Notes preserve gain/power-mode context. | Battery runtime detail from prior data: 10.5h SE / 9h BAL. | Source audit pass5 FiiO: official output varies by gain/power mode; 3.5mm is 125 mW @32 ohms high gain and 440 mW @32 ohms super high gain, balanced is 475 mW @32 ohms high gain, 760 mW @32 ohms high gain with HiFi Boost, and 1000 mW @32 ohms super high gain.",
+    "notes": "Verified - Official: FiiO's exact M23 parameter page verifies Snapdragon 660, Android 10, AK4191EQ + AK4499EX, four-way THX AAA-78+, 4GB/64GB, 5500mAh, 3.5mm PO/LO/coax and 4.4mm balanced PO/LO, Bluetooth 5.0 with listed TX/RX codecs, dual-band Wi-Fi, USB DAC, dual USB-C, 5.5in display, 75.7 x 136.5 x 18.1 mm, local PCM to 32-bit/384kHz and DSD256, MQA 8x, Android apps/AirPlay/DLNA/Roon Ready, 10.5h SE / 9h balanced playback, 2TB microSD, and Deep Blue material/finish. Official weight for this variant is about 299g. Structured power uses the highest clearly labeled official 32-ohm values while Notes preserve gain/power-mode context. | Battery runtime detail from prior data: 10.5h SE / 9h BAL. | Source audit pass5 FiiO: official output varies by gain/power mode; 3.5mm is 125 mW @32 ohms high gain and 440 mW @32 ohms super high gain, balanced is 475 mW @32 ohms high gain, 760 mW @32 ohms high gain with HiFi Boost, and 1000 mW @32 ohms super high gain. | Data check 2026-12-22: Output impedance from the official parameter page.",
     "colors": [
       "Deep Blue"
     ],
@@ -2135,8 +2135,8 @@
     "balancedOutputType": "4.4mm",
     "sePowerLoad": "32 ohms",
     "balPowerLoad": "32 ohms",
-    "seOutputImpedanceOhm": "",
-    "balOutputImpedanceOhm": "",
+    "seOutputImpedanceOhm": "<1 ohms",
+    "balOutputImpedanceOhm": "<2 ohms",
     "seOutputVoltageVrms": "",
     "balOutputVoltageVrms": "",
     "displaySize": "5.5in",
@@ -2160,10 +2160,10 @@
     "officialUrl": "https://www.fiio.com/m23_parameters",
     "officialStoreUrl": "https://www.aliexpress.com/item/3256806585212542.html",
     "buyLinks": [],
-    "lastUpdated": "2026-07-23T14:09:00+08:00",
-    "lastUpdatedCommit": "43ec4695c444866b7a20731ab85adfe5b916ad31",
-    "lastVerified": "",
-    "lastVerifiedSource": "",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
+    "lastVerified": "2026-12-22",
+    "lastVerifiedSource": "https://www.fiio.com/m23_parameters",
     "buyNotes": "FiiO release post identifies this as the M23 AliExpress Official Store link for both M23 material versions.",
     "reviewLinks": [
       {
@@ -2183,7 +2183,7 @@
     "sourceUrl": "https://www.fiio.com/m23_parameters",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: FiiO's exact M23 parameter page verifies Snapdragon 660, Android 10, AK4191EQ + AK4499EX, four-way THX AAA-78+, 4GB/64GB, 5500mAh, 3.5mm PO/LO/coax and 4.4mm balanced PO/LO, Bluetooth 5.0 with listed TX/RX codecs, dual-band Wi-Fi, USB DAC, dual USB-C, 5.5in display, 75.7 x 136.5 x 18.1 mm, local PCM to 32-bit/384kHz and DSD256, MQA 8x, Android apps/AirPlay/DLNA/Roon Ready, 10.5h SE / 9h balanced playback, 2TB microSD, and Stainless Steel material/finish. Official weight for this variant is about 392.3g. Structured power uses the highest clearly labeled official 32-ohm values while Notes preserve gain/power-mode context. | Battery runtime detail from prior data: 10.5h SE / 9h BAL. | Source audit pass5 FiiO: official output varies by gain/power mode; 3.5mm is 125 mW @32 ohms high gain and 440 mW @32 ohms super high gain, balanced is 475 mW @32 ohms high gain, 760 mW @32 ohms high gain with HiFi Boost, and 1000 mW @32 ohms super high gain. MSRP USD update: exact-model review/availability source lists the stainless-steel housing version at $899.99 while the aluminum version is $699.99. Official regional launch pricing corroborates a higher stainless-steel price tier: FiiO China listed the stainless version at 5499 RMB versus 4499 RMB for aluminum, and FiiO Japan listed an open price with expected street price around 159,500 yen versus 125,400 yen for standard M23.",
+    "notes": "Verified - Official: FiiO's exact M23 parameter page verifies Snapdragon 660, Android 10, AK4191EQ + AK4499EX, four-way THX AAA-78+, 4GB/64GB, 5500mAh, 3.5mm PO/LO/coax and 4.4mm balanced PO/LO, Bluetooth 5.0 with listed TX/RX codecs, dual-band Wi-Fi, USB DAC, dual USB-C, 5.5in display, 75.7 x 136.5 x 18.1 mm, local PCM to 32-bit/384kHz and DSD256, MQA 8x, Android apps/AirPlay/DLNA/Roon Ready, 10.5h SE / 9h balanced playback, 2TB microSD, and Stainless Steel material/finish. Official weight for this variant is about 392.3g. Structured power uses the highest clearly labeled official 32-ohm values while Notes preserve gain/power-mode context. | Battery runtime detail from prior data: 10.5h SE / 9h BAL. | Source audit pass5 FiiO: official output varies by gain/power mode; 3.5mm is 125 mW @32 ohms high gain and 440 mW @32 ohms super high gain, balanced is 475 mW @32 ohms high gain, 760 mW @32 ohms high gain with HiFi Boost, and 1000 mW @32 ohms super high gain. MSRP USD update: exact-model review/availability source lists the stainless-steel housing version at $899.99 while the aluminum version is $699.99. Official regional launch pricing corroborates a higher stainless-steel price tier: FiiO China listed the stainless version at 5499 RMB versus 4499 RMB for aluminum, and FiiO Japan listed an open price with expected street price around 159,500 yen versus 125,400 yen for standard M23. | Data check 2026-12-22: Output impedance from the official parameter page.",
     "colors": [
       "Stainless Steel"
     ],
@@ -2238,10 +2238,10 @@
     "balancedOutputType": "4.4mm",
     "sePowerLoad": "32 ohms",
     "balPowerLoad": "32 ohms",
-    "seOutputImpedanceOhm": "",
-    "balOutputImpedanceOhm": "",
-    "seOutputVoltageVrms": "",
-    "balOutputVoltageVrms": "",
+    "seOutputImpedanceOhm": "<0.4 ohms",
+    "balOutputImpedanceOhm": "<0.5 ohms",
+    "seOutputVoltageVrms": "2",
+    "balOutputVoltageVrms": "3",
     "displaySize": "1.8in",
     "weight": "77.2g",
     "dimensions": "68 x 68 x 12.9 mm",
@@ -2260,7 +2260,7 @@
     "wifiBands": "2.4GHz",
     "usbPort": "USB-C",
     "batteryLifeHours": "12",
-    "balBatteryLifeHours": "",
+    "balBatteryLifeHours": "12",
     "storageExpansionMax": "2TB",
     "officialUrl": "https://www.fiio.com/DISC_parameters",
     "officialStoreUrl": "https://ko.aliexpress.com/item/1005011630884152.html",
@@ -2271,10 +2271,10 @@
         "affiliate": true
       }
     ],
-    "lastUpdated": "2026-07-20T09:38:07.583Z",
-    "lastUpdatedCommit": "089c7b0f71b01dbd6211f339442c8327b925230e",
-    "lastVerified": "",
-    "lastVerifiedSource": "",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
+    "lastVerified": "2026-12-22",
+    "lastVerifiedSource": "https://www.fiio.com/DISC_parameters",
     "buyNotes": "FiiO/SNOWSKY release post identifies this as the DISC AliExpress Official Store link.",
     "reviewLinks": [
       {
@@ -2290,7 +2290,7 @@
     "sourceUrl": "https://www.fiio.com/DISC_parameters",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: FiiO DISC parameters page confirms X2000 SoC, dual CS43131 DACs, Pure Music / USB DAC / USB Audio / Storage modes, Black / Blue / Pink colors, about 77.2g weight, about 68 x 68 x 12.9 mm dimensions, 1.8in 360 x 360 LCD, microSD up to 2TB, 3.5mm single-ended output, 4.4mm balanced output, 3.5mm coaxial output shared with PO, 2.4GHz Wi-Fi with AirPlay, Bluetooth transmission with AAC / SBC / LDAC, USB-C USB 2.0 charging/data, USB DAC / local DAC / USB Audio up to 32-bit/384kHz, local DSD128, coaxial output up to 24-bit/192kHz and DSD64 DoP, 12h battery life for both 3.5mm and 4.4mm test conditions, and high-gain loaded power of 125mW+125mW SE and 280mW+280mW balanced at 32 ohms. Battery capacity remains from prior official/product evidence. Exact SNOWSKY DISC official release identifies Bluetooth 5.4; FiiO separately confirms Bluetooth transmitter support for LDAC, AAC, and SBC. | Player Features: FiiO DISC product page confirms lyrics display and states that LRC lyrics are supported.",
+    "notes": "Verified - Official: FiiO DISC parameters page confirms X2000 SoC, dual CS43131 DACs, Pure Music / USB DAC / USB Audio / Storage modes, Black / Blue / Pink colors, about 77.2g weight, about 68 x 68 x 12.9 mm dimensions, 1.8in 360 x 360 LCD, microSD up to 2TB, 3.5mm single-ended output, 4.4mm balanced output, 3.5mm coaxial output shared with PO, 2.4GHz Wi-Fi with AirPlay, Bluetooth transmission with AAC / SBC / LDAC, USB-C USB 2.0 charging/data, USB DAC / local DAC / USB Audio up to 32-bit/384kHz, local DSD128, coaxial output up to 24-bit/192kHz and DSD64 DoP, 12h battery life for both 3.5mm and 4.4mm test conditions, and high-gain loaded power of 125mW+125mW SE and 280mW+280mW balanced at 32 ohms. Battery capacity remains from prior official/product evidence. Exact SNOWSKY DISC official release identifies Bluetooth 5.4; FiiO separately confirms Bluetooth transmitter support for LDAC, AAC, and SBC. | Player Features: FiiO DISC product page confirms lyrics display and states that LRC lyrics are supported. | Data check 2026-12-22: Output impedance from the official parameter page.",
     "colors": [
       "Black",
       "Blue",
@@ -2345,8 +2345,8 @@
     "balancedOutputType": "4.4mm",
     "sePowerLoad": "32 ohms",
     "balPowerLoad": "32 ohms",
-    "seOutputImpedanceOhm": "",
-    "balOutputImpedanceOhm": "",
+    "seOutputImpedanceOhm": "<0.4 ohms",
+    "balOutputImpedanceOhm": "<0.7 ohms",
     "seOutputVoltageVrms": "",
     "balOutputVoltageVrms": "",
     "displaySize": "1.99in",
@@ -2376,10 +2376,10 @@
         "affiliate": true
       }
     ],
-    "lastUpdated": "2026-07-17T21:49:35+08:00",
-    "lastUpdatedCommit": "5d4bd932cf3a1fcc7522b04159ad01a486ebf785",
-    "lastVerified": "",
-    "lastVerifiedSource": "",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
+    "lastVerified": "2026-12-22",
+    "lastVerifiedSource": "https://www.fiio.com/echomini_parameters",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -2395,7 +2395,7 @@
     "sourceUrl": "https://www.fiio.com/echomini_parameters",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: FiiO ECHO MINI product and parameter pages confirm RTOS, dual CS43131 DACs, 512MB/8GB internal storage configurations, 1.99in 170 x 320 IPS full-view HD color display, Black / Sky Blue (Cyan) / Pink / Titanium Gold colors, 80 x 54.5 x 14.5 mm dimensions, 55g weight, 1100mAh lithium battery, 15h battery life at 40mV output amplitude, Type-C charging/data, microSD up to 256GB, 3.5mm single-ended and 4.4mm balanced outputs, Bluetooth 5.3 with SBC transmission, firmware upgrade over USB, PCM/WAV/FLAC/APE up to 24-bit/192kHz, DSD64/128/256 support, and no SACD/DTS support. Structured output power uses official 32-ohm values: 100mW + 100mW SE and 250mW + 250mW balanced. Storage GB records the higher documented 8GB internal configuration; the 512MB configuration is retained in Notes rather than split into a storage-only row. The official parameter page does not publish SoC or RAM, so those structured fields remain blank. | Player Features: FiiO ECHO MINI product page confirms album-cover and lyrics display and states that LRC lyrics are supported.",
+    "notes": "Verified - Official: FiiO ECHO MINI product and parameter pages confirm RTOS, dual CS43131 DACs, 512MB/8GB internal storage configurations, 1.99in 170 x 320 IPS full-view HD color display, Black / Sky Blue (Cyan) / Pink / Titanium Gold colors, 80 x 54.5 x 14.5 mm dimensions, 55g weight, 1100mAh lithium battery, 15h battery life at 40mV output amplitude, Type-C charging/data, microSD up to 256GB, 3.5mm single-ended and 4.4mm balanced outputs, Bluetooth 5.3 with SBC transmission, firmware upgrade over USB, PCM/WAV/FLAC/APE up to 24-bit/192kHz, DSD64/128/256 support, and no SACD/DTS support. Structured output power uses official 32-ohm values: 100mW + 100mW SE and 250mW + 250mW balanced. Storage GB records the higher documented 8GB internal configuration; the 512MB configuration is retained in Notes rather than split into a storage-only row. The official parameter page does not publish SoC or RAM, so those structured fields remain blank. | Player Features: FiiO ECHO MINI product page confirms album-cover and lyrics display and states that LRC lyrics are supported. | Data check 2026-12-22: Output impedance from the official parameter page.",
     "colors": [
       "Black",
       "Sky Blue (Cyan)",
@@ -3103,8 +3103,8 @@
     ],
     "lastUpdated": "2026-07-23T14:25:00+08:00",
     "lastUpdatedCommit": "ddab136263dba071d21714f41a94f08f96042b84",
-    "lastVerified": "",
-    "lastVerifiedSource": "",
+    "lastVerified": "2026-12-22",
+    "lastVerifiedSource": "https://guide.hiby.com/en/docs/products/audio_player/hiby_r1/spec",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -3247,8 +3247,8 @@
     "buyLinks": [],
     "lastUpdated": "2026-07-22T09:02:58.601Z",
     "lastUpdatedCommit": "",
-    "lastVerified": "",
-    "lastVerifiedSource": "",
+    "lastVerified": "2026-12-22",
+    "lastVerifiedSource": "https://guide.hiby.com/en/docs/products/audio_player/hiby_r3ii_2025/spec",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -3356,8 +3356,8 @@
     "buyLinks": [],
     "lastUpdated": "2026-07-23T00:00:00+08:00",
     "lastUpdatedCommit": "25c558d8646de64396e1590c6ba4cf9ac6caf705",
-    "lastVerified": "",
-    "lastVerifiedSource": "",
+    "lastVerified": "2026-12-22",
+    "lastVerifiedSource": "https://guide.hiby.com/en/docs/products/audio_player/hiby_r3pro/spec",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -3465,8 +3465,8 @@
     "buyLinks": [],
     "lastUpdated": "2026-07-20T16:58:09+08:00",
     "lastUpdatedCommit": "c3a0ed8dad3c5dfcafdd967e730f002af3733021",
-    "lastVerified": "",
-    "lastVerifiedSource": "",
+    "lastVerified": "2026-12-22",
+    "lastVerifiedSource": "https://guide.hiby.com/en/docs/products/audio_player/hiby_r3pro_saber/spec",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -3713,7 +3713,7 @@
     "sourceUrl": "https://store.hiby.com/products/hiby-r5-gen-2",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: HiBy's exact R5 Gen 2 specification table verifies Android 8.1, Snapdragon 425, dual ES9219C, 2GB RAM, 16GB storage, microSD under 2TB, 4500mAh battery, 3.5mm/2.5mm/4.4mm outputs, Bluetooth 4.2, dual-band Wi-Fi, 4.7in display, 220g, 123 x 71.3 x 15.5 mm, third-party Android app installation, USB-C, Black color, and official runtime of 35h SE economy / 28h balanced economy / 10h SE Class A / 7h balanced Class A. Structured power stays blank because the official 32-ohm table has different economy versus Class A values (110/320mW vs 150/475mW SE/balanced). | Battery runtime detail from prior data: 35h SE economy / 28h BAL economy / 10h SE Class A / 7h BAL Class A. HiBy rates 3.5mm SE output at 150mW into 32 ohms in Class A headamp mode and 110mW into 32 ohms in Economy mode; structured SE Power mW uses the maximum 150. HiBy rates balanced outputs at 475mW into 32 ohms in Class A headamp mode and 320mW into 32 ohms in Economy mode; both 2.5mm and 4.4mm balanced outputs are present and structured BAL Power mW uses the maximum 475. HiBy officially lists two-way Bluetooth 4.2 with UAT, LDAC, aptX HD, aptX, AAC, and SBC. HiBy states the dual ES9219C DACs natively support PCM up to 32-bit/768kHz and DSD up to DSD256. | Data check 2026-12-22: MQA and Line Out corrected to TRUE: HiBy's official page lists 16x MQA unfolding and headphone ports switchable to line out.",
+    "notes": "Verified - Official: HiBy's exact R5 Gen 2 specification table verifies Android 8.1, Snapdragon 425, dual ES9219C, 2GB RAM, 16GB storage, microSD under 2TB, 4500mAh battery, 3.5mm/2.5mm/4.4mm outputs, Bluetooth 4.2, dual-band Wi-Fi, 4.7in display, 220g, 123 x 71.3 x 15.5 mm, third-party Android app installation, USB-C, Black color, and official runtime of 35h SE economy / 28h balanced economy / 10h SE Class A / 7h balanced Class A. Structured power stays blank because the official 32-ohm table has different economy versus Class A values (110/320mW vs 150/475mW SE/balanced). | Battery runtime detail from prior data: 35h SE economy / 28h BAL economy / 10h SE Class A / 7h BAL Class A. HiBy rates 3.5mm SE output at 150mW into 32 ohms in Class A headamp mode and 110mW into 32 ohms in Economy mode; structured SE Power mW uses the maximum 150. HiBy rates balanced outputs at 475mW into 32 ohms in Class A headamp mode and 320mW into 32 ohms in Economy mode; both 2.5mm and 4.4mm balanced outputs are present and structured BAL Power mW uses the maximum 475. HiBy officially lists two-way Bluetooth 4.2 with UAT, LDAC, aptX HD, aptX, AAC, and SBC. HiBy states the dual ES9219C DACs natively support PCM up to 32-bit/768kHz and DSD up to DSD256. | Data check 2026-12-22: MQA and Line Out corrected to TRUE: HiBy's official page lists 16x MQA unfolding and headphone ports switchable to line out. | Data check 2026-12-22: Balanced battery life is the economy-mode figure, matching the single-ended field.",
     "colors": [
       "Black"
     ],
@@ -5505,7 +5505,7 @@
     "officialUrl": "",
     "officialStoreUrl": "",
     "buyLinks": [],
-    "lastUpdated": "2026-12-22",
+    "lastUpdated": "2026-12-22T00:00:00Z",
     "lastUpdatedCommit": "",
     "lastVerified": "",
     "lastVerifiedSource": "",
@@ -6370,8 +6370,8 @@
     "balPowerLoad": "32 ohms (battery)",
     "seOutputImpedanceOhm": "",
     "balOutputImpedanceOhm": "",
-    "seOutputVoltageVrms": "",
-    "balOutputVoltageVrms": "",
+    "seOutputVoltageVrms": "4.2",
+    "balOutputVoltageVrms": "8.3",
     "displaySize": "6.0in",
     "weight": "486g",
     "dimensions": "150 x 77.5 x 19 mm",
@@ -6382,7 +6382,16 @@
       "Third-party Android apps",
       "Google Play"
     ],
-    "playerFeatures": [],
+    "playerFeatures": [
+      {
+        "label": "Gapless Playback",
+        "supported": true
+      },
+      {
+        "label": "M3U Playlists",
+        "supported": true
+      }
+    ],
     "wifiBands": "2.4GHz / 5GHz",
     "usbPort": "USB-C",
     "batteryLifeHours": "11",
@@ -6401,10 +6410,10 @@
         "url": "https://bloomaudio.com/products/ibasso-dx340"
       }
     ],
-    "lastUpdated": "2026-07-20T13:47:30+08:00",
-    "lastUpdatedCommit": "43ec4695c444866b7a20731ab85adfe5b916ad31",
-    "lastVerified": "",
-    "lastVerifiedSource": "",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
+    "lastVerified": "2026-12-22",
+    "lastVerifiedSource": "https://ibasso.com/uploadfiles/download/DX340userguide.pdf",
     "buyNotes": "Official iBasso store product page added; existing HiFiGo buy link kept.",
     "reviewLinks": [
       {
@@ -6420,7 +6429,7 @@
     "sourceUrl": "https://ibasso.com/uploadfiles/download/DX340userguide.pdf",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: iBasso's DX340 user guide verifies the discrete 16-set cascaded 8E PWM-DAC architecture, Snapdragon 665, 8GB RAM, 256GB storage, 6.0in 1080 x 2160 AMOLED display, PCM 32-bit/768kHz, native DSD512, USB DAC, mini coaxial output, 5GHz Wi-Fi, Bluetooth 5.0, microSD support, USB 3.1 over USB-C, dual batteries (4000mAh digital + 2100mAh AMP section), replaceable AMP card design, and 11h average playback. The stock AMP15 specification table gives 312mW SE and 1200mW balanced at 32 ohms on battery power. Higher 12V DC-IN figures (550mW SE / 2150mW balanced at 32 ohms) are intentionally not placed in the structured power fields. Battery mAh remains blank because the player has separate digital and amplifier batteries and the numeric-only field cannot represent both without merging them.",
+    "notes": "Verified - Official: iBasso's DX340 user guide verifies the discrete 16-set cascaded 8E PWM-DAC architecture, Snapdragon 665, 8GB RAM, 256GB storage, 6.0in 1080 x 2160 AMOLED display, PCM 32-bit/768kHz, native DSD512, USB DAC, mini coaxial output, 5GHz Wi-Fi, Bluetooth 5.0, microSD support, USB 3.1 over USB-C, dual batteries (4000mAh digital + 2100mAh AMP section), replaceable AMP card design, and 11h average playback. The stock AMP15 specification table gives 312mW SE and 1200mW balanced at 32 ohms on battery power. Higher 12V DC-IN figures (550mW SE / 2150mW balanced at 32 ohms) are intentionally not placed in the structured power fields. Battery mAh remains blank because the player has separate digital and amplifier batteries and the numeric-only field cannot represent both without merging them. | Data check 2026-12-22: Player Features from the official user guide. | Data check 2026-12-22: Output voltage is the DC-IN maximum; on battery it is 3.16Vrms SE and 6.23Vrms balanced (user guide).",
     "colors": [
       "Silver"
     ],
@@ -6479,10 +6488,10 @@
     "balancedOutputType": "Adapter-based 4.4mm",
     "sePowerLoad": "32 ohms",
     "balPowerLoad": "32 ohms",
-    "seOutputImpedanceOhm": "",
-    "balOutputImpedanceOhm": "",
-    "seOutputVoltageVrms": "",
-    "balOutputVoltageVrms": "",
+    "seOutputImpedanceOhm": "0.4",
+    "balOutputImpedanceOhm": "0.8",
+    "seOutputVoltageVrms": "1.7",
+    "balOutputVoltageVrms": "2.75",
     "displaySize": "1.54in",
     "weight": "36.8g",
     "dimensions": "43.8 x 45 x 13.8 mm",
@@ -6505,10 +6514,10 @@
         "affiliate": true
       }
     ],
-    "lastUpdated": "2026-07-20T13:47:30+08:00",
-    "lastUpdatedCommit": "43ec4695c444866b7a20731ab85adfe5b916ad31",
-    "lastVerified": "",
-    "lastVerifiedSource": "",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
+    "lastVerified": "2026-12-22",
+    "lastVerifiedSource": "https://en.shanling.com/article-IntroM0Pro.html",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -6524,7 +6533,7 @@
     "sourceUrl": "https://en.shanling.com/article-IntroM0Pro.html",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: Shanling launch specifications confirm $129 MSRP, dual ES9219C DAC/amps, MTouch platform, 650mAh battery, 1.54in display, microSD up to 2TB, Bluetooth 5.0 with listed transmit/receive codecs, PCM 32-bit/384kHz, DSD128, 14.5h playback, 36.8g weight, 43.8 x 45 x 13.8 mm dimensions, and Red / Green / Black finishes. Official output figures are 90mW SE and 236mW balanced at 32 ohms. Balanced output requires Shanling's optional 5-pin 3.5mm-to-4.4mm adapter. Secondary source retained for SoC identification: Headfonics identifies the Ingenic X1000 platform.",
+    "notes": "Verified - Official: Shanling launch specifications confirm $129 MSRP, dual ES9219C DAC/amps, MTouch platform, 650mAh battery, 1.54in display, microSD up to 2TB, Bluetooth 5.0 with listed transmit/receive codecs, PCM 32-bit/384kHz, DSD128, 14.5h playback, 36.8g weight, 43.8 x 45 x 13.8 mm dimensions, and Red / Green / Black finishes. Official output figures are 90mW SE and 236mW balanced at 32 ohms. Balanced output requires Shanling's optional 5-pin 3.5mm-to-4.4mm adapter. Secondary source retained for SoC identification: Headfonics identifies the Ingenic X1000 platform. | Data check 2026-12-22: Output impedance from the official Shanling page.",
     "colors": [
       "Red",
       "Green",
@@ -6698,8 +6707,8 @@
     "balancedOutputType": "4.4mm",
     "sePowerLoad": "32 ohms",
     "balPowerLoad": "32 ohms",
-    "seOutputImpedanceOhm": "",
-    "balOutputImpedanceOhm": "",
+    "seOutputImpedanceOhm": "0.6",
+    "balOutputImpedanceOhm": "1.2",
     "seOutputVoltageVrms": "",
     "balOutputVoltageVrms": "",
     "displaySize": "3.2in",
@@ -6734,10 +6743,10 @@
         "affiliate": true
       }
     ],
-    "lastUpdated": "2026-07-20T13:47:30+08:00",
-    "lastUpdatedCommit": "43ec4695c444866b7a20731ab85adfe5b916ad31",
-    "lastVerified": "",
-    "lastVerifiedSource": "",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
+    "lastVerified": "2026-12-22",
+    "lastVerifiedSource": "https://en.shanling.com/article-IntroM1plus.html",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -6753,7 +6762,7 @@
     "sourceUrl": "https://en.shanling.com/article-IntroM1plus.html",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: Shanling launch specifications confirm $209 MSRP, Ingenic X2000, MTouch OS, ES9069Q DAC, dual SGM8262 amps, 2100mAh battery, 3.2in display, 3.5mm SE and 4.4mm balanced outputs, microSD storage, Bluetooth 5.2 with bi-directional LDAC/aptX HD/aptX/AAC, dual-band Wi-Fi, DLNA, AirPlay, two-way USB, 3.5mm coaxial SPDIF output, PCM 32-bit/768kHz, DSD512, 12.5h playback, 116g weight, 86 x 61 x 17 mm dimensions, and official power of 195mW SE / 660mW balanced at 32 ohms. Official color names were not exposed in accessible text, so color_variants remains blank.",
+    "notes": "Verified - Official: Shanling launch specifications confirm $209 MSRP, Ingenic X2000, MTouch OS, ES9069Q DAC, dual SGM8262 amps, 2100mAh battery, 3.2in display, 3.5mm SE and 4.4mm balanced outputs, microSD storage, Bluetooth 5.2 with bi-directional LDAC/aptX HD/aptX/AAC, dual-band Wi-Fi, DLNA, AirPlay, two-way USB, 3.5mm coaxial SPDIF output, PCM 32-bit/768kHz, DSD512, 12.5h playback, 116g weight, 86 x 61 x 17 mm dimensions, and official power of 195mW SE / 660mW balanced at 32 ohms. Official color names were not exposed in accessible text, so color_variants remains blank. | Data check 2026-12-22: Output impedance from the official Shanling page.",
     "colors": [],
     "images": [
       {
@@ -7025,8 +7034,8 @@
     "balancedOutputType": "4.4mm",
     "sePowerLoad": "32 ohms",
     "balPowerLoad": "32 ohms",
-    "seOutputImpedanceOhm": "",
-    "balOutputImpedanceOhm": "",
+    "seOutputImpedanceOhm": "<1 ohms",
+    "balOutputImpedanceOhm": "<1 ohms",
     "seOutputVoltageVrms": "",
     "balOutputVoltageVrms": "",
     "displaySize": "4.2in",
@@ -7068,8 +7077,8 @@
     ],
     "lastUpdated": "2026-12-22T00:00:00Z",
     "lastUpdatedCommit": "",
-    "lastVerified": "",
-    "lastVerifiedSource": "",
+    "lastVerified": "2026-12-22",
+    "lastVerifiedSource": "https://en.shanling.com/article-IntroM3U.html",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -7097,7 +7106,7 @@
     "sourceUrl": "https://en.shanling.com/article-IntroM3U.html",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: Shanling launch specifications confirm $479 MSRP, Snapdragon 665, Android 10, 3GB RAM, 32GB storage plus microSD, dual ES9219C DACs, dual RT6863 headphone amps, 3500mAh battery, 4.2in display, 3.5mm SE and 4.4mm balanced outputs, Bluetooth 5.0 with listed transmit/receive codecs, dual-band Wi-Fi, PCM 32-bit/384kHz, DSD256, 20.5h SE / 14.5h balanced playback, 199g weight, 109 x 70.5 x 18 mm dimensions, and official high-gain power of 140mW SE / 260mW balanced at 32 ohms. Corrected the previous erroneous Quad ES9219C entry to Shanling's official dual-DAC specification. | Battery runtime detail from prior data: 20.5h SE / 14.5h BAL. M3 Ultra has one microSD card slot supporting cards up to 2TB; Shanling launch material confirms the slot and the quick-start guide states the capacity. USB Port is USB Type-C for charging, file transfer, USB DAC input, and USB digital audio output. Streaming Services reflects open Android 10 with third-party Android app support; Shanling firmware notes specifically include compatibility work for Apple Music and Roon ARC. | Data check 2026-12-22: USB DAC corrected to TRUE: the USB port note above already records USB DAC input. MQA corrected to TRUE: HiFiGo lists full MQA unfolding (https://hifigo.com/products/shanling-m3-ultra).",
+    "notes": "Verified - Official: Shanling launch specifications confirm $479 MSRP, Snapdragon 665, Android 10, 3GB RAM, 32GB storage plus microSD, dual ES9219C DACs, dual RT6863 headphone amps, 3500mAh battery, 4.2in display, 3.5mm SE and 4.4mm balanced outputs, Bluetooth 5.0 with listed transmit/receive codecs, dual-band Wi-Fi, PCM 32-bit/384kHz, DSD256, 20.5h SE / 14.5h balanced playback, 199g weight, 109 x 70.5 x 18 mm dimensions, and official high-gain power of 140mW SE / 260mW balanced at 32 ohms. Corrected the previous erroneous Quad ES9219C entry to Shanling's official dual-DAC specification. | Battery runtime detail from prior data: 20.5h SE / 14.5h BAL. M3 Ultra has one microSD card slot supporting cards up to 2TB; Shanling launch material confirms the slot and the quick-start guide states the capacity. USB Port is USB Type-C for charging, file transfer, USB DAC input, and USB digital audio output. Streaming Services reflects open Android 10 with third-party Android app support; Shanling firmware notes specifically include compatibility work for Apple Music and Roon ARC. | Data check 2026-12-22: USB DAC corrected to TRUE: the USB port note above already records USB DAC input. MQA corrected to TRUE: HiFiGo lists full MQA unfolding (https://hifigo.com/products/shanling-m3-ultra). | Data check 2026-12-22: Output impedance from the official Shanling page.",
     "colors": [],
     "images": [
       {
@@ -7367,8 +7376,8 @@
     "balancedOutputType": "2.5mm / 4.4mm",
     "sePowerLoad": "32 ohms",
     "balPowerLoad": "32 ohms",
-    "seOutputImpedanceOhm": "",
-    "balOutputImpedanceOhm": "",
+    "seOutputImpedanceOhm": "1",
+    "balOutputImpedanceOhm": "2",
     "seOutputVoltageVrms": "",
     "balOutputVoltageVrms": "",
     "displaySize": "4.7in",
@@ -7391,8 +7400,8 @@
     "buyLinks": [],
     "lastUpdated": "2026-12-22T00:00:00Z",
     "lastUpdatedCommit": "",
-    "lastVerified": "",
-    "lastVerifiedSource": "",
+    "lastVerified": "2026-12-22",
+    "lastVerifiedSource": "https://en.shanling.com/article/118",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -7412,7 +7421,7 @@
     "sourceUrl": "https://en.shanling.com/article/118",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: Shanling's exact M6 launch page verifies dual AK4495SEQ DACs, 2.5mm and 4.4mm balanced connectors alongside 3.5mm SE, a 4.7in display, 4000mAh battery, Bluetooth 4.2 with LDAC/LHDC/aptX HD/aptX/SBC transmit support, 160mW SE and 350mW balanced at 32 ohms, 12h SE / 9h balanced runtime, 220g weight, and 135.5 x 68.5 x 17 mm dimensions. | Battery runtime detail from prior data: 12h SE / 9h BAL. | Source audit pass7 Shanling: corrected M6 weight to official 220g, added official dimensions, and normalized Bluetooth codecs to LDAC/LHDC/aptX HD/aptX/SBC. USB Port is USB-C / USB Type-C; exact-model coverage identifies the bottom USB Type-C port for charging, data transfer, USB DAC use, and digital output. | Data check 2026-12-22: USB DAC corrected to TRUE: exact-model coverage recorded above identifies USB DAC use.",
+    "notes": "Verified - Official: Shanling's exact M6 launch page verifies dual AK4495SEQ DACs, 2.5mm and 4.4mm balanced connectors alongside 3.5mm SE, a 4.7in display, 4000mAh battery, Bluetooth 4.2 with LDAC/LHDC/aptX HD/aptX/SBC transmit support, 160mW SE and 350mW balanced at 32 ohms, 12h SE / 9h balanced runtime, 220g weight, and 135.5 x 68.5 x 17 mm dimensions. | Battery runtime detail from prior data: 12h SE / 9h BAL. | Source audit pass7 Shanling: corrected M6 weight to official 220g, added official dimensions, and normalized Bluetooth codecs to LDAC/LHDC/aptX HD/aptX/SBC. USB Port is USB-C / USB Type-C; exact-model coverage identifies the bottom USB Type-C port for charging, data transfer, USB DAC use, and digital output. | Data check 2026-12-22: USB DAC corrected to TRUE: exact-model coverage recorded above identifies USB DAC use. | Data check 2026-12-22: Output impedance from the official Shanling page.",
     "colors": [],
     "images": [
       {
@@ -7572,8 +7581,8 @@
     "balancedOutputType": "4.4mm",
     "sePowerLoad": "32 ohms",
     "balPowerLoad": "32 ohms",
-    "seOutputImpedanceOhm": "",
-    "balOutputImpedanceOhm": "",
+    "seOutputImpedanceOhm": "<1 ohms",
+    "balOutputImpedanceOhm": "<1 ohms",
     "seOutputVoltageVrms": "",
     "balOutputVoltageVrms": "",
     "displaySize": "5in",
@@ -7604,8 +7613,8 @@
     ],
     "lastUpdated": "2026-12-22T00:00:00Z",
     "lastUpdatedCommit": "",
-    "lastVerified": "",
-    "lastVerifiedSource": "",
+    "lastVerified": "2026-12-22",
+    "lastVerifiedSource": "https://en.shanling.com/article-IntroM6U.html",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -7629,7 +7638,7 @@
     "sourceUrl": "https://en.shanling.com/article-IntroM6U.html",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: Shanling launch specifications confirm $919 MSRP, Snapdragon 665, open Android 10, 4GB RAM, 64GB storage plus microSD, four AK4493SEQ DACs, OPA1612/OPA2211/LTA8092/BUF634A analog stage, 5650mAh battery, 5in display, 3.5mm SE and 4.4mm balanced outputs, Bluetooth 5.0 with listed transmit/receive codecs, dual-band Wi-Fi, DLNA, AirPlay, PCM 32-bit/768kHz, DSD512, MQA 16x, 13.5h SE / 9h balanced playback, 263g weight, 127 x 77 x 18 mm dimensions, Emerald Green / Black finishes, and official power of 240mW SE / 720mW balanced at 32 ohms. Corrected RAM from 3GB to Shanling's official 4GB specification. | Battery runtime detail from prior data: 13.5h SE / 9h BAL. | Quick-start manual identifies the Type-C USB data/USB DAC port and states the standard Micro SD card slot supports capacity up to 2TB. | Data check 2026-12-22: USB DAC corrected to TRUE: the quick-start guide identifies a USB DAC port, and a manual copy describes use as an external DAC (https://manuals.plus/asin/B0F7F4LDM2).",
+    "notes": "Verified - Official: Shanling launch specifications confirm $919 MSRP, Snapdragon 665, open Android 10, 4GB RAM, 64GB storage plus microSD, four AK4493SEQ DACs, OPA1612/OPA2211/LTA8092/BUF634A analog stage, 5650mAh battery, 5in display, 3.5mm SE and 4.4mm balanced outputs, Bluetooth 5.0 with listed transmit/receive codecs, dual-band Wi-Fi, DLNA, AirPlay, PCM 32-bit/768kHz, DSD512, MQA 16x, 13.5h SE / 9h balanced playback, 263g weight, 127 x 77 x 18 mm dimensions, Emerald Green / Black finishes, and official power of 240mW SE / 720mW balanced at 32 ohms. Corrected RAM from 3GB to Shanling's official 4GB specification. | Battery runtime detail from prior data: 13.5h SE / 9h BAL. | Quick-start manual identifies the Type-C USB data/USB DAC port and states the standard Micro SD card slot supports capacity up to 2TB. | Data check 2026-12-22: USB DAC corrected to TRUE: the quick-start guide identifies a USB DAC port, and a manual copy describes use as an external DAC (https://manuals.plus/asin/B0F7F4LDM2). | Data check 2026-12-22: Output impedance from the official Shanling page.",
     "colors": [
       "Emerald Green",
       "Black"
@@ -7687,10 +7696,10 @@
     "balancedOutputType": "4.4mm",
     "sePowerLoad": "32 ohms",
     "balPowerLoad": "32 ohms",
-    "seOutputImpedanceOhm": "",
-    "balOutputImpedanceOhm": "",
-    "seOutputVoltageVrms": "",
-    "balOutputVoltageVrms": "",
+    "seOutputImpedanceOhm": "<1 ohms",
+    "balOutputImpedanceOhm": "<1 ohms",
+    "seOutputVoltageVrms": "3.61",
+    "balOutputVoltageVrms": "5.43",
     "displaySize": "5in",
     "weight": "312g",
     "dimensions": "129 x 78 x 20 mm",
@@ -7719,8 +7728,8 @@
     ],
     "lastUpdated": "2026-12-22T00:00:00Z",
     "lastUpdatedCommit": "",
-    "lastVerified": "",
-    "lastVerifiedSource": "",
+    "lastVerified": "2026-12-22",
+    "lastVerifiedSource": "https://en.shanling.com/article-IntoM7.html",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -7740,7 +7749,7 @@
     "sourceUrl": "https://en.shanling.com/article-IntoM7.html",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: Shanling launch specifications confirm $1249 MSRP, Snapdragon 665, open Android 10, 6GB RAM, 128GB storage plus microSD, ES9038PRO DAC, ADA4896-2/MUSES8920/OPA2211/BUF634 amplification, 7000mAh battery, 5in display, 3.5mm SE and 4.4mm balanced outputs, Bluetooth 5.0 with listed codecs, dual-band Wi-Fi, DLNA, AirPlay, PCM 32-bit/768kHz, DSD512, MQA 16x, 312g weight, 129 x 78 x 20 mm dimensions, and official power of 400mW SE / 900mW balanced at 32 ohms. Existing 2.5mm FALSE is retained from prior verified review data. | Source audit pass7 Shanling: official M7 source lists up to 10h SE / 8.5h balanced playback. Detailed output table lists 406mW SE and 920mW balanced at 32 ohms; structured power fields use those detailed high-gain values. | Quick-start guide identifies the Type-C USB data/USB DAC port and states the standard Micro SD card slot supports capacity up to 2TB. | Data check 2026-12-22: USB DAC corrected to TRUE: the quick-start guide recorded above identifies the Type-C USB data/USB DAC port.",
+    "notes": "Verified - Official: Shanling launch specifications confirm $1249 MSRP, Snapdragon 665, open Android 10, 6GB RAM, 128GB storage plus microSD, ES9038PRO DAC, ADA4896-2/MUSES8920/OPA2211/BUF634 amplification, 7000mAh battery, 5in display, 3.5mm SE and 4.4mm balanced outputs, Bluetooth 5.0 with listed codecs, dual-band Wi-Fi, DLNA, AirPlay, PCM 32-bit/768kHz, DSD512, MQA 16x, 312g weight, 129 x 78 x 20 mm dimensions, and official power of 400mW SE / 900mW balanced at 32 ohms. Existing 2.5mm FALSE is retained from prior verified review data. | Source audit pass7 Shanling: official M7 source lists up to 10h SE / 8.5h balanced playback. Detailed output table lists 406mW SE and 920mW balanced at 32 ohms; structured power fields use those detailed high-gain values. | Quick-start guide identifies the Type-C USB data/USB DAC port and states the standard Micro SD card slot supports capacity up to 2TB. | Data check 2026-12-22: USB DAC corrected to TRUE: the quick-start guide recorded above identifies the Type-C USB data/USB DAC port. | Data check 2026-12-22: Output impedance from the official Shanling page.",
     "colors": [],
     "images": [
       {
@@ -8879,8 +8888,8 @@
     ],
     "lastUpdated": "2026-07-23T14:42:00+08:00",
     "lastUpdatedCommit": "ddab136263dba071d21714f41a94f08f96042b84",
-    "lastVerified": "",
-    "lastVerifiedSource": "",
+    "lastVerified": "2026-12-22",
+    "lastVerifiedSource": "https://www.surfans.net/products/surfans-f28",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -8957,7 +8966,28 @@
     "dsdMax": "DSD128",
     "mqa": false,
     "streamingServices": [],
-    "playerFeatures": [],
+    "playerFeatures": [
+      {
+        "label": "Gapless Playback",
+        "supported": true
+      },
+      {
+        "label": "ReplayGain",
+        "supported": true
+      },
+      {
+        "label": "Folder Browsing",
+        "supported": true
+      },
+      {
+        "label": "Resume Playback",
+        "supported": true
+      },
+      {
+        "label": "Sleep Timer",
+        "supported": true
+      }
+    ],
     "wifiBands": "",
     "usbPort": "USB-C USB 2.0 charging/data/USB DAC",
     "batteryLifeHours": "10",
@@ -8976,17 +9006,17 @@
         "affiliate": true
       }
     ],
-    "lastUpdated": "2026-07-23T03:13:11.086Z",
-    "lastUpdatedCommit": "43ec4695c444866b7a20731ab85adfe5b916ad31",
-    "lastVerified": "",
-    "lastVerifiedSource": "",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
+    "lastVerified": "2026-12-22",
+    "lastVerifiedSource": "https://cdn.shopify.com/s/files/1/0366/7266/7788/files/Surfans_F35_User_Manual.pdf?v=1762150339",
     "buyNotes": "",
     "reviewLinks": [],
     "reviewNotes": "",
     "sourceUrl": "https://cdn.shopify.com/s/files/1/0366/7266/7788/files/Surfans_F35_User_Manual.pdf?v=1762150339",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official Manual: Surfans F35 user manual verifies 119.5 x 66.6 x 18 mm dimensions, 4in 480 x 800 TFT display, 3000mAh / 3.7V lithium battery, USB-C 5V/1A input, USB 2.0 data/charging/USB-DAC combined interface, T/microSD card support up to 512GB, 3.5mm single-ended headphone output, 4.4mm balanced headphone output, 3.5mm analog line output shared with the 3.5mm port, digital coaxial output shared with the Type-C USB port, 20Hz-40kHz frequency response, THD below 0.0006%, 120dB SNR and dynamic range, headphone impedance 8-300 ohms, playback time of 10h or more under standard conditions, and output of 2Vrms/125mW per channel SE plus 4Vrms/400mW per channel balanced at 32 ohms. Official store page supplies the active retail listing and buy link. Storage GB remains blank because the manual specifies removable T card storage rather than internal storage. Bluetooth version: Surfans official F35 materials confirm bidirectional Bluetooth and show LDAC/aptX Bluetooth support, but do not publish a numbered Bluetooth core version; weaker secondary listings only say Bluetooth 5.x, so the structured version field remains blank.",
+    "notes": "Verified - Official Manual: Surfans F35 user manual verifies 119.5 x 66.6 x 18 mm dimensions, 4in 480 x 800 TFT display, 3000mAh / 3.7V lithium battery, USB-C 5V/1A input, USB 2.0 data/charging/USB-DAC combined interface, T/microSD card support up to 512GB, 3.5mm single-ended headphone output, 4.4mm balanced headphone output, 3.5mm analog line output shared with the 3.5mm port, digital coaxial output shared with the Type-C USB port, 20Hz-40kHz frequency response, THD below 0.0006%, 120dB SNR and dynamic range, headphone impedance 8-300 ohms, playback time of 10h or more under standard conditions, and output of 2Vrms/125mW per channel SE plus 4Vrms/400mW per channel balanced at 32 ohms. Official store page supplies the active retail listing and buy link. Storage GB remains blank because the manual specifies removable T card storage rather than internal storage. Bluetooth version: Surfans official F35 materials confirm bidirectional Bluetooth and show LDAC/aptX Bluetooth support, but do not publish a numbered Bluetooth core version; weaker secondary listings only say Bluetooth 5.x, so the structured version field remains blank. | Data check 2026-12-22: Player Features from the official user manual.",
     "colors": [
       "Black"
     ],
@@ -10176,10 +10206,10 @@
     "balancedOutputType": "4.4mm",
     "sePowerLoad": "32 ohms",
     "balPowerLoad": "32 ohms (battery)",
-    "seOutputImpedanceOhm": "",
-    "balOutputImpedanceOhm": "",
-    "seOutputVoltageVrms": "",
-    "balOutputVoltageVrms": "",
+    "seOutputImpedanceOhm": "0.5",
+    "balOutputImpedanceOhm": "0.7",
+    "seOutputVoltageVrms": "3.7",
+    "balOutputVoltageVrms": "7.3",
     "displaySize": "5.5in",
     "weight": "265g",
     "dimensions": "136 x 73.5 x 19 mm",
@@ -10196,7 +10226,20 @@
       "YouTube Music",
       "other Android apps"
     ],
-    "playerFeatures": [],
+    "playerFeatures": [
+      {
+        "label": "Gapless Playback",
+        "supported": true
+      },
+      {
+        "label": "ReplayGain",
+        "supported": true
+      },
+      {
+        "label": "M3U Playlists",
+        "supported": true
+      }
+    ],
     "wifiBands": "5GHz",
     "usbPort": "USB-C",
     "batteryLifeHours": "13.5",
@@ -10215,10 +10258,10 @@
         "url": "https://bloomaudio.com/products/ibasso-dx270"
       }
     ],
-    "lastUpdated": "2026-07-20T09:40:18.367Z",
-    "lastUpdatedCommit": "089c7b0f71b01dbd6211f339442c8327b925230e",
-    "lastVerified": "",
-    "lastVerifiedSource": "",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
+    "lastVerified": "2026-12-22",
+    "lastVerifiedSource": "https://ibasso.com/uploadfiles/download/DX270UserManual.pdf",
     "buyNotes": "Official iBasso store product page added; existing HiFiGo buy link kept.",
     "reviewLinks": [
       {
@@ -10238,7 +10281,7 @@
     "sourceUrl": "https://ibasso.com/uploadfiles/download/DX270UserManual.pdf",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: iBasso's DX270 user manual verifies the 8-channel discrete R2R Ultra DAC, FPGA-Master 3.0, 5.5in 1080 x 2160 display, Snapdragon 665, 4GB RAM, 128GB storage, Android 13 plus Mango OS, microSD up to 2TB, Bluetooth 5.0, 5GHz Wi-Fi, USB 3.1 over USB-C, USB DAC, mini coaxial output, 3.5mm SE phone/line out, 4.4mm balanced phone/line out, PCM 32-bit/768kHz, native DSD512, and 13.5h average playback. The manual documents 416mW SE at 32 ohms with 12V DC-IN; structured SE power uses this maximum published value, while battery mode is 3Vrms, equivalent to approximately 281mW into 32 ohms. The manual documents 1050mW balanced at 32 ohms on battery power, which remains in the structured BAL power fields. The higher 1575mW balanced 12V DC-IN figure is documented but not used as the generic structured balanced value.\n| Source audit pass9 iBasso: exact-model retailer technical listing gives 265g weight and 136 x 73.5 x 19 mm dimensions. These should be replaced by official manual values if the accessible official PDF text exposes the same physical table later. Streaming Services reflects non-SRC Android 13 with compatible third-party Android applications; Mango OS itself is for local playback and does not run Android streaming apps.",
+    "notes": "Verified - Official: iBasso's DX270 user manual verifies the 8-channel discrete R2R Ultra DAC, FPGA-Master 3.0, 5.5in 1080 x 2160 display, Snapdragon 665, 4GB RAM, 128GB storage, Android 13 plus Mango OS, microSD up to 2TB, Bluetooth 5.0, 5GHz Wi-Fi, USB 3.1 over USB-C, USB DAC, mini coaxial output, 3.5mm SE phone/line out, 4.4mm balanced phone/line out, PCM 32-bit/768kHz, native DSD512, and 13.5h average playback. The manual documents 416mW SE at 32 ohms with 12V DC-IN; structured SE power uses this maximum published value, while battery mode is 3Vrms, equivalent to approximately 281mW into 32 ohms. The manual documents 1050mW balanced at 32 ohms on battery power, which remains in the structured BAL power fields. The higher 1575mW balanced 12V DC-IN figure is documented but not used as the generic structured balanced value.\n| Source audit pass9 iBasso: exact-model retailer technical listing gives 265g weight and 136 x 73.5 x 19 mm dimensions. These should be replaced by official manual values if the accessible official PDF text exposes the same physical table later. Streaming Services reflects non-SRC Android 13 with compatible third-party Android applications; Mango OS itself is for local playback and does not run Android streaming apps. | Data check 2026-12-22: Output impedance and Player Features from the official user manual. | Data check 2026-12-22: Output voltage is the 12V DC-IN maximum; on battery it is 3Vrms SE and 6Vrms balanced (user manual).",
     "colors": [
       "Grey",
       "Silver"
@@ -11086,8 +11129,8 @@
     ],
     "lastUpdated": "2026-12-22T00:00:00Z",
     "lastUpdatedCommit": "",
-    "lastVerified": "",
-    "lastVerifiedSource": "",
+    "lastVerified": "2026-12-22",
+    "lastVerifiedSource": "https://en.cayin.cn/features/7/15/685.html",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -11196,8 +11239,8 @@
     "buyLinks": [],
     "lastUpdated": "2026-07-20T13:47:30+08:00",
     "lastUpdatedCommit": "43ec4695c444866b7a20731ab85adfe5b916ad31",
-    "lastVerified": "",
-    "lastVerifiedSource": "",
+    "lastVerified": "2026-12-22",
+    "lastVerifiedSource": "https://en.cayin.cn/features/7/15/592.html",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -11706,8 +11749,8 @@
     "buyLinks": [],
     "lastUpdated": "2026-07-23T02:43:39.417Z",
     "lastUpdatedCommit": "",
-    "lastVerified": "",
-    "lastVerifiedSource": "",
+    "lastVerified": "2026-12-22",
+    "lastVerifiedSource": "https://headfonics.com/lotoo-paw-gold-touch-review/",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -11812,8 +11855,8 @@
     "buyLinks": [],
     "lastUpdated": "2026-07-23T00:00:00+08:00",
     "lastUpdatedCommit": "25c558d8646de64396e1590c6ba4cf9ac6caf705",
-    "lastVerified": "",
-    "lastVerifiedSource": "",
+    "lastVerified": "2026-12-22",
+    "lastVerifiedSource": "https://headfonics.com/lotoo-paw-6000-review/",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -12320,8 +12363,8 @@
     "buyLinks": [],
     "lastUpdated": "2026-08-04T00:00:00+08:00",
     "lastUpdatedCommit": "d396a2d",
-    "lastVerified": "",
-    "lastVerifiedSource": "",
+    "lastVerified": "2026-12-22",
+    "lastVerifiedSource": "https://headfonics.com/cowon-plenue-d3-review/",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -14073,8 +14116,8 @@
     "buyLinks": [],
     "lastUpdated": "2026-07-20T16:58:09+08:00",
     "lastUpdatedCommit": "c3a0ed8dad3c5dfcafdd967e730f002af3733021",
-    "lastVerified": "",
-    "lastVerifiedSource": "",
+    "lastVerified": "2026-12-22",
+    "lastVerifiedSource": "https://www.sony.com.tw/en/electronics/walkman/nw-wm1a/specifications",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -15401,14 +15444,9 @@
     "storageExpansionMax": "512GB total across two slots",
     "officialUrl": "https://assets.onkyo-av.com/product-manuals/29403325A_DP-S1A_PD-S10_top_180621_web_2022-11-02-194036_ntnc.pdf",
     "officialStoreUrl": "",
-    "buyLinks": [
-      {
-        "label": "B&H",
-        "url": "https://www.bhphotovideo.com/c/product/1334846-REG/onkyo_dps1_dp_s1_digital_audio_player.html"
-      }
-    ],
-    "lastUpdated": "2026-07-23T00:00:00+08:00",
-    "lastUpdatedCommit": "25c558d8646de64396e1590c6ba4cf9ac6caf705",
+    "buyLinks": [],
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "lastVerified": "",
     "lastVerifiedSource": "",
     "buyNotes": "",
@@ -15522,14 +15560,10 @@
       {
         "label": "eBay",
         "url": "https://www.ebay.com/p/1850265778"
-      },
-      {
-        "label": "B&H Photo",
-        "url": "https://www.bhphotovideo.com/c/product/1248202-REG/onkyo_dp_x1_high_resolution_digital_audio.html"
       }
     ],
-    "lastUpdated": "2026-07-25T00:00:00+08:00",
-    "lastUpdatedCommit": "bf3b98620f2d6108b10d707cb130ef65ef24fcde",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "lastVerified": "",
     "lastVerifiedSource": "",
     "buyNotes": "",
@@ -15741,7 +15775,7 @@
         "url": "https://www.ebay.com/p/1750380095"
       }
     ],
-    "lastUpdated": "2026-12-22",
+    "lastUpdated": "2026-12-22T00:00:00Z",
     "lastUpdatedCommit": "",
     "lastVerified": "",
     "lastVerifiedSource": "",
@@ -17300,10 +17334,19 @@
       "YouTube Music",
       "other Android apps"
     ],
-    "playerFeatures": [],
+    "playerFeatures": [
+      {
+        "label": "Gapless Playback",
+        "supported": true
+      },
+      {
+        "label": "M3U Playlists",
+        "supported": true
+      }
+    ],
     "wifiBands": "2.4GHz / 5GHz",
     "usbPort": "USB-C 3.1",
-    "batteryLifeHours": "26",
+    "batteryLifeHours": "14",
     "balBatteryLifeHours": "",
     "storageExpansionMax": "2TB",
     "officialUrl": "https://ibasso.com/uploadfiles/download/DX260MK2usermanual.pdf",
@@ -17321,8 +17364,8 @@
     ],
     "lastUpdated": "2026-12-22T00:00:00Z",
     "lastUpdatedCommit": "",
-    "lastVerified": "",
-    "lastVerifiedSource": "",
+    "lastVerified": "2026-12-22",
+    "lastVerifiedSource": "https://ibasso.com/uploadfiles/download/DX260MK2usermanual.pdf",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -17338,7 +17381,7 @@
     "sourceUrl": "https://ibasso.com/uploadfiles/download/DX260MK2usermanual.pdf",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official/Review: iBasso DX260 MK2 user manual specification table verifies 3.5mm PO with 1/2/3Vrms low/mid/high gain, 525mW at 16 ohms, 10Hz-75kHz -1dB frequency response, 128dB S/N and dynamic range, -115dB / 0.00017% THD+N at 1kHz, 1uV noise floor, 118dB crosstalk, and 0.6 ohm output impedance; 4.4mm PO with 2/4/6Vrms low/mid/high gain, 1015mW at 32 ohms, 10Hz-75kHz -1dB frequency response, 133dB S/N and dynamic range, -121dB / 0.000089% THD+N at 1kHz, 1uV noise floor, -145dB crosstalk, and 1.1 ohm output impedance; 3.5mm line out at 2Vrms; 4.4mm line out at 4Vrms; and average play time of 14h PO low gain, 11.5h PO high gain, and 26h line out with about 2.5h charging time. Official DX260 MK2 product page lists $949 regular price. Exact-model Moonstar review verifies Android 13 / Mango OS dual system, 11nm Snapdragon 665, Blue Silver / White Silver colors, Sharp 5.0in 1080 x 1920 on-cell touch panel, USB 3.1, 4GB LPDDR4X RAM, 128GB UFS storage, 4400mAh 3.8V user-replaceable Li-Polymer battery, QC3.0/PD3.0 charging, 123 x 74.5 x 17.5 mm dimensions, 229g weight, microSD up to 2TB, Bluetooth 5.0 codecs, 2.4GHz/5GHz Wi-Fi, 32-bit/768kHz bit-perfect playback, native DSD512, and USB/coax digital output limits. Structured runtime uses the maximum stated 26h line-out figure while this note preserves the split. Streaming Services: iBasso firmware/downloads confirm Android 13 for the DX260 MK2, and exact-model coverage states Android 13 can install streaming apps while system-level Non-SRC applies to third-party music apps; Mango OS remains the local-playback focused mode. | Data check 2026-12-22: Output impedance filled from the figures already recorded in these notes.",
+    "notes": "Verified - Official/Review: iBasso DX260 MK2 user manual specification table verifies 3.5mm PO with 1/2/3Vrms low/mid/high gain, 525mW at 16 ohms, 10Hz-75kHz -1dB frequency response, 128dB S/N and dynamic range, -115dB / 0.00017% THD+N at 1kHz, 1uV noise floor, 118dB crosstalk, and 0.6 ohm output impedance; 4.4mm PO with 2/4/6Vrms low/mid/high gain, 1015mW at 32 ohms, 10Hz-75kHz -1dB frequency response, 133dB S/N and dynamic range, -121dB / 0.000089% THD+N at 1kHz, 1uV noise floor, -145dB crosstalk, and 1.1 ohm output impedance; 3.5mm line out at 2Vrms; 4.4mm line out at 4Vrms; and average play time of 14h PO low gain, 11.5h PO high gain, and 26h line out with about 2.5h charging time. Official DX260 MK2 product page lists $949 regular price. Exact-model Moonstar review verifies Android 13 / Mango OS dual system, 11nm Snapdragon 665, Blue Silver / White Silver colors, Sharp 5.0in 1080 x 1920 on-cell touch panel, USB 3.1, 4GB LPDDR4X RAM, 128GB UFS storage, 4400mAh 3.8V user-replaceable Li-Polymer battery, QC3.0/PD3.0 charging, 123 x 74.5 x 17.5 mm dimensions, 229g weight, microSD up to 2TB, Bluetooth 5.0 codecs, 2.4GHz/5GHz Wi-Fi, 32-bit/768kHz bit-perfect playback, native DSD512, and USB/coax digital output limits. Structured runtime uses the maximum stated 26h line-out figure while this note preserves the split. Streaming Services: iBasso firmware/downloads confirm Android 13 for the DX260 MK2, and exact-model coverage states Android 13 can install streaming apps while system-level Non-SRC applies to third-party music apps; Mango OS remains the local-playback focused mode. | Data check 2026-12-22: Output impedance filled from the figures already recorded in these notes. | Data check 2026-12-22: Battery life corrected from 26h: the user manual gives 26h for line out only, and 14h (low gain) or 11.5h (high gain) for the headphone output. Player Features from the same manual.",
     "colors": [
       "Blue Silver",
       "White Silver"
@@ -17869,7 +17912,7 @@
     "officialUrl": "https://www.sony.com.ph/electronics/support/digital-music-players-nw-nwz-zx-series/nw-zx2/specifications",
     "officialStoreUrl": "",
     "buyLinks": [],
-    "lastUpdated": "2026-12-22",
+    "lastUpdated": "2026-12-22T00:00:00Z",
     "lastUpdatedCommit": "",
     "lastVerified": "2026-12-22",
     "lastVerifiedSource": "https://www.sony.com.ph/electronics/support/digital-music-players-nw-nwz-zx-series/nw-zx2/specifications",
@@ -22204,10 +22247,10 @@
     "balancedOutputType": "4.4mm",
     "sePowerLoad": "32 ohms",
     "balPowerLoad": "32 ohms",
-    "seOutputImpedanceOhm": "",
-    "balOutputImpedanceOhm": "",
-    "seOutputVoltageVrms": "",
-    "balOutputVoltageVrms": "",
+    "seOutputImpedanceOhm": "<0.8 ohms",
+    "balOutputImpedanceOhm": "<1.5 ohms",
+    "seOutputVoltageVrms": "3.9",
+    "balOutputVoltageVrms": "6",
     "displaySize": "5.5in",
     "weight": "258g",
     "dimensions": "138.2 x 71.5 x 17 mm",
@@ -22236,17 +22279,17 @@
         "url": "https://bloomaudio.com/products/fiio-m33"
       }
     ],
-    "lastUpdated": "2026-07-20T09:40:18.367Z",
-    "lastUpdatedCommit": "089c7b0f71b01dbd6211f339442c8327b925230e",
-    "lastVerified": "",
-    "lastVerifiedSource": "",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
+    "lastVerified": "2026-12-22",
+    "lastVerifiedSource": "https://www.fiio.com/M33R2R_parameters",
     "buyNotes": "Linsoul exact product page added. Removed FiiO product/spec page from official_store_url because it is not an official storefront.",
     "reviewLinks": [],
     "reviewNotes": "Removed FiiO official product page from review_links; no exact accepted review verified in this pass.",
     "sourceUrl": "https://www.fiio.com/M33R2R_parameters",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: FiiO M33 R2R parameters confirm Snapdragon 680, Android/Pure Music/AirPlay/USB DAC/Bluetooth modes, 8GB RAM, 128GB storage, microSD up to 2TB, proprietary R2R DAC, 3.5mm and 4.4mm outputs with shared line-out, coaxial output, dual-band Wi-Fi, Bluetooth 5.0, MQA, local PCM up to 32-bit/384kHz and native DSD256, 5.5in display, 258g weight and 138.2 x 71.5 x 17 mm dimensions. FiiO's battery FAQ gives 4400mAh and 15.5h 3.5mm playback. Official parameters publish loaded output values for several modes, but output is mode/gain/power-supply dependent; structured power fields are left blank to avoid collapsing multiple modes into one value. | Source audit pass5 FiiO: official output varies by gain/mode; 3.5mm is 300 mW @32 ohms high gain and 470 mW @32 ohms over-ear/Natural mode, balanced is 900 mW @32 ohms high gain and 1100 mW @32 ohms over-ear/Natural mode. MSRP USD uses the documented US launch MSRP of $649.99; later retailer prices around $699 are not used as launch MSRP.",
+    "notes": "Verified - Official: FiiO M33 R2R parameters confirm Snapdragon 680, Android/Pure Music/AirPlay/USB DAC/Bluetooth modes, 8GB RAM, 128GB storage, microSD up to 2TB, proprietary R2R DAC, 3.5mm and 4.4mm outputs with shared line-out, coaxial output, dual-band Wi-Fi, Bluetooth 5.0, MQA, local PCM up to 32-bit/384kHz and native DSD256, 5.5in display, 258g weight and 138.2 x 71.5 x 17 mm dimensions. FiiO's battery FAQ gives 4400mAh and 15.5h 3.5mm playback. Official parameters publish loaded output values for several modes, but output is mode/gain/power-supply dependent; structured power fields are left blank to avoid collapsing multiple modes into one value. | Source audit pass5 FiiO: official output varies by gain/mode; 3.5mm is 300 mW @32 ohms high gain and 470 mW @32 ohms over-ear/Natural mode, balanced is 900 mW @32 ohms high gain and 1100 mW @32 ohms over-ear/Natural mode. MSRP USD uses the documented US launch MSRP of $649.99; later retailer prices around $699 are not used as launch MSRP. | Data check 2026-12-22: Output impedance from the official parameter page.",
     "colors": [
       "Retro Gold",
       "Dark Blue",
@@ -22702,8 +22745,8 @@
     "balancedOutputType": "4.4mm",
     "sePowerLoad": "32Ω",
     "balPowerLoad": "32Ω",
-    "seOutputImpedanceOhm": "",
-    "balOutputImpedanceOhm": "",
+    "seOutputImpedanceOhm": "<0.4 ohms",
+    "balOutputImpedanceOhm": "<0.7 ohms",
     "seOutputVoltageVrms": "",
     "balOutputVoltageVrms": "",
     "displaySize": "2.39in",
@@ -22736,10 +22779,10 @@
         "url": "https://fiio-shop.de/EN/FiiO-SnowSky-Echo/HL02847.4"
       }
     ],
-    "lastUpdated": "2026-07-20T09:40:18.367Z",
-    "lastUpdatedCommit": "089c7b0f71b01dbd6211f339442c8327b925230e",
-    "lastVerified": "",
-    "lastVerifiedSource": "",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
+    "lastVerified": "2026-12-22",
+    "lastVerifiedSource": "https://www.fiio.com/echo_parameters",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -22751,7 +22794,7 @@
     "sourceUrl": "https://www.fiio.com/echo_parameters",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: FiiO's exact ECHO parameters page documents model ECHO with dual CS43198 DACs, 4GB/8GB internal-memory configurations, microSD up to 256GB, 3.5mm single-ended and 4.4mm balanced outputs, SBC Bluetooth transmission, USB-C charging/data and UAC/USB DAC functionality, 1100mAh battery, 14h endurance, 2.39in display, 85g weight and 85 x 55.5 x 14.3 mm dimensions. Official output is at least 120mW into 32Ω single-ended and 260mW into 32Ω balanced. PCM/file support reaches 24-bit/192kHz and DSD256. This is a distinct SNOWSKY ECHO model and is not ECHO MINI or ECHO NANO. Storage GB records the lower documented internal configuration; the 8GB configuration is retained in Notes rather than split into a storage-only row. Additional full-size ECHO cleanup: SoC and RAM remain blank because FiiO official ECHO specifications identify dual CS43198 DACs but do not disclose the main processor/SoC or installed RAM, and no reliable ECHO-specific teardown confirms them. OS is FiiO proprietary OS because the full-size ECHO uses FiiO/SNOWSKY closed firmware-upgradable player software rather than Android or installable apps. Bluetooth Version is set to 5.3 from exact full-size SNOWSKY ECHO FiiO Europe listing, not ECHO MINI. Streaming Services remains blank because ECHO has no Wi-Fi or installable apps; Bluetooth is for transmitting local playback to wireless headphones/speakers, not onboard streaming. Buy links are exact full-size SNOWSKY ECHO retailer pages for the dual CS43198 model, not the dual CS43131 ECHO MINI. MSRP USD uses the full-size SNOWSKY ECHO launch retail price of $149; this is not the cheaper ECHO MINI or ECHO NANO. | Player Features: FiiO ECHO product page confirms cover/lyrics display and LRC lyric support; FiiO playback FAQ says lyrics require matching LRC files.",
+    "notes": "Verified - Official: FiiO's exact ECHO parameters page documents model ECHO with dual CS43198 DACs, 4GB/8GB internal-memory configurations, microSD up to 256GB, 3.5mm single-ended and 4.4mm balanced outputs, SBC Bluetooth transmission, USB-C charging/data and UAC/USB DAC functionality, 1100mAh battery, 14h endurance, 2.39in display, 85g weight and 85 x 55.5 x 14.3 mm dimensions. Official output is at least 120mW into 32Ω single-ended and 260mW into 32Ω balanced. PCM/file support reaches 24-bit/192kHz and DSD256. This is a distinct SNOWSKY ECHO model and is not ECHO MINI or ECHO NANO. Storage GB records the lower documented internal configuration; the 8GB configuration is retained in Notes rather than split into a storage-only row. Additional full-size ECHO cleanup: SoC and RAM remain blank because FiiO official ECHO specifications identify dual CS43198 DACs but do not disclose the main processor/SoC or installed RAM, and no reliable ECHO-specific teardown confirms them. OS is FiiO proprietary OS because the full-size ECHO uses FiiO/SNOWSKY closed firmware-upgradable player software rather than Android or installable apps. Bluetooth Version is set to 5.3 from exact full-size SNOWSKY ECHO FiiO Europe listing, not ECHO MINI. Streaming Services remains blank because ECHO has no Wi-Fi or installable apps; Bluetooth is for transmitting local playback to wireless headphones/speakers, not onboard streaming. Buy links are exact full-size SNOWSKY ECHO retailer pages for the dual CS43198 model, not the dual CS43131 ECHO MINI. MSRP USD uses the full-size SNOWSKY ECHO launch retail price of $149; this is not the cheaper ECHO MINI or ECHO NANO. | Player Features: FiiO ECHO product page confirms cover/lyrics display and LRC lyric support; FiiO playback FAQ says lyrics require matching LRC files. | Data check 2026-12-22: Output impedance from the official parameter page.",
     "colors": [
       "Black",
       "Sky Blue",
@@ -24140,7 +24183,7 @@
     "officialUrl": "",
     "officialStoreUrl": "",
     "buyLinks": [],
-    "lastUpdated": "2026-12-22",
+    "lastUpdated": "2026-12-22T00:00:00Z",
     "lastUpdatedCommit": "",
     "lastVerified": "",
     "lastVerifiedSource": "",
