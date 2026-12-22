@@ -26511,6 +26511,15 @@
     "verificationStatus": "Verified - Review",
     "notes": "Verified - Review/Retail: Dethonray's own site is no longer reachable. HiFiGo announced the Prelude DTR1+ on Sep 6, 2021 at $999 as the upgrade to the DTR1, keeping the AK4490EQ DAC with a dual high-density battery power system, native DSD and 32-bit PCM, microSD up to 1TB and a CNC aluminium chassis. Retail spec tables (Linsoul, audioessence.ch) list 44.1-192kHz at 16/24/32-bit, line out and headphone outputs, 8h battery, 160g and 100 x 57 x 18.6 mm. Stereoindex lists 6Vrms per channel into 16 ohms, 117dB SNR and 0.008% THD, while Linsoul lists 5.6V into 32 ohms, 113dB SNR and 0.03% THD; output is in Vrms, so mW fields stay blank. Headfonia's review confirms a Linux OS, four headphone gain levels and four line-out gain levels, microSD only with no internal storage (up to 2TB exFAT per the reviewer), no Bluetooth, no USB connection to a computer, and charging through micro-HDMI with the supplied charger. The DTR1+ is not a touchscreen player. HiFiGo's and Linsoul's product pages no longer exist, so it is marked Discontinued.",
     "colors": [],
-    "images": []
+    "images": [
+      {
+        "url": "",
+        "filename": "dethonray-dtr1-plus.webp",
+        "alt": "Dethonray DTR1+ digital audio player",
+        "credit": "",
+        "sourceUrl": "",
+        "type": ""
+      }
+    ]
   }
 ]
