@@ -1733,8 +1733,8 @@
     "displaySize": "5.99in",
     "weight": "610g",
     "dimensions": "156.4 x 88.5 x 28 mm",
-    "pcmMax": "32-bit/768kHz",
-    "dsdMax": "DSD512",
+    "pcmMax": "32-bit/384kHz",
+    "dsdMax": "DSD256",
     "mqa": true,
     "streamingServices": [
       "Third-party Android apps",
@@ -1772,7 +1772,7 @@
     "sourceUrl": "https://www.fiio.com/m17_parameters",
     "sourceType": "Official",
     "verificationStatus": "Partial - Official",
-    "notes": "Partial - Official: FiiO M17 page confirms Snapdragon 660, Android 10, dual ES9038PRO DACs, dual THX AAA 788+ amps, 4GB RAM, 64GB storage, microSD up to 2TB, 9200mAh battery, 3.5mm/2.5mm/4.4mm outputs, Bluetooth 5.0 with listed transmit/receive codecs, USB DAC, line output and coaxial functions, 5.99-inch display, 610g weight, 156.4 x 88.5 x 28 mm dimensions, PCM 32-bit/768kHz, DSD512, MQA, AirPlay, Roon Ready, dual-band Wi-Fi, Black color, and approximately 10h SE / 8h BAL playback. Official public power figures remain out of the structured fields because the page does not cleanly separate SE and balanced mW figures for database entry. | Source audit pass5 FiiO: official output varies by mode; 3.5mm is 500 mW @32 ohms over-ear mode and 1.1 W @32 ohms enhanced over-ear mode, balanced output reaches 3 W @32 ohms. | Data check 2026-12-22: LHDC moved from the receive list to the transmit list, as on the official parameter page.",
+    "notes": "Partial - Official: FiiO M17 page confirms Snapdragon 660, Android 10, dual ES9038PRO DACs, dual THX AAA 788+ amps, 4GB RAM, 64GB storage, microSD up to 2TB, 9200mAh battery, 3.5mm/2.5mm/4.4mm outputs, Bluetooth 5.0 with listed transmit/receive codecs, USB DAC, line output and coaxial functions, 5.99-inch display, 610g weight, 156.4 x 88.5 x 28 mm dimensions, PCM 32-bit/768kHz, DSD512, MQA, AirPlay, Roon Ready, dual-band Wi-Fi, Black color, and approximately 10h SE / 8h BAL playback. Official public power figures remain out of the structured fields because the page does not cleanly separate SE and balanced mW figures for database entry. | Source audit pass5 FiiO: official output varies by mode; 3.5mm is 500 mW @32 ohms over-ear mode and 1.1 W @32 ohms enhanced over-ear mode, balanced output reaches 3 W @32 ohms. | Data check 2026-12-22: LHDC moved from the receive list to the transmit list, as on the official parameter page. | Data check 2026-12-22: PCM and DSD maximums now use local playback (384kHz/32-bit, DSD256), like other FiiO rows. The official parameter page lists 768kHz/32-bit and native DSD512 for USB DAC input only.",
     "colors": [
       "Black"
     ],
@@ -3877,7 +3877,7 @@
     "sourceUrl": "https://store.hiby.com/products/hiby-r8-ii",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: HiBy product page confirms $1999 SRP, Snapdragon 665, Android 12, Darwin-MPA architecture, 8GB RAM, 256GB storage, 12000mAh battery, 3.5mm and 4.4mm independent headphone/line outputs, 5.9in 1080p+ display, Bluetooth 5.0, dual-band 2.4/5GHz Wi-Fi, USB-C 3.2 Gen 2, PCM 32-bit/1536kHz, DSD1024, MQA 16x, 515g weight, 149 x 78 x 23 mm dimensions, and up to 18h Class A / 21h Class AB playback. Structured power remains blank because the accessible official text does not provide a complete output/load mapping. | Aluminum Alloy version is treated as a chassis/color variant of R8 II rather than a separate DAP row; official variant page documents 440g aluminum-alloy chassis and Silver / Black / Red colors: https://store.hiby.com/products/hiby-r8ii-aluminum-alloy-ver HiBy rates dedicated 3.5mm SE headphone output at 225mW per channel into 32 ohms and dedicated 4.4mm balanced headphone output at 710mW per channel into 32 ohms. Bluetooth codecs are recorded as UAT, LDAC, aptX HD, aptX, AAC, and SBC; HiBy confirms UAT/LDAC operation and the Android Bluetooth platform supports the remaining listed codecs, while LHDC and aptX Lossless are not supported. Streaming Services lists documented Android app support for TIDAL, Qobuz, Spotify, and Roon ARC plus other compatible Android apps; Roon Ready support was added via firmware 1.40. Storage Expansion Max is 2TB from HiBy R8 II official evolved/spec material. | Link check 2026-12-22: Removed the official store link: HiBy's R8 II page now shows the store homepage. | Data check 2026-12-22: USB DAC and Coax Out corrected to TRUE: the official guide lists USB DAC mode and coaxial S/PDIF output (https://guide.hiby.com/en/docs/products/audio_player/hiby_r8ii/guide).",
+    "notes": "Verified - Official: HiBy product page confirms $1999 SRP, Snapdragon 665, Android 12, Darwin-MPA architecture, 8GB RAM, 256GB storage, 12000mAh battery, 3.5mm and 4.4mm independent headphone/line outputs, 5.9in 1080p+ display, Bluetooth 5.0, dual-band 2.4/5GHz Wi-Fi, USB-C 3.2 Gen 2, PCM 32-bit/1536kHz, DSD1024, MQA 16x, 515g weight, 149 x 78 x 23 mm dimensions, and up to 18h Class A / 21h Class AB playback. Structured power remains blank because the accessible official text does not provide a complete output/load mapping. | Aluminum Alloy version is treated as a chassis/color variant of R8 II rather than a separate DAP row; official variant page documents 440g aluminum-alloy chassis and Silver / Black / Red colors: https://store.hiby.com/products/hiby-r8ii-aluminum-alloy-ver HiBy rates dedicated 3.5mm SE headphone output at 225mW per channel into 32 ohms and dedicated 4.4mm balanced headphone output at 710mW per channel into 32 ohms. Bluetooth codecs are recorded as UAT, LDAC, aptX HD, aptX, AAC, and SBC; HiBy confirms UAT/LDAC operation and the Android Bluetooth platform supports the remaining listed codecs, while LHDC and aptX Lossless are not supported. Streaming Services lists documented Android app support for TIDAL, Qobuz, Spotify, and Roon ARC plus other compatible Android apps; Roon Ready support was added via firmware 1.40. Storage Expansion Max is 2TB from HiBy R8 II official evolved/spec material. | Link check 2026-12-22: Removed the official store link: HiBy's R8 II page now shows the store homepage. | Data check 2026-12-22: USB DAC and Coax Out corrected to TRUE: the official guide lists USB DAC mode and coaxial S/PDIF output (https://guide.hiby.com/en/docs/products/audio_player/hiby_r8ii/guide). | Data check 2026-12-22: HiBy's own store no longer lists the R8 II, but HiFiGo still sells it new (https://hifigo.com/products/hiby-r8ii), so the status stays Active.",
     "colors": [
       "Silver",
       "Black",
@@ -5363,7 +5363,7 @@
     "sourceUrl": "https://ibasso.com/product/dx160/",
     "sourceType": "Official Screenshot",
     "verificationStatus": "Verified - Official Screenshot",
-    "notes": "Verified - Official Screenshot: iBasso DX160 official specifications screenshot confirms Android 8.1, dual CS43198 DACs, 3.5mm PO/LO/coax plus 4.4mm BAL and USB output, 5.0in 1080p screen, PCM 8kHz-384kHz 8/16/24/32bit, native DSD64/128/256, octa-core CPU, 2GB RAM, 32GB ROM, microSD SDHC/SDXC up to 2TB, Wi-Fi 802.11 b/g/n/ac 2.4/5GHz, USB DAC function, MQA and common file format support, 166g weight, and 12h 2020 / 13h 2019 average play time. Battery mAh and mW output not shown in screenshot, so those fields are left blank.\n| Source audit pass9 iBasso: official DX160 manual lists 3200mAh battery and 13h play time. Current row may combine 2019/2020 DX160 revision details, so physical fields such as weight/dimensions should be manually checked before further edits. Headfonics notes iBasso specifies up to 3.2Vrms SE and 6.4Vrms balanced but does not publish confirmed mW ratings at a specific load; simple voltage-to-power extrapolation is not valid for the DX160 buffer design, so SE Power mW and BAL Power mW remain blank. iBasso official product page lists Black, Blue, Red, and Silver selectable finishes. Headfonia lists dimensions as 113 x 69 x 15 mm and directly tested Spotify, TIDAL, and Qobuz on DX160; Apple Music is not listed because compatibility varied by firmware/Google certification. Official iBasso DX160 manual confirms USB Type-C for charging, file transfer, USB DAC operation, and USB digital audio output. | Data check 2026-12-22: Bluetooth 5.0 is listed by Audiophonics (https://www.audiophonics.fr/en/dap-digital-audio-player-hifi/ibasso-dx160-hifi-digital-audio-player-dap-2x-cs43198-bluetooth-50-32bit-384khz-dsd-blue-p-14107.html). That page also lists 178g against the 166g here, possibly a 2019/2020 revision difference, so the weight is unchanged.",
+    "notes": "Verified - Official Screenshot: iBasso DX160 official specifications screenshot confirms Android 8.1, dual CS43198 DACs, 3.5mm PO/LO/coax plus 4.4mm BAL and USB output, 5.0in 1080p screen, PCM 8kHz-384kHz 8/16/24/32bit, native DSD64/128/256, octa-core CPU, 2GB RAM, 32GB ROM, microSD SDHC/SDXC up to 2TB, Wi-Fi 802.11 b/g/n/ac 2.4/5GHz, USB DAC function, MQA and common file format support, 166g weight, and 12h 2020 / 13h 2019 average play time. Battery mAh and mW output not shown in screenshot, so those fields are left blank.\n| Source audit pass9 iBasso: official DX160 manual lists 3200mAh battery and 13h play time. Current row may combine 2019/2020 DX160 revision details, so physical fields such as weight/dimensions should be manually checked before further edits. Headfonics notes iBasso specifies up to 3.2Vrms SE and 6.4Vrms balanced but does not publish confirmed mW ratings at a specific load; simple voltage-to-power extrapolation is not valid for the DX160 buffer design, so SE Power mW and BAL Power mW remain blank. iBasso official product page lists Black, Blue, Red, and Silver selectable finishes. Headfonia lists dimensions as 113 x 69 x 15 mm and directly tested Spotify, TIDAL, and Qobuz on DX160; Apple Music is not listed because compatibility varied by firmware/Google certification. Official iBasso DX160 manual confirms USB Type-C for charging, file transfer, USB DAC operation, and USB digital audio output. | Data check 2026-12-22: Bluetooth 5.0 is listed by Audiophonics (https://www.audiophonics.fr/en/dap-digital-audio-player-hifi/ibasso-dx160-hifi-digital-audio-player-dap-2x-cs43198-bluetooth-50-32bit-384khz-dsd-blue-p-14107.html). That page also lists 178g against the 166g here, possibly a 2019/2020 revision difference, so the weight is unchanged. | Data check 2026-12-22: Weight stays at iBasso's official 166g; 178g from Audiophonics is not used.",
     "colors": [
       "Black, Blue, Red, Silver"
     ],
@@ -5585,7 +5585,7 @@
     "sourceUrl": "https://ibasso.com/product/dx180/",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: iBasso product page and official DX180 user guide confirm Snapdragon 665, Android 13, quad CS43131 DACs, 3GB/32GB and 4GB/128GB variants, microSD up to 2TB, 3200mAh battery, 5.0in display, USB-C 3.1, USB DAC, 3.5mm single-ended and 4.4mm balanced headphone/line outputs, 3.5mm coaxial output, Bluetooth 5.0, dual-band Wi-Fi, PCM 32-bit/768kHz, native DSD256, 206g weight, 123 x 75 x 16 mm dimensions, Black / Green / Blue colors, and 15.5h low-gain / 13h high-gain / 30h line-out playback. Official high-gain output is 281mW SE and 690mW balanced at 32 ohms. RAM GB and Storage GB remain blank because this row combines 3GB/32GB and 4GB/128GB variants, while both structured fields require one numeric value. | Battery runtime detail from prior data: 15.5h low gain / 13h high gain / 30h line out. | Streaming Services added from exact-model reviews: DX180 runs open Android 13 with Google Play / Aptoide and supports third-party streaming apps; TIDAL, Qobuz, Apple Music, Spotify, Amazon Music, Roon ARC and other Android apps are confirmed or compatible. | Data check 2026-12-22: Bluetooth codecs added from HiFi Oasis: https://www.hifioasis.com/dap/ibasso-dx180/ Player Features (gapless playback, M3U playlists) from HiFi Oasis: https://www.hifioasis.com/dap/ibasso-dx180/",
+    "notes": "Verified - Official: iBasso product page and official DX180 user guide confirm Snapdragon 665, Android 13, quad CS43131 DACs, 3GB/32GB and 4GB/128GB variants, microSD up to 2TB, 3200mAh battery, 5.0in display, USB-C 3.1, USB DAC, 3.5mm single-ended and 4.4mm balanced headphone/line outputs, 3.5mm coaxial output, Bluetooth 5.0, dual-band Wi-Fi, PCM 32-bit/768kHz, native DSD256, 206g weight, 123 x 75 x 16 mm dimensions, Black / Green / Blue colors, and 15.5h low-gain / 13h high-gain / 30h line-out playback. Official high-gain output is 281mW SE and 690mW balanced at 32 ohms. RAM GB and Storage GB remain blank because this row combines 3GB/32GB and 4GB/128GB variants, while both structured fields require one numeric value. | Battery runtime detail from prior data: 15.5h low gain / 13h high gain / 30h line out. | Streaming Services added from exact-model reviews: DX180 runs open Android 13 with Google Play / Aptoide and supports third-party streaming apps; TIDAL, Qobuz, Apple Music, Spotify, Amazon Music, Roon ARC and other Android apps are confirmed or compatible. | Data check 2026-12-22: Bluetooth codecs added from HiFi Oasis: https://www.hifioasis.com/dap/ibasso-dx180/ Player Features (gapless playback, M3U playlists) from HiFi Oasis: https://www.hifioasis.com/dap/ibasso-dx180/ | Data check 2026-12-22: DSD Max stays at DSD256 from iBasso's user guide; HiFi Oasis lists DSD512 but no iBasso source does.",
     "colors": [
       "Black",
       "Green",
@@ -8546,7 +8546,7 @@
     "weight": "256g",
     "dimensions": "119.5 x 66.6 x 18 mm",
     "pcmMax": "24-bit/192kHz",
-    "dsdMax": "DSD128",
+    "dsdMax": "DSD256",
     "mqa": false,
     "streamingServices": [],
     "playerFeatures": [
@@ -8596,7 +8596,7 @@
     "sourceUrl": "https://cdn.shopify.com/s/files/1/0366/7266/7788/files/Surfans_F35_User_Manual.pdf?v=1762150339",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official Manual: Surfans F35 user manual verifies 119.5 x 66.6 x 18 mm dimensions, 4in 480 x 800 TFT display, 3000mAh / 3.7V lithium battery, USB-C 5V/1A input, USB 2.0 data/charging/USB-DAC combined interface, T/microSD card support up to 512GB, 3.5mm single-ended headphone output, 4.4mm balanced headphone output, 3.5mm analog line output shared with the 3.5mm port, digital coaxial output shared with the Type-C USB port, 20Hz-40kHz frequency response, THD below 0.0006%, 120dB SNR and dynamic range, headphone impedance 8-300 ohms, playback time of 10h or more under standard conditions, and output of 2Vrms/125mW per channel SE plus 4Vrms/400mW per channel balanced at 32 ohms. Official store page supplies the active retail listing and buy link. Storage GB remains blank because the manual specifies removable T card storage rather than internal storage. Bluetooth version: Surfans official F35 materials confirm bidirectional Bluetooth and show LDAC/aptX Bluetooth support, but do not publish a numbered Bluetooth core version; weaker secondary listings only say Bluetooth 5.x, so the structured version field remains blank. | Data check 2026-12-22: Player Features from the official user manual.",
+    "notes": "Verified - Official Manual: Surfans F35 user manual verifies 119.5 x 66.6 x 18 mm dimensions, 4in 480 x 800 TFT display, 3000mAh / 3.7V lithium battery, USB-C 5V/1A input, USB 2.0 data/charging/USB-DAC combined interface, T/microSD card support up to 512GB, 3.5mm single-ended headphone output, 4.4mm balanced headphone output, 3.5mm analog line output shared with the 3.5mm port, digital coaxial output shared with the Type-C USB port, 20Hz-40kHz frequency response, THD below 0.0006%, 120dB SNR and dynamic range, headphone impedance 8-300 ohms, playback time of 10h or more under standard conditions, and output of 2Vrms/125mW per channel SE plus 4Vrms/400mW per channel balanced at 32 ohms. Official store page supplies the active retail listing and buy link. Storage GB remains blank because the manual specifies removable T card storage rather than internal storage. Bluetooth version: Surfans official F35 materials confirm bidirectional Bluetooth and show LDAC/aptX Bluetooth support, but do not publish a numbered Bluetooth core version; weaker secondary listings only say Bluetooth 5.x, so the structured version field remains blank. | Data check 2026-12-22: Player Features from the official user manual. | Data check 2026-12-22: DSD Max changed from DSD128 (user manual) to DSD256: Surfans' current product page states native DSD256 decoding (https://www.surfans.net/products/surfans-f35).",
     "colors": [
       "Black"
     ],
@@ -13109,7 +13109,7 @@
     "microSd": true,
     "batteryMah": 4370,
     "dac": "Dual AK4497EQ",
-    "amp": "Dual THX AAA-78",
+    "amp": "2x THX AAA-78 + 2x LMH6644",
     "has25mm": true,
     "has35mm": true,
     "has44mm": true,
@@ -13158,8 +13158,8 @@
     "officialUrl": "https://www.fiio.com/m11pro_parameters",
     "officialStoreUrl": "",
     "buyLinks": [],
-    "lastUpdated": "2026-07-20T13:47:30+08:00",
-    "lastUpdatedCommit": "43ec4695c444866b7a20731ab85adfe5b916ad31",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -13179,7 +13179,7 @@
     "sourceUrl": "https://www.fiio.com/m11pro_parameters",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: FiiO's exact M11 Pro parameter page verifies Exynos 7872, Android 7.0, dual AK4497EQ, 3GB RAM, 64GB storage, theoretical 2TB microSD expansion, 4370mAh battery, 5.15in display, 3.5mm SE plus 2.5mm and 4.4mm balanced outputs, 200mW SE and 550mW balanced at 32 ohms, 2.4GHz / 5GHz Wi-Fi, Bluetooth transmit HWA/LHDC / LDAC / aptX HD / aptX / SBC and receive SBC / LDAC, USB DAC, shared 3.5mm line/coax output, 32-bit/384kHz and DSD256 playback, MQA 8x, USB-C, Black finish, >9.5h SE / >8.5h balanced runtime, 232g weight, and 70.5 x 130 x 16.5 mm dimensions. | Battery runtime detail from prior data: >9.5h SE / >8.5h BAL.",
+    "notes": "Verified - Official: FiiO's exact M11 Pro parameter page verifies Exynos 7872, Android 7.0, dual AK4497EQ, 3GB RAM, 64GB storage, theoretical 2TB microSD expansion, 4370mAh battery, 5.15in display, 3.5mm SE plus 2.5mm and 4.4mm balanced outputs, 200mW SE and 550mW balanced at 32 ohms, 2.4GHz / 5GHz Wi-Fi, Bluetooth transmit HWA/LHDC / LDAC / aptX HD / aptX / SBC and receive SBC / LDAC, USB DAC, shared 3.5mm line/coax output, 32-bit/384kHz and DSD256 playback, MQA 8x, USB-C, Black finish, >9.5h SE / >8.5h balanced runtime, 232g weight, and 70.5 x 130 x 16.5 mm dimensions. | Battery runtime detail from prior data: >9.5h SE / >8.5h BAL. | Data check 2026-12-22: Amp now lists both stages: FiiO's M11 Pro page names THX AAA-78 x2 (https://fiio.com/m11pross) and the parameter page names LMH6644 x2 as the amp.",
     "colors": [
       "Black"
     ],
@@ -20205,7 +20205,7 @@
     "variant": "",
     "releaseYear": 2024,
     "status": "Active",
-    "msrpUsd": 379,
+    "msrpUsd": 329,
     "soc": "Ingenic X1000E",
     "os": "HiByOS",
     "ramGb": null,
@@ -20260,8 +20260,8 @@
     "officialUrl": "https://www.tempotec.net/products/tempotec-v3d-digital-audio-player",
     "officialStoreUrl": "https://www.tempotec.net/products/tempotec-v3d-digital-audio-player",
     "buyLinks": [],
-    "lastUpdated": "2026-07-23T14:57:00+08:00",
-    "lastUpdatedCommit": "089c7b0f71b01dbd6211f339442c8327b925230e",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -20281,7 +20281,7 @@
     "sourceUrl": "https://www.tempotec.net/products/tempotec-v3d-digital-audio-player",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Digital transport DAP: standalone library player with digital outputs only; requires an external DAC for analog listening. Verified - Official: TempoTec categorizes V3-D under Digital Audio Player and calls it a portable HiFi digital audio player. It independently browses and plays local music from microSD or USB storage, supports TIDAL and Qobuz, AirPlay, DLNA, HiBy Link, Bluetooth input/output, and USB Audio. It is intentionally digital-only and has no analog output or internal DAC/analog amplifier stage; outputs are optical, coaxial, Mini AES digital balanced, Bluetooth, and USB Audio. Official product specifications list Bluetooth 5.1, 2.4GHz Wi-Fi, PCM 32-bit/384kHz, DSD256, 3500mAh battery, 12h playback, and microSD expansion up to 2TB. A hardware/manual specification identifies the X1000E CPU and 3.2in 320 x 480 touchscreen. Public launch evidence dates the model to 2024. The physical 3.5mm connector is SPDIF digital output, so the analog 3.5mm field is FALSE. USB DAC is FALSE because the device does not perform digital-to-analog conversion; USB Audio operation is digital transport/interface functionality. | DAC is None because V3-D is a pure digital transport without analog conversion and must be connected to an external DAC. | Weight remains blank because TempoTec does not publish an exact V3-D weight; standard V3/V3 Blaze weights should not be copied. | Dimensions are converted from the 10 x 6.5 x 1.8cm V3-D specification table to 100 x 65 x 18 mm. | Headphone outputs are None: the 3.5mm socket is coaxial/SPDIF digital output, alongside USB-C, Mini AES balanced digital, and optical outputs.",
+    "notes": "Digital transport DAP: standalone library player with digital outputs only; requires an external DAC for analog listening. Verified - Official: TempoTec categorizes V3-D under Digital Audio Player and calls it a portable HiFi digital audio player. It independently browses and plays local music from microSD or USB storage, supports TIDAL and Qobuz, AirPlay, DLNA, HiBy Link, Bluetooth input/output, and USB Audio. It is intentionally digital-only and has no analog output or internal DAC/analog amplifier stage; outputs are optical, coaxial, Mini AES digital balanced, Bluetooth, and USB Audio. Official product specifications list Bluetooth 5.1, 2.4GHz Wi-Fi, PCM 32-bit/384kHz, DSD256, 3500mAh battery, 12h playback, and microSD expansion up to 2TB. A hardware/manual specification identifies the X1000E CPU and 3.2in 320 x 480 touchscreen. Public launch evidence dates the model to 2024. The physical 3.5mm connector is SPDIF digital output, so the analog 3.5mm field is FALSE. USB DAC is FALSE because the device does not perform digital-to-analog conversion; USB Audio operation is digital transport/interface functionality. | DAC is None because V3-D is a pure digital transport without analog conversion and must be connected to an external DAC. | Weight remains blank because TempoTec does not publish an exact V3-D weight; standard V3/V3 Blaze weights should not be copied. | Dimensions are converted from the 10 x 6.5 x 1.8cm V3-D specification table to 100 x 65 x 18 mm. | Headphone outputs are None: the 3.5mm socket is coaxial/SPDIF digital output, alongside USB-C, Mini AES balanced digital, and optical outputs. | Data check 2026-12-22: MSRP changed from 379 to 329, the price on TempoTec's official store page; no source for 379 was found.",
     "colors": [
       "Black",
       "Green"
@@ -21638,7 +21638,7 @@
     "soc": "",
     "os": "FiiO proprietary OS",
     "ramGb": null,
-    "storageGb": 4,
+    "storageGb": "4/8",
     "microSd": true,
     "batteryMah": 1100,
     "dac": "2x CS43198",
@@ -21709,7 +21709,7 @@
     "sourceUrl": "https://www.fiio.com/echo_parameters",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: FiiO's exact ECHO parameters page documents model ECHO with dual CS43198 DACs, 4GB/8GB internal-memory configurations, microSD up to 256GB, 3.5mm single-ended and 4.4mm balanced outputs, SBC Bluetooth transmission, USB-C charging/data and UAC/USB DAC functionality, 1100mAh battery, 14h endurance, 2.39in display, 85g weight and 85 x 55.5 x 14.3 mm dimensions. Official output is at least 120mW into 32Ω single-ended and 260mW into 32Ω balanced. PCM/file support reaches 24-bit/192kHz and DSD256. This is a distinct SNOWSKY ECHO model and is not ECHO MINI or ECHO NANO. Storage GB records the lower documented internal configuration; the 8GB configuration is retained in Notes rather than split into a storage-only row. Additional full-size ECHO cleanup: SoC and RAM remain blank because FiiO official ECHO specifications identify dual CS43198 DACs but do not disclose the main processor/SoC or installed RAM, and no reliable ECHO-specific teardown confirms them. OS is FiiO proprietary OS because the full-size ECHO uses FiiO/SNOWSKY closed firmware-upgradable player software rather than Android or installable apps. Bluetooth Version is set to 5.3 from exact full-size SNOWSKY ECHO FiiO Europe listing, not ECHO MINI. Streaming Services remains blank because ECHO has no Wi-Fi or installable apps; Bluetooth is for transmitting local playback to wireless headphones/speakers, not onboard streaming. Buy links are exact full-size SNOWSKY ECHO retailer pages for the dual CS43198 model, not the dual CS43131 ECHO MINI. MSRP USD uses the full-size SNOWSKY ECHO launch retail price of $149; this is not the cheaper ECHO MINI or ECHO NANO. | Player Features: FiiO ECHO product page confirms cover/lyrics display and LRC lyric support; FiiO playback FAQ says lyrics require matching LRC files. | Data check 2026-12-22: Output impedance from the official parameter page.",
+    "notes": "Verified - Official: FiiO's exact ECHO parameters page documents model ECHO with dual CS43198 DACs, 4GB/8GB internal-memory configurations, microSD up to 256GB, 3.5mm single-ended and 4.4mm balanced outputs, SBC Bluetooth transmission, USB-C charging/data and UAC/USB DAC functionality, 1100mAh battery, 14h endurance, 2.39in display, 85g weight and 85 x 55.5 x 14.3 mm dimensions. Official output is at least 120mW into 32Ω single-ended and 260mW into 32Ω balanced. PCM/file support reaches 24-bit/192kHz and DSD256. This is a distinct SNOWSKY ECHO model and is not ECHO MINI or ECHO NANO. Storage GB records the lower documented internal configuration; the 8GB configuration is retained in Notes rather than split into a storage-only row. Additional full-size ECHO cleanup: SoC and RAM remain blank because FiiO official ECHO specifications identify dual CS43198 DACs but do not disclose the main processor/SoC or installed RAM, and no reliable ECHO-specific teardown confirms them. OS is FiiO proprietary OS because the full-size ECHO uses FiiO/SNOWSKY closed firmware-upgradable player software rather than Android or installable apps. Bluetooth Version is set to 5.3 from exact full-size SNOWSKY ECHO FiiO Europe listing, not ECHO MINI. Streaming Services remains blank because ECHO has no Wi-Fi or installable apps; Bluetooth is for transmitting local playback to wireless headphones/speakers, not onboard streaming. Buy links are exact full-size SNOWSKY ECHO retailer pages for the dual CS43198 model, not the dual CS43131 ECHO MINI. MSRP USD uses the full-size SNOWSKY ECHO launch retail price of $149; this is not the cheaper ECHO MINI or ECHO NANO. | Player Features: FiiO ECHO product page confirms cover/lyrics display and LRC lyric support; FiiO playback FAQ says lyrics require matching LRC files. | Data check 2026-12-22: Output impedance from the official parameter page. | Data check 2026-12-22: Storage changed to 4/8: the official parameter page lists built-in memory as 4G/8G.",
     "colors": [
       "Black",
       "Sky Blue",
