@@ -19,6 +19,7 @@ const social = [
   <footer class="site-footer">
     <div>
       <p>Specs are best-effort and source-backed where possible. Values may vary by region, firmware, revision, gain setting, output mode, or measurement method.</p>
+      <p>This is an AI-assisted project. AI tools help research and cross-check specs and help write the site's code. JReqTech reviews every change before it goes live, but mistakes can still slip through, so please report anything wrong with a source link.</p>
       <p>Prices are based on USD MSRP where available. Currency conversions are approximate and do not reflect actual retail prices, taxes, or regional availability.</p>
       <p>Only shop links marked as affiliate links earn JReqTech a commission, at no extra cost to you. All other shop links are plain. As an Amazon Associate I earn from qualifying purchases.</p>
       <nav aria-label="Project links"><a v-for="[label, url] in links" :key="label" :href="url" target="_blank" rel="noopener noreferrer">{{ label }}</a></nav>
