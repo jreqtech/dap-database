@@ -128,7 +128,7 @@ Fill in both or neither. Set them only after actually reading the source, not wh
 The player page shows "Last checked <date> against <site>".
 After a year the page adds that the check is old.
 
-## Weekly Data Check
+## Data Check
 
 `npm run check:data` reads `src/data/daps.json` (run `npm run generate:data` first) and writes `tmp/data-check-report.md` with:
 
@@ -139,7 +139,7 @@ After a year the page adds that the check is old.
 
 It changes nothing. When a flagged record turns out to be correct, add it to `scripts/data-check-ignore.json` with the reason and the source, so it stops being reported.
 
-The Data Check workflow runs this every Monday and shows the report on the run's summary page in the Actions tab, with the file attached as `data-check-report`. It does not open issues.
+Run it locally only. The repository is public, so the report is kept off GitHub: there is no workflow for it, and `tmp/` is not committed.
 
 ## Media and Image Usage
 
