@@ -4,6 +4,10 @@ A searchable digital audio player database with specs, photos, source links, rev
 
 Live site: https://jreqtech.github.io/dap-database/
 
+> **AI-assisted project.** AI tools help research and cross-check specs and help write the site's code. JReqTech reviews every change before it goes live. See [Accuracy](#accuracy).
+
+![Player grid](docs/screenshots/players.jpg)
+
 ## Links
 
 - Repository: https://github.com/jreqtech/dap-database
@@ -24,6 +28,24 @@ DAP Database focuses on dedicated audiophile and hi-res digital audio players. G
 - Open linkable detail views with specs, source links, review links, notes, and photos.
 - Compare two or three DAPs with a linkable side-by-side comparison view. Mobile comparison uses compact spec rows, section dividers, aligned product columns, and sticky DAP names after the header scrolls away.
 - Request missing DAPs or report corrections through GitHub issues.
+
+### Screenshots
+
+**Player page:** specs grouped by audio, hardware and connections, with the spec source, when it was last checked, and where to buy.
+
+![Player page](docs/screenshots/player.jpg)
+
+**Compare:** up to three players side by side, with differences marked.
+
+![Compare specs](docs/screenshots/compare.jpg)
+
+**Size:** outlines drawn from each player's listed dimensions, next to a bank card for scale.
+
+![Compare size](docs/screenshots/compare-size.jpg)
+
+**On a phone:**
+
+<img src="docs/screenshots/mobile.jpg" alt="Player grid on a phone" width="320" />
 
 ## Data
 
@@ -80,7 +102,7 @@ Production URL: https://jreqtech.github.io/dap-database/
 
 Specs are best-effort and source-backed where possible. Values may vary by region, firmware, revision, gain setting, output mode, or measurement method.
 
-AI tools may assist with research, extraction, normalization, and draft notes. Entries are reviewed before being added, but mistakes can still happen. Please report corrections with a source link.
+This is an AI-assisted project. AI tools help with research, extraction, normalization, cross-checking specs against sources, draft notes, and the site's code. Entries and code changes are reviewed before they go live, but mistakes can still happen. Please report corrections with a source link.
 
 See [docs/source-data-notes.md](docs/source-data-notes.md) for verification labels, source rules, review-link separation, review-site credits, and buying-link separation.
 
