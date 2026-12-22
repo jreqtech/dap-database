@@ -126,6 +126,20 @@ Leave a field blank when no source states the value. Put the conditions (load, g
 Fill in both or neither. Set them only after actually reading the source, not when a page was blocked or showed its specs as images. An edit alone does not change the date; `last_updated` covers that. `npm run generate:data` stops on a malformed or future date, or a date without a source.
 
 The player page shows "Last checked <date> against <site>".
+After a year the page adds that the check is old.
+
+## Weekly Data Check
+
+`npm run check:data` reads `src/data/daps.json` (run `npm run generate:data` first) and writes `tmp/data-check-report.md` with:
+
+- records that contradict themselves, such as balanced power on a player with no balanced output, Bluetooth set to No with a version listed, or a Bluetooth or Android version newer than the release year,
+- values out of a believable range,
+- current players whose last check is over a year old,
+- current players never checked against a source.
+
+It changes nothing. When a flagged record turns out to be correct, add it to `scripts/data-check-ignore.json` with the reason and the source, so it stops being reported.
+
+The Data Check workflow runs this every Monday and keeps one open issue, labeled `data-check`, up to date.
 
 ## Media and Image Usage
 

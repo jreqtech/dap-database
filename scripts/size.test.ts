@@ -5,7 +5,7 @@ import type { Dap } from '@app/types/dap';
 import { readSize, sizeOf } from '../src/scale';
 import { balanced44, readSpec } from '../src/specs';
 
-const daps = JSON.parse(readFileSync(new URL('../../../src/data/daps.json', import.meta.url), 'utf8')) as Dap[];
+const daps = JSON.parse(readFileSync(new URL('../src/data/daps.json', import.meta.url), 'utf8')) as Dap[];
 const sized = (dimensions: string) => readSize({ ...daps[0], dimensions });
 
 test('every recorded size in the database can be drawn', () => {
