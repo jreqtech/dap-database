@@ -26441,16 +26441,7 @@
     "verificationStatus": "Verified - Review",
     "notes": "Verified - Review/Retail: Dethonray's own site is no longer reachable, so this row uses exact-model review coverage. Headfonics' DTR1 Prelude review lists the AK4490EQ DAC, two OPA1611 op-amps for the low-pass filter and an AD8397 amp stage, a dual high-density battery system (separate digital and analog batteries), 1.7Vrms into 16 ohms in low gain and about 6.4Vrms into 300 ohms in high gain, 117dB SNR, 0.008% THD, a 2.32in TFT screen, microSD up to 2TB (exFAT) with no internal storage, PCM up to 24-bit/192kHz and DSD64, about 10h battery life, 146g and 100 x 56 x 16.4 mm. Headfonia's review confirms a 3.5mm headphone output, a separate 3.5mm line out, no balanced output, and charging through a micro-HDMI port with the supplied charger only. Sold as the Prelude DTR1 at about $549-599. Output is published in Vrms, so mW fields stay blank. Bluetooth, Wi-Fi and USB DAC support are not documented and are left blank. HiFiGo and Linsoul no longer list it; the DTR1+ (2021) replaced it.",
     "colors": [],
-    "images": [
-      {
-        "url": "",
-        "filename": "dethonray-dtr1.webp",
-        "alt": "Dethonray DTR1 digital audio player",
-        "credit": "Head-Fi",
-        "sourceUrl": "",
-        "type": ""
-      }
-    ]
+    "images": []
   },
   {
     "id": "dethonray-dtr1-plus",
