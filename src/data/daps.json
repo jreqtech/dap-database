@@ -2733,7 +2733,7 @@
       "aptX",
       "aptX HD"
     ],
-    "usbDac": true,
+    "usbDac": false,
     "lineOut": false,
     "coaxOut": false,
     "opticalOut": false,
@@ -2759,8 +2759,8 @@
     "officialUrl": "https://store.hiby.com/products/hiby-digital-m500",
     "officialStoreUrl": "https://store.hiby.com/products/hiby-digital-m500",
     "buyLinks": [],
-    "lastUpdated": "2026-07-17T19:21:45+08:00",
-    "lastUpdatedCommit": "56029576bc4cf698dff22a75cadd950ac8ad5e77",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "HiBy official store kept in official_store_url. Headfonics M500 4G review lists MusicTeck USA as a purchase option; only the retailer landing page was resolvable during this update.",
     "reviewLinks": [
       {
@@ -2772,7 +2772,7 @@
     "sourceUrl": "https://store.hiby.com/products/hiby-digital-m500",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: HiByDigital M500 official product specifications screenshot confirms HiByOS based on Android 14, Qualcomm Snapdragon 680, 4GB RAM + 64GB ROM, double CS43198 DACs, DSD512 and PCM 768kHz/32-bit format support, 3.5mm PO and 4.4mm balanced analog outputs, USB-C USB Audio Out, LTE-FDD/LTE-TDD 4G network support on the 4G variant, 2.4GHz/5GHz Wi-Fi, Bluetooth 5.0 with LDAC / AAC / SBC / aptX / aptX HD, 5.0in 1280 x 720 display, USB 3.2 Gen 2x1 10Gbps with OTG, microSD/TF up to 2TB, nano-SIM on the 4G version, 13MP camera, dual microphones with CTIA 3.5 mic-in support, dual speaker, dual glass panel / ABS body, approximately 128 x 76 x 15 mm dimensions, approximately 207g weight, 3100mAh/3.8V battery, up to 26h play time, under 2h charging time, and OTA updates. Official audio table lists 3.5mm high-power maximum/rated output of 124mW and 4.4mm high-power maximum/rated output of 449mW; normal mode is 103mW SE and 276mW balanced. Output-load impedance is not stated, so load fields remain blank. 4G row represents the cellular version. Only listed style/color variant is Hatsune Miku.",
+    "notes": "Verified - Official: HiByDigital M500 official product specifications screenshot confirms HiByOS based on Android 14, Qualcomm Snapdragon 680, 4GB RAM + 64GB ROM, double CS43198 DACs, DSD512 and PCM 768kHz/32-bit format support, 3.5mm PO and 4.4mm balanced analog outputs, USB-C USB Audio Out, LTE-FDD/LTE-TDD 4G network support on the 4G variant, 2.4GHz/5GHz Wi-Fi, Bluetooth 5.0 with LDAC / AAC / SBC / aptX / aptX HD, 5.0in 1280 x 720 display, USB 3.2 Gen 2x1 10Gbps with OTG, microSD/TF up to 2TB, nano-SIM on the 4G version, 13MP camera, dual microphones with CTIA 3.5 mic-in support, dual speaker, dual glass panel / ABS body, approximately 128 x 76 x 15 mm dimensions, approximately 207g weight, 3100mAh/3.8V battery, up to 26h play time, under 2h charging time, and OTA updates. Official audio table lists 3.5mm high-power maximum/rated output of 124mW and 4.4mm high-power maximum/rated output of 449mW; normal mode is 103mW SE and 276mW balanced. Output-load impedance is not stated, so load fields remain blank. 4G row represents the cellular version. Only listed style/color variant is Hatsune Miku. | Data check 2026-12-22: USB DAC corrected to FALSE: HiBy's M500 guide says USB DAC input is not supported, only USB audio output (https://guide.hiby.com/en/docs/products/audio_player/hibydigital_m500miku/guide).",
     "colors": [
       "Hatsune Miku"
     ],
@@ -2822,7 +2822,7 @@
       "aptX",
       "aptX HD"
     ],
-    "usbDac": true,
+    "usbDac": false,
     "lineOut": false,
     "coaxOut": false,
     "opticalOut": false,
@@ -2853,8 +2853,8 @@
         "url": "https://store.hiby.com/products/hiby-digital-m500"
       }
     ],
-    "lastUpdated": "2026-07-17T19:21:45+08:00",
-    "lastUpdatedCommit": "56029576bc4cf698dff22a75cadd950ac8ad5e77",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "Official HiBy store page sells both M500 Wi-Fi and 4G options; WiFi option selected on product page.",
     "reviewLinks": [
       {
@@ -2866,7 +2866,7 @@
     "sourceUrl": "https://store.hiby.com/products/hiby-digital-m500",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: HiByDigital M500 official product specifications screenshot confirms HiByOS based on Android 14, Qualcomm Snapdragon 680, 4GB RAM + 64GB ROM, double CS43198 DACs, DSD512 and PCM 768kHz/32-bit format support, 3.5mm PO and 4.4mm balanced analog outputs, USB-C USB Audio Out, LTE-FDD/LTE-TDD 4G network support on the 4G variant, 2.4GHz/5GHz Wi-Fi, Bluetooth 5.0 with LDAC / AAC / SBC / aptX / aptX HD, 5.0in 1280 x 720 display, USB 3.2 Gen 2x1 10Gbps with OTG, microSD/TF up to 2TB, nano-SIM on the 4G version, 13MP camera, dual microphones with CTIA 3.5 mic-in support, dual speaker, dual glass panel / ABS body, approximately 128 x 76 x 15 mm dimensions, approximately 207g weight, 3100mAh/3.8V battery, up to 26h play time, under 2h charging time, and OTA updates. Official audio table lists 3.5mm high-power maximum/rated output of 124mW and 4.4mm high-power maximum/rated output of 449mW; normal mode is 103mW SE and 276mW balanced. Output-load impedance is not stated, so load fields remain blank. WiFi row represents the non-cellular version, so 4G/cellular fields are false. Only listed style/color variant is Hatsune Miku.",
+    "notes": "Verified - Official: HiByDigital M500 official product specifications screenshot confirms HiByOS based on Android 14, Qualcomm Snapdragon 680, 4GB RAM + 64GB ROM, double CS43198 DACs, DSD512 and PCM 768kHz/32-bit format support, 3.5mm PO and 4.4mm balanced analog outputs, USB-C USB Audio Out, LTE-FDD/LTE-TDD 4G network support on the 4G variant, 2.4GHz/5GHz Wi-Fi, Bluetooth 5.0 with LDAC / AAC / SBC / aptX / aptX HD, 5.0in 1280 x 720 display, USB 3.2 Gen 2x1 10Gbps with OTG, microSD/TF up to 2TB, nano-SIM on the 4G version, 13MP camera, dual microphones with CTIA 3.5 mic-in support, dual speaker, dual glass panel / ABS body, approximately 128 x 76 x 15 mm dimensions, approximately 207g weight, 3100mAh/3.8V battery, up to 26h play time, under 2h charging time, and OTA updates. Official audio table lists 3.5mm high-power maximum/rated output of 124mW and 4.4mm high-power maximum/rated output of 449mW; normal mode is 103mW SE and 276mW balanced. Output-load impedance is not stated, so load fields remain blank. WiFi row represents the non-cellular version, so 4G/cellular fields are false. Only listed style/color variant is Hatsune Miku. | Data check 2026-12-22: USB DAC corrected to FALSE: HiBy's M500 guide says USB DAC input is not supported, only USB audio output (https://guide.hiby.com/en/docs/products/audio_player/hibydigital_m500miku/guide).",
     "colors": [
       "Hatsune Miku"
     ],
@@ -3382,7 +3382,7 @@
       "UAT"
     ],
     "usbDac": true,
-    "lineOut": false,
+    "lineOut": true,
     "coaxOut": true,
     "opticalOut": false,
     "balancedOutputType": "4.4mm",
@@ -3436,7 +3436,7 @@
     "sourceUrl": "https://store.hiby.com/products/hiby-r4",
     "sourceType": "Official Screenshot",
     "verificationStatus": "Verified - Official Screenshot",
-    "notes": "Verified - Official Screenshot: HiBy R4 hardware/audio specification screenshots confirm Android 12, Snapdragon 665, 4x ES9018C2M DACs, 4x OPA1652 + 2x OPA1612 amplifier components, DSD256, PCM 32-bit/768kHz, MQA 16x unfolding, Wi-Fi 2.4GHz / 5GHz, Bluetooth 5.0, USB 2.0 / USB 3.2 Gen1 with 5Gbps maximum transfer rate, 4.7in IPS 720 x 1280 display, 3GB RAM, 32GB internal storage, microSD up to 2TB, Silver / Black / Green / Orange colors, aluminium alloy chassis, 129.6 x 68.3 x 18.5 mm dimensions, 231g weight, 4500mAh 3.8V battery, 20W charging, PD 2.0, approx. 2h charging via 20W PD charger, OTA automatic firmware upgrades, and unlimited third-party app installation. Structured power uses the official 32-ohm values: 165mW SE and 525mW balanced. | Battery runtime detail from prior data: 11h SE. | Data check 2026-12-22: Coax Out corrected to TRUE and Bluetooth codecs added: HiBy's R4 spec page lists S/PDIF over the Type-C port and these codecs (https://guide.hiby.com/en/docs/products/audio_player/hiby_r4/spec).",
+    "notes": "Verified - Official Screenshot: HiBy R4 hardware/audio specification screenshots confirm Android 12, Snapdragon 665, 4x ES9018C2M DACs, 4x OPA1652 + 2x OPA1612 amplifier components, DSD256, PCM 32-bit/768kHz, MQA 16x unfolding, Wi-Fi 2.4GHz / 5GHz, Bluetooth 5.0, USB 2.0 / USB 3.2 Gen1 with 5Gbps maximum transfer rate, 4.7in IPS 720 x 1280 display, 3GB RAM, 32GB internal storage, microSD up to 2TB, Silver / Black / Green / Orange colors, aluminium alloy chassis, 129.6 x 68.3 x 18.5 mm dimensions, 231g weight, 4500mAh 3.8V battery, 20W charging, PD 2.0, approx. 2h charging via 20W PD charger, OTA automatic firmware upgrades, and unlimited third-party app installation. Structured power uses the official 32-ohm values: 165mW SE and 525mW balanced. | Battery runtime detail from prior data: 11h SE. | Data check 2026-12-22: Coax Out corrected to TRUE and Bluetooth codecs added: HiBy's R4 spec page lists S/PDIF over the Type-C port and these codecs (https://guide.hiby.com/en/docs/products/audio_player/hiby_r4/spec). | Data check 2026-12-22: Line Out corrected to TRUE: Headfonics reports a dedicated line out added by firmware (https://headfonics.com/hiby-r4-review/).",
     "colors": [
       "Black",
       "Silver",
@@ -3803,9 +3803,9 @@
       "AAC",
       "SBC"
     ],
-    "usbDac": false,
+    "usbDac": true,
     "lineOut": true,
-    "coaxOut": false,
+    "coaxOut": true,
     "opticalOut": false,
     "balancedOutputType": "4.4mm",
     "sePowerLoad": "32 ohms",
@@ -3844,8 +3844,8 @@
         "affiliate": true
       }
     ],
-    "lastUpdated": "2026-07-20T16:58:09+08:00",
-    "lastUpdatedCommit": "c3a0ed8dad3c5dfcafdd967e730f002af3733021",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -3877,7 +3877,7 @@
     "sourceUrl": "https://store.hiby.com/products/hiby-r8-ii",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: HiBy product page confirms $1999 SRP, Snapdragon 665, Android 12, Darwin-MPA architecture, 8GB RAM, 256GB storage, 12000mAh battery, 3.5mm and 4.4mm independent headphone/line outputs, 5.9in 1080p+ display, Bluetooth 5.0, dual-band 2.4/5GHz Wi-Fi, USB-C 3.2 Gen 2, PCM 32-bit/1536kHz, DSD1024, MQA 16x, 515g weight, 149 x 78 x 23 mm dimensions, and up to 18h Class A / 21h Class AB playback. Structured power remains blank because the accessible official text does not provide a complete output/load mapping. | Aluminum Alloy version is treated as a chassis/color variant of R8 II rather than a separate DAP row; official variant page documents 440g aluminum-alloy chassis and Silver / Black / Red colors: https://store.hiby.com/products/hiby-r8ii-aluminum-alloy-ver HiBy rates dedicated 3.5mm SE headphone output at 225mW per channel into 32 ohms and dedicated 4.4mm balanced headphone output at 710mW per channel into 32 ohms. Bluetooth codecs are recorded as UAT, LDAC, aptX HD, aptX, AAC, and SBC; HiBy confirms UAT/LDAC operation and the Android Bluetooth platform supports the remaining listed codecs, while LHDC and aptX Lossless are not supported. Streaming Services lists documented Android app support for TIDAL, Qobuz, Spotify, and Roon ARC plus other compatible Android apps; Roon Ready support was added via firmware 1.40. Storage Expansion Max is 2TB from HiBy R8 II official evolved/spec material. | Link check 2026-12-22: Removed the official store link: HiBy's R8 II page now shows the store homepage.",
+    "notes": "Verified - Official: HiBy product page confirms $1999 SRP, Snapdragon 665, Android 12, Darwin-MPA architecture, 8GB RAM, 256GB storage, 12000mAh battery, 3.5mm and 4.4mm independent headphone/line outputs, 5.9in 1080p+ display, Bluetooth 5.0, dual-band 2.4/5GHz Wi-Fi, USB-C 3.2 Gen 2, PCM 32-bit/1536kHz, DSD1024, MQA 16x, 515g weight, 149 x 78 x 23 mm dimensions, and up to 18h Class A / 21h Class AB playback. Structured power remains blank because the accessible official text does not provide a complete output/load mapping. | Aluminum Alloy version is treated as a chassis/color variant of R8 II rather than a separate DAP row; official variant page documents 440g aluminum-alloy chassis and Silver / Black / Red colors: https://store.hiby.com/products/hiby-r8ii-aluminum-alloy-ver HiBy rates dedicated 3.5mm SE headphone output at 225mW per channel into 32 ohms and dedicated 4.4mm balanced headphone output at 710mW per channel into 32 ohms. Bluetooth codecs are recorded as UAT, LDAC, aptX HD, aptX, AAC, and SBC; HiBy confirms UAT/LDAC operation and the Android Bluetooth platform supports the remaining listed codecs, while LHDC and aptX Lossless are not supported. Streaming Services lists documented Android app support for TIDAL, Qobuz, Spotify, and Roon ARC plus other compatible Android apps; Roon Ready support was added via firmware 1.40. Storage Expansion Max is 2TB from HiBy R8 II official evolved/spec material. | Link check 2026-12-22: Removed the official store link: HiBy's R8 II page now shows the store homepage. | Data check 2026-12-22: USB DAC and Coax Out corrected to TRUE: the official guide lists USB DAC mode and coaxial S/PDIF output (https://guide.hiby.com/en/docs/products/audio_player/hiby_r8ii/guide).",
     "colors": [
       "Silver",
       "Black",
@@ -3930,8 +3930,8 @@
     "balancedOutputType": "4.4mm",
     "sePowerLoad": "32 ohms",
     "balPowerLoad": "32 ohms",
-    "seOutputImpedanceOhm": "",
-    "balOutputImpedanceOhm": "",
+    "seOutputImpedanceOhm": "0.47",
+    "balOutputImpedanceOhm": "0.94",
     "displaySize": "2.45in",
     "weight": "158g",
     "dimensions": "90.3 x 64.8 x 18.8 mm",
@@ -3973,7 +3973,7 @@
     "sourceUrl": "https://store.hiby.com/products/hiby-rs2",
     "sourceType": "Official Screenshot",
     "verificationStatus": "Verified - Official Screenshot",
-    "notes": "Verified - Official Screenshot: HiBy RS2 hardware/audio specifications confirm HiByOS PureAudio, X1000E CPU, Darwin Architecture DAC, PCM384 / DSD256 format support, USB 2.0, 2.45in touchscreen display at 480 x 360, two microSD card slots supporting up to 2TB each, aluminium alloy chassis, 90.3 x 64.8 x 18.8 mm dimensions, approx. 158g weight, 3500mAh battery, 5V/1.5A charging, approx. 3h 0-100% charging, 3.5mm PO, 4.4mm balanced PO, and 3.5mm LO. Structured power uses maximum output power at 32 ohms: 125mW SE and 320mW balanced. Rated output power context: 125mW SE and 225mW balanced at THD <1%. Other audio context: 2Vrms SE, 3.2Vrms balanced, 20Hz-20kHz frequency response, 0.47 ohm SE output impedance, 0.94 ohm balanced output impedance. Battery runtime detail from prior data: 10h continuous playback. | Data check 2026-12-22: MQA, Line Out, Coax Out and USB DAC corrected to TRUE: the official RS2 page lists MQA 8x unfolding, 3.5mm line out, coaxial digital output and USB DAC mode. PCM Max reformatted from PCM384; the page does not state a bit depth.",
+    "notes": "Verified - Official Screenshot: HiBy RS2 hardware/audio specifications confirm HiByOS PureAudio, X1000E CPU, Darwin Architecture DAC, PCM384 / DSD256 format support, USB 2.0, 2.45in touchscreen display at 480 x 360, two microSD card slots supporting up to 2TB each, aluminium alloy chassis, 90.3 x 64.8 x 18.8 mm dimensions, approx. 158g weight, 3500mAh battery, 5V/1.5A charging, approx. 3h 0-100% charging, 3.5mm PO, 4.4mm balanced PO, and 3.5mm LO. Structured power uses maximum output power at 32 ohms: 125mW SE and 320mW balanced. Rated output power context: 125mW SE and 225mW balanced at THD <1%. Other audio context: 2Vrms SE, 3.2Vrms balanced, 20Hz-20kHz frequency response, 0.47 ohm SE output impedance, 0.94 ohm balanced output impedance. Battery runtime detail from prior data: 10h continuous playback. | Data check 2026-12-22: MQA, Line Out, Coax Out and USB DAC corrected to TRUE: the official RS2 page lists MQA 8x unfolding, 3.5mm line out, coaxial digital output and USB DAC mode. PCM Max reformatted from PCM384; the page does not state a bit depth. | Data check 2026-12-22: Output impedance filled from the figures already recorded in these notes.",
     "colors": [],
     "images": [
       {
@@ -4705,7 +4705,20 @@
     "dsdMax": "DSD128",
     "mqa": false,
     "streamingServices": [],
-    "playerFeatures": [],
+    "playerFeatures": [
+      {
+        "label": "M3U Playlists",
+        "supported": true
+      },
+      {
+        "label": "Folder Browsing",
+        "supported": true
+      },
+      {
+        "label": "Lyrics Support",
+        "supported": true
+      }
+    ],
     "wifiBands": "",
     "usbPort": "USB-C",
     "batteryLifeHours": "10",
@@ -4719,8 +4732,8 @@
         "affiliate": true
       }
     ],
-    "lastUpdated": "2026-07-20T13:47:30+08:00",
-    "lastUpdatedCommit": "43ec4695c444866b7a20731ab85adfe5b916ad31",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "Official HIFI WALKER store product page added; Amazon US remains as a buy link.",
     "reviewLinks": [
       {
@@ -4732,7 +4745,7 @@
     "sourceUrl": "https://hifiwalker.com/products/h2",
     "sourceType": "Official",
     "verificationStatus": "Partial - Official",
-    "notes": "Partial - Official: Current HIFI WALKER H2 product text verifies ES9018K2M, 1500mAh battery, 3.5mm headphone/line output, two-way Bluetooth 5.2 with aptX HD and LDAC, Type-C USB DAC/OTG, 2.0in display, microSD up to 512GB, about 10h playback, 141g weight, and 90 x 55 x 15 mm dimensions. The official H-series comparison matrix marks SPDIF as not supported on H2. Structured power is left blank because accessible official text states up to 70mW without a matched impedance/load. | Official H2 page also lists 70mW headphone output and 1.5Vrms max output level.",
+    "notes": "Partial - Official: Current HIFI WALKER H2 product text verifies ES9018K2M, 1500mAh battery, 3.5mm headphone/line output, two-way Bluetooth 5.2 with aptX HD and LDAC, Type-C USB DAC/OTG, 2.0in display, microSD up to 512GB, about 10h playback, 141g weight, and 90 x 55 x 15 mm dimensions. The official H-series comparison matrix marks SPDIF as not supported on H2. Structured power is left blank because accessible official text states up to 70mW without a matched impedance/load. | Official H2 page also lists 70mW headphone output and 1.5Vrms max output level. | Data check 2026-12-22: Player Features from the official product page.",
     "colors": [
       "Black"
     ],
@@ -5498,7 +5511,13 @@
     "has4g": false,
     "has5g": false,
     "bluetoothVersion": "5.0",
-    "bluetoothCodecs": [],
+    "bluetoothCodecs": [
+      "SBC",
+      "AAC",
+      "aptX",
+      "aptX HD",
+      "LDAC"
+    ],
     "usbDac": true,
     "lineOut": true,
     "coaxOut": true,
@@ -5525,7 +5544,16 @@
       "Roon ARC",
       "other Android apps"
     ],
-    "playerFeatures": [],
+    "playerFeatures": [
+      {
+        "label": "Gapless Playback",
+        "supported": true
+      },
+      {
+        "label": "M3U Playlists",
+        "supported": true
+      }
+    ],
     "wifiBands": "2.4GHz / 5GHz",
     "usbPort": "USB-C 3.1",
     "batteryLifeHours": "30",
@@ -5533,8 +5561,8 @@
     "officialUrl": "https://ibasso.com/product/dx180/",
     "officialStoreUrl": "https://ibasso.com/product/dx180/",
     "buyLinks": [],
-    "lastUpdated": "2026-07-23T14:34:00+08:00",
-    "lastUpdatedCommit": "43ec4695c444866b7a20731ab85adfe5b916ad31",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "Official iBasso store product page added; existing HiFiGo buy link kept.",
     "reviewLinks": [
       {
@@ -5562,7 +5590,7 @@
     "sourceUrl": "https://ibasso.com/product/dx180/",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: iBasso product page and official DX180 user guide confirm Snapdragon 665, Android 13, quad CS43131 DACs, 3GB/32GB and 4GB/128GB variants, microSD up to 2TB, 3200mAh battery, 5.0in display, USB-C 3.1, USB DAC, 3.5mm single-ended and 4.4mm balanced headphone/line outputs, 3.5mm coaxial output, Bluetooth 5.0, dual-band Wi-Fi, PCM 32-bit/768kHz, native DSD256, 206g weight, 123 x 75 x 16 mm dimensions, Black / Green / Blue colors, and 15.5h low-gain / 13h high-gain / 30h line-out playback. Official high-gain output is 281mW SE and 690mW balanced at 32 ohms. RAM GB and Storage GB remain blank because this row combines 3GB/32GB and 4GB/128GB variants, while both structured fields require one numeric value. | Battery runtime detail from prior data: 15.5h low gain / 13h high gain / 30h line out. | Streaming Services added from exact-model reviews: DX180 runs open Android 13 with Google Play / Aptoide and supports third-party streaming apps; TIDAL, Qobuz, Apple Music, Spotify, Amazon Music, Roon ARC and other Android apps are confirmed or compatible.",
+    "notes": "Verified - Official: iBasso product page and official DX180 user guide confirm Snapdragon 665, Android 13, quad CS43131 DACs, 3GB/32GB and 4GB/128GB variants, microSD up to 2TB, 3200mAh battery, 5.0in display, USB-C 3.1, USB DAC, 3.5mm single-ended and 4.4mm balanced headphone/line outputs, 3.5mm coaxial output, Bluetooth 5.0, dual-band Wi-Fi, PCM 32-bit/768kHz, native DSD256, 206g weight, 123 x 75 x 16 mm dimensions, Black / Green / Blue colors, and 15.5h low-gain / 13h high-gain / 30h line-out playback. Official high-gain output is 281mW SE and 690mW balanced at 32 ohms. RAM GB and Storage GB remain blank because this row combines 3GB/32GB and 4GB/128GB variants, while both structured fields require one numeric value. | Battery runtime detail from prior data: 15.5h low gain / 13h high gain / 30h line out. | Streaming Services added from exact-model reviews: DX180 runs open Android 13 with Google Play / Aptoide and supports third-party streaming apps; TIDAL, Qobuz, Apple Music, Spotify, Amazon Music, Roon ARC and other Android apps are confirmed or compatible. | Data check 2026-12-22: Bluetooth codecs added from HiFi Oasis: https://www.hifioasis.com/dap/ibasso-dx180/ Player Features (gapless playback, M3U playlists) from HiFi Oasis: https://www.hifioasis.com/dap/ibasso-dx180/",
     "colors": [
       "Black",
       "Green",
@@ -5951,7 +5979,16 @@
       "Deezer",
       "YouTube Music"
     ],
-    "playerFeatures": [],
+    "playerFeatures": [
+      {
+        "label": "Gapless Playback",
+        "supported": true
+      },
+      {
+        "label": "M3U Playlists",
+        "supported": true
+      }
+    ],
     "wifiBands": "2.4GHz / 5GHz",
     "usbPort": "USB-C 3.1",
     "batteryLifeHours": "10",
@@ -5968,8 +6005,8 @@
         "url": "https://headphones.sg/ibasso-dx320-digital-audio-player-black/"
       }
     ],
-    "lastUpdated": "2026-07-20T14:58:19+08:00",
-    "lastUpdatedCommit": "56fb06877532db5a91fdee2bcb96fbcc40e8cd80",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "Official iBasso store product page added; existing retailer buy links kept.",
     "reviewLinks": [
       {
@@ -5989,7 +6026,7 @@
     "sourceUrl": "https://ibasso.com/product/dx320/",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: iBasso product page and official DX320 manual confirm Snapdragon 660, Android 11/Mango OS dual-boot operation, 6GB RAM, 128GB storage, dual ROHM BD34301EKV DACs, AMP11 MK2s, separate 4000mAh digital and 2000mAh amp batteries, 6.5in display, 3.5mm single-ended plus 2.5mm/4.4mm balanced outputs, USB DAC, mini coaxial output, USB-C 3.1, Bluetooth 5.0, dual-band Wi-Fi, PCM 32-bit/768kHz, native DSD512, MQA support, 10h playback, and Black / Blue colors. Battery mAh remains blank because the player uses separate digital and amplifier batteries, while the numeric-only field cannot safely represent both capacities. | Manual cleanup: official DX320 specification table lists 1200mW at 32 ohms for 4.4mm/2.5mm balanced phone output and 380mW at 32 ohms for 3.5mm single-ended phone output. Corrected DX320 treatment: Battery mAh remains blank because the official manual specifies two electrically separate batteries, 4000mAh for the digital section and 2000mAh for the amplifier-card section; entering 6000 would misrepresent the architecture. Headfonia confirms Bluetooth codecs SBC / AAC / aptX / aptX HD / LDAC, with SBC/AAC/LDAC bidirectional and aptX/aptX HD transmit-only. Headfonics gives 310g weight without case and standard DX320 dimensions of 162 x 77 x 17 mm, not DX320MAX dimensions. Android 11 supports installing third-party streaming apps through APKPure or downloaded APK files, so listed streaming services are compatible Android apps rather than built-in integrations. Headfonia documents microSDHC/microSDXC support up to 2TB; the official manual confirms SDHC/SDXC but does not state the numerical maximum. iBasso official product page is not used as a buy link because it currently marks DX320 discontinued/out of stock.",
+    "notes": "Verified - Official: iBasso product page and official DX320 manual confirm Snapdragon 660, Android 11/Mango OS dual-boot operation, 6GB RAM, 128GB storage, dual ROHM BD34301EKV DACs, AMP11 MK2s, separate 4000mAh digital and 2000mAh amp batteries, 6.5in display, 3.5mm single-ended plus 2.5mm/4.4mm balanced outputs, USB DAC, mini coaxial output, USB-C 3.1, Bluetooth 5.0, dual-band Wi-Fi, PCM 32-bit/768kHz, native DSD512, MQA support, 10h playback, and Black / Blue colors. Battery mAh remains blank because the player uses separate digital and amplifier batteries, while the numeric-only field cannot safely represent both capacities. | Manual cleanup: official DX320 specification table lists 1200mW at 32 ohms for 4.4mm/2.5mm balanced phone output and 380mW at 32 ohms for 3.5mm single-ended phone output. Corrected DX320 treatment: Battery mAh remains blank because the official manual specifies two electrically separate batteries, 4000mAh for the digital section and 2000mAh for the amplifier-card section; entering 6000 would misrepresent the architecture. Headfonia confirms Bluetooth codecs SBC / AAC / aptX / aptX HD / LDAC, with SBC/AAC/LDAC bidirectional and aptX/aptX HD transmit-only. Headfonics gives 310g weight without case and standard DX320 dimensions of 162 x 77 x 17 mm, not DX320MAX dimensions. Android 11 supports installing third-party streaming apps through APKPure or downloaded APK files, so listed streaming services are compatible Android apps rather than built-in integrations. Headfonia documents microSDHC/microSDXC support up to 2TB; the official manual confirms SDHC/SDXC but does not state the numerical maximum. iBasso official product page is not used as a buy link because it currently marks DX320 discontinued/out of stock. | Data check 2026-12-22: Player Features (gapless playback, M3U playlists) from HiFi Oasis: https://www.hifioasis.com/dap/ibasso-dx320/",
     "colors": [
       "Black",
       "Green"
@@ -6248,8 +6285,8 @@
     "balancedOutputType": "Adapter-based 4.4mm",
     "sePowerLoad": "32 ohms",
     "balPowerLoad": "32 ohms",
-    "seOutputImpedanceOhm": "",
-    "balOutputImpedanceOhm": "",
+    "seOutputImpedanceOhm": "0.4",
+    "balOutputImpedanceOhm": "0.8",
     "displaySize": "1.54in",
     "weight": "35.8g",
     "dimensions": "43.8 x 45 x 13.8 mm",
@@ -6257,7 +6294,16 @@
     "dsdMax": "DSD128",
     "mqa": false,
     "streamingServices": [],
-    "playerFeatures": [],
+    "playerFeatures": [
+      {
+        "label": "Gapless Playback",
+        "supported": true
+      },
+      {
+        "label": "M3U Playlists",
+        "supported": true
+      }
+    ],
     "wifiBands": "",
     "usbPort": "USB-C",
     "batteryLifeHours": "9.5",
@@ -6276,8 +6322,8 @@
         "affiliate": true
       }
     ],
-    "lastUpdated": "2026-07-20T13:47:30+08:00",
-    "lastUpdatedCommit": "43ec4695c444866b7a20731ab85adfe5b916ad31",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -6289,7 +6335,7 @@
     "sourceUrl": "https://en.shanling.com/product/493",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: Shanling's exact M0 Pura product page confirms 43.8 x 45 x 13.8 mm dimensions, 1.54in 240 x 240 touchscreen, 35.8g weight, dual Cirrus Logic CS43131 DACs, microSD up to 2TB, 650mAh battery, up to 9.5h battery life, standard 3.5mm output with optional 4.4mm balanced output through adapter, Bluetooth 5.0, LDAC/aptX/AAC/SBC transmit codecs, LDAC/AAC/SBC receive codecs, PCM 32-bit/384kHz and DSD128 hi-res support, USB DAC support up to PCM 32-bit/192kHz and DSD128, and DSD/DXD/APE/FLAC/ALAC/WAV/AIFF/AIF/DTS/MP3/WMA/AAC/OGG/MP2/M4A/AC3/CUE/M3U format support. Official single-ended specs list 1.8V at 32 ohms / 100mW, 20Hz-40kHz -0.5dB frequency response, 0.0004% THD+N, 73dB channel separation, 121dB dynamic range and SNR, and 0.4 ohm output impedance. Official balanced-adapter specs list 2.8V at 32 ohms / 250mW, 20Hz-40kHz -0.5dB frequency response, 0.0007% THD+N, 99dB channel separation, 128dB dynamic range and SNR, and 0.8 ohm output impedance. Black + Orange / Orange / Purple finishes follow launch/retail materials.",
+    "notes": "Verified - Official: Shanling's exact M0 Pura product page confirms 43.8 x 45 x 13.8 mm dimensions, 1.54in 240 x 240 touchscreen, 35.8g weight, dual Cirrus Logic CS43131 DACs, microSD up to 2TB, 650mAh battery, up to 9.5h battery life, standard 3.5mm output with optional 4.4mm balanced output through adapter, Bluetooth 5.0, LDAC/aptX/AAC/SBC transmit codecs, LDAC/AAC/SBC receive codecs, PCM 32-bit/384kHz and DSD128 hi-res support, USB DAC support up to PCM 32-bit/192kHz and DSD128, and DSD/DXD/APE/FLAC/ALAC/WAV/AIFF/AIF/DTS/MP3/WMA/AAC/OGG/MP2/M4A/AC3/CUE/M3U format support. Official single-ended specs list 1.8V at 32 ohms / 100mW, 20Hz-40kHz -0.5dB frequency response, 0.0004% THD+N, 73dB channel separation, 121dB dynamic range and SNR, and 0.4 ohm output impedance. Official balanced-adapter specs list 2.8V at 32 ohms / 250mW, 20Hz-40kHz -0.5dB frequency response, 0.0007% THD+N, 99dB channel separation, 128dB dynamic range and SNR, and 0.8 ohm output impedance. Black + Orange / Orange / Purple finishes follow launch/retail materials. | Data check 2026-12-22: Output impedance filled from the figures already recorded in these notes. Player Features (gapless playback, M3U playlists) from HiFi Oasis: https://www.hifioasis.com/dap/shanling-m0-pura/",
     "colors": [
       "Black + Orange",
       "Orange",
@@ -6845,7 +6891,7 @@
     "msrpUsd": 589,
     "soc": "Ingenic X2000",
     "os": "MTouch 4.0",
-    "ramGb": null,
+    "ramGb": 0.128,
     "storageGb": null,
     "microSd": true,
     "batteryMah": 6000,
@@ -6887,7 +6933,16 @@
     "streamingServices": [
       "TIDAL"
     ],
-    "playerFeatures": [],
+    "playerFeatures": [
+      {
+        "label": "Gapless Playback",
+        "supported": true
+      },
+      {
+        "label": "M3U Playlists",
+        "supported": true
+      }
+    ],
     "wifiBands": "2.4GHz / 5GHz",
     "usbPort": "USB-C (XMOS XU316)",
     "batteryLifeHours": "11",
@@ -6901,8 +6956,8 @@
         "affiliate": true
       }
     ],
-    "lastUpdated": "2026-07-23T14:38:00+08:00",
-    "lastUpdatedCommit": "43ec4695c444866b7a20731ab85adfe5b916ad31",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -6922,7 +6977,7 @@
     "sourceUrl": "https://en.shanling.com/article-Introm5ultra.html",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: Shanling launch specifications confirm Ingenic X2000, MTouch OS, AK4191 + AK4499EX DAC system, dual TPA6120A amps, 6000mAh battery, 4.7in display, 3.5mm SE and 4.4mm balanced outputs, microSD storage, Bluetooth 5.2 with bi-directional LDAC/aptX HD/aptX/AAC, dual-band Wi-Fi, DLNA, AirPlay, NAS, USB DAC through XMOS XU316, TIDAL, PCM 32-bit/768kHz, DSD512, 11h playback, 247g weight, 120 x 75 x 19.5 mm dimensions, and official power of 315mW SE / 1100mW balanced at 32 ohms. The existing $589 market price is retained because the official launch page directs buyers to regional retailers rather than publishing a global MSRP. | Storage Expansion Max added from exact M5 Ultra quick-start guide: microSD cards up to 2TB.",
+    "notes": "Verified - Official: Shanling launch specifications confirm Ingenic X2000, MTouch OS, AK4191 + AK4499EX DAC system, dual TPA6120A amps, 6000mAh battery, 4.7in display, 3.5mm SE and 4.4mm balanced outputs, microSD storage, Bluetooth 5.2 with bi-directional LDAC/aptX HD/aptX/AAC, dual-band Wi-Fi, DLNA, AirPlay, NAS, USB DAC through XMOS XU316, TIDAL, PCM 32-bit/768kHz, DSD512, 11h playback, 247g weight, 120 x 75 x 19.5 mm dimensions, and official power of 315mW SE / 1100mW balanced at 32 ohms. The existing $589 market price is retained because the official launch page directs buyers to regional retailers rather than publishing a global MSRP. | Storage Expansion Max added from exact M5 Ultra quick-start guide: microSD cards up to 2TB. | Data check 2026-12-22: RAM added from HiFi Oasis: https://www.hifioasis.com/dap/shanling-m5-ultra/ Player Features (gapless playback, M3U playlists) from HiFi Oasis: https://www.hifioasis.com/dap/shanling-m5-ultra/",
     "colors": [],
     "images": [
       {
@@ -7500,7 +7555,16 @@
       "Google Play",
       "AirPlay"
     ],
-    "playerFeatures": [],
+    "playerFeatures": [
+      {
+        "label": "Gapless Playback",
+        "supported": true
+      },
+      {
+        "label": "M3U Playlists",
+        "supported": true
+      }
+    ],
     "wifiBands": "2.4GHz / 5GHz",
     "usbPort": "USB-C",
     "batteryLifeHours": "15.5",
@@ -7514,8 +7578,8 @@
         "affiliate": true
       }
     ],
-    "lastUpdated": "2026-07-20T13:47:30+08:00",
-    "lastUpdatedCommit": "43ec4695c444866b7a20731ab85adfe5b916ad31",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -7531,7 +7595,7 @@
     "sourceUrl": "https://en.shanling.com/article-IntroM8T.html",
     "sourceType": "Official",
     "verificationStatus": "Partial - Official",
-    "notes": "Partial - Official: Shanling's official launch page confirms M8T is shipping, is the current portable flagship, runs open Android 13, supports third-party music and streaming apps, and uses dual JAN6418 tube output with selectable transistor mode. The official product page is image-based in accessible text. Secondary reliable sources Headfonics and Twister6 confirm $1499 pricing, Snapdragon 665, 6GB RAM, 128GB storage, microSD up to 2TB, dual AK4191EQ + dual AK4499EX DAC system, ADA45253/OPA1612/AD8397 transistor stage, 8350mAh battery, 6in display, Bluetooth 5.0 with LDAC/AAC/SBC, dual-band Wi-Fi, USB DAC, PCM 32-bit/768kHz, DSD1024, 15.5h SE / 13h balanced playback, 383g weight, 147 x 82 x 22 mm dimensions, and transistor-mode power of 500mW SE / 1125mW balanced at 32 ohms. Status corrected from Upcoming to Active. Color remains blank because an official chassis color name was not confirmed. | Battery runtime detail from prior data: 15.5h SE / 13h BAL.",
+    "notes": "Partial - Official: Shanling's official launch page confirms M8T is shipping, is the current portable flagship, runs open Android 13, supports third-party music and streaming apps, and uses dual JAN6418 tube output with selectable transistor mode. The official product page is image-based in accessible text. Secondary reliable sources Headfonics and Twister6 confirm $1499 pricing, Snapdragon 665, 6GB RAM, 128GB storage, microSD up to 2TB, dual AK4191EQ + dual AK4499EX DAC system, ADA45253/OPA1612/AD8397 transistor stage, 8350mAh battery, 6in display, Bluetooth 5.0 with LDAC/AAC/SBC, dual-band Wi-Fi, USB DAC, PCM 32-bit/768kHz, DSD1024, 15.5h SE / 13h balanced playback, 383g weight, 147 x 82 x 22 mm dimensions, and transistor-mode power of 500mW SE / 1125mW balanced at 32 ohms. Status corrected from Upcoming to Active. Color remains blank because an official chassis color name was not confirmed. | Battery runtime detail from prior data: 15.5h SE / 13h BAL. | Data check 2026-12-22: Player Features (gapless playback, M3U playlists) from HiFi Oasis: https://www.hifioasis.com/dap/shanling-m8t/",
     "colors": [],
     "images": [
       {
@@ -7789,7 +7853,7 @@
       "aptX HD",
       "LDAC"
     ],
-    "usbDac": false,
+    "usbDac": true,
     "lineOut": false,
     "coaxOut": false,
     "opticalOut": false,
@@ -7815,15 +7879,15 @@
     "officialUrl": "https://www.sony.jp/walkman/products/NW-A300_series/spec.html",
     "officialStoreUrl": "",
     "buyLinks": [],
-    "lastUpdated": "2026-07-23T15:16:00+08:00",
-    "lastUpdatedCommit": "43ec4695c444866b7a20731ab85adfe5b916ad31",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [],
     "reviewNotes": "SE output power added from Sony Japan A300-series specification: 35mW + 35mW at 16 ohms; USA/EU region-capped NW-A306 specs differ.",
     "sourceUrl": "https://www.sony.jp/walkman/products/NW-A300_series/spec.html",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: Sony Japan's A300-series specifications confirm NW-A307 as the 64GB model alongside the 32GB NW-A306, with Android 12 at launch, microSD, S-Master HX, 3.5mm output, 3.6in display, Bluetooth 5.0 transmit with SBC/AAC/aptX/aptX HD/LDAC, dual-band Wi-Fi, USB-C 3.2 Gen 1, PCM up to 32-bit/384kHz, DSD256, MQA, third-party Android streaming apps, format-dependent battery playback, 113g weight, 56.5 x 98.4 x 11.8 mm dimensions, Gray / Blue / Black colors, and official microSDXC support up to 1TB. Sony Japan's A300-series output specification lists 35mW + 35mW at 16 ohms, so structured SE Power stores the per-channel value `35` for this Japan-sourced NW-A307 row. Sony USA/EU NW-A306 regional specs are capped at 0.4-1.1mW at 32 ohms and should not replace the Japan-row value. | Official A300-series battery rating varies by app, format, and connection. Sony lists approx. 36h for MP3 128 kbps; the related NW-A306 Help Guide also lists FLAC 44.1 kHz/16-bit at approx. 36h. FLAC 96/192 kHz 24-bit is approx. 32h, with DSD and Bluetooth/app playback lower.",
+    "notes": "Verified - Official: Sony Japan's A300-series specifications confirm NW-A307 as the 64GB model alongside the 32GB NW-A306, with Android 12 at launch, microSD, S-Master HX, 3.5mm output, 3.6in display, Bluetooth 5.0 transmit with SBC/AAC/aptX/aptX HD/LDAC, dual-band Wi-Fi, USB-C 3.2 Gen 1, PCM up to 32-bit/384kHz, DSD256, MQA, third-party Android streaming apps, format-dependent battery playback, 113g weight, 56.5 x 98.4 x 11.8 mm dimensions, Gray / Blue / Black colors, and official microSDXC support up to 1TB. Sony Japan's A300-series output specification lists 35mW + 35mW at 16 ohms, so structured SE Power stores the per-channel value `35` for this Japan-sourced NW-A307 row. Sony USA/EU NW-A306 regional specs are capped at 0.4-1.1mW at 32 ohms and should not replace the Japan-row value. | Official A300-series battery rating varies by app, format, and connection. Sony lists approx. 36h for MP3 128 kbps; the related NW-A306 Help Guide also lists FLAC 44.1 kHz/16-bit at approx. 36h. FLAC 96/192 kHz 24-bit is approx. 32h, with DSD and Bluetooth/app playback lower. | Data check 2026-12-22: USB DAC corrected to TRUE: Sony Japan's specification page lists a USB DAC function.",
     "colors": [
       "Gray",
       "Blue",
@@ -8531,7 +8595,7 @@
     "status": "Active",
     "msrpUsd": 199,
     "soc": "Ingenic X1000E",
-    "os": "Android-based",
+    "os": "HiByOS",
     "ramGb": null,
     "storageGb": null,
     "microSd": true,
@@ -8597,8 +8661,8 @@
         "affiliate": true
       }
     ],
-    "lastUpdated": "2026-07-20T14:58:19+08:00",
-    "lastUpdatedCommit": "56fb06877532db5a91fdee2bcb96fbcc40e8cd80",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -8622,7 +8686,7 @@
     "sourceUrl": "https://www.tempotec.net/products/tempotec-v3-digital-audio-player",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: TempoTec V3 product page and details page confirm V3 as a portable Android-based DAP with dual AK4493SEQ DACs, 3500mAh battery, microSD audio source, switchable line out/headphone out, 3.5mm SE and 4.4mm balanced outputs, two-way Bluetooth 5.1 with LDAC/AAC/aptX/aptX HD/SBC, 2.4GHz Wi-Fi, HiByLink, AirPlay, DLNA, TIDAL and Qobuz streaming, USB DAC, PCM 32-bit/768kHz, DSD512, DXD, MQA 16x full decoding including MQA Studio/Renderer, 124dB SNR, 0.0005% THD+N, FPGA high-performance digital circuit with dual crystal oscillator system, and official output of 330mW SE / 610mW balanced at 32 ohms. Official size is 100 x 65 x 17 mm. Package list includes USB-A to USB-C cable. Display, weight, storage limit, and colors are supplemented from exact-model secondary sources because they were not exposed reliably in the official text. Additional sourced decisions: MYSKU.club review identifies the processor as Ingenic X1000E; TempoTec official material only references a main processor without naming it. RAM remains blank because TempoTec does not publish RAM and the prior 64MB claim is not from a defensible source. Official product imagery supports Black as the documented original V3 color. Headfonics identifies a 3.2in touchscreen. MYSKU.club measured weight at 166.5g; rough 200g figures elsewhere may include case/accessories. Head-Fi user review reports nearly 10h playback, used as a practical rounded runtime because TempoTec does not publish a specific official test duration. Storage Expansion Max is set to 2TB from secondary specification-table evidence; official original-V3 page does not state a maximum.",
+    "notes": "Verified - Official: TempoTec V3 product page and details page confirm V3 as a portable Android-based DAP with dual AK4493SEQ DACs, 3500mAh battery, microSD audio source, switchable line out/headphone out, 3.5mm SE and 4.4mm balanced outputs, two-way Bluetooth 5.1 with LDAC/AAC/aptX/aptX HD/SBC, 2.4GHz Wi-Fi, HiByLink, AirPlay, DLNA, TIDAL and Qobuz streaming, USB DAC, PCM 32-bit/768kHz, DSD512, DXD, MQA 16x full decoding including MQA Studio/Renderer, 124dB SNR, 0.0005% THD+N, FPGA high-performance digital circuit with dual crystal oscillator system, and official output of 330mW SE / 610mW balanced at 32 ohms. Official size is 100 x 65 x 17 mm. Package list includes USB-A to USB-C cable. Display, weight, storage limit, and colors are supplemented from exact-model secondary sources because they were not exposed reliably in the official text. Additional sourced decisions: MYSKU.club review identifies the processor as Ingenic X1000E; TempoTec official material only references a main processor without naming it. RAM remains blank because TempoTec does not publish RAM and the prior 64MB claim is not from a defensible source. Official product imagery supports Black as the documented original V3 color. Headfonics identifies a 3.2in touchscreen. MYSKU.club measured weight at 166.5g; rough 200g figures elsewhere may include case/accessories. Head-Fi user review reports nearly 10h playback, used as a practical rounded runtime because TempoTec does not publish a specific official test duration. Storage Expansion Max is set to 2TB from secondary specification-table evidence; official original-V3 page does not state a maximum. | Data check 2026-12-22: OS corrected from Android-based to HiByOS, as listed on the official page.",
     "colors": [
       "Black"
     ],
@@ -8783,8 +8847,8 @@
     "balancedOutputType": "4.4mm",
     "sePowerLoad": "",
     "balPowerLoad": "",
-    "seOutputImpedanceOhm": "",
-    "balOutputImpedanceOhm": "",
+    "seOutputImpedanceOhm": "1",
+    "balOutputImpedanceOhm": "2",
     "displaySize": "4.1in",
     "weight": "155g",
     "dimensions": "62 x 119.2 x 17.2 mm",
@@ -8803,8 +8867,8 @@
     "officialUrl": "https://www.activostyle.com/p1",
     "officialStoreUrl": "https://activostyle.co.uk/products/activo-p1-hi-res-mp3-player",
     "buyLinks": [],
-    "lastUpdated": "2026-07-20T13:47:30+08:00",
-    "lastUpdatedCommit": "43ec4695c444866b7a20731ab85adfe5b916ad31",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -8828,7 +8892,7 @@
     "sourceUrl": "https://www.activostyle.com/p1",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: ACTIVO specifications confirm the P1 is a DAP with an octa-core processor, 4GB RAM, 64GB storage, microSD up to 1.5TB, dual ES9219Q DACs, TERATON ALPHA AMP with a separate amplifier circuit, 2700mAh battery, 4.1in display, 3.5mm and 4.4mm outputs, Bluetooth 5.3 with aptX HD/LDAC/LHDC/AAC/SBC, dual-band Wi-Fi, USB DAC operation, PCM 32-bit/384kHz, DSD256, MQA, 20h playback, 155g weight, 62 x 119.2 x 17.2 mm dimensions, and Whisper White finish. Output is published as no-load Vrms, so structured mW fields remain blank.",
+    "notes": "Verified - Official: ACTIVO specifications confirm the P1 is a DAP with an octa-core processor, 4GB RAM, 64GB storage, microSD up to 1.5TB, dual ES9219Q DACs, TERATON ALPHA AMP with a separate amplifier circuit, 2700mAh battery, 4.1in display, 3.5mm and 4.4mm outputs, Bluetooth 5.3 with aptX HD/LDAC/LHDC/AAC/SBC, dual-band Wi-Fi, USB DAC operation, PCM 32-bit/384kHz, DSD256, MQA, 20h playback, 155g weight, 62 x 119.2 x 17.2 mm dimensions, and Whisper White finish. Output is published as no-load Vrms, so structured mW fields remain blank. | Data check 2026-12-22: Output impedance added from the official product page.",
     "colors": [
       "Whisper White"
     ],
@@ -9326,8 +9390,8 @@
     "balancedOutputType": "4.4mm",
     "sePowerLoad": "",
     "balPowerLoad": "",
-    "seOutputImpedanceOhm": "",
-    "balOutputImpedanceOhm": "",
+    "seOutputImpedanceOhm": "0.7",
+    "balOutputImpedanceOhm": "1.7",
     "displaySize": "6in",
     "weight": "313g",
     "dimensions": "77.5 x 155.7 x 17.3 mm",
@@ -9365,8 +9429,8 @@
         "url": "https://bloomaudio.com/products/astell-kern-pd20"
       }
     ],
-    "lastUpdated": "2026-07-20T09:40:18.367Z",
-    "lastUpdatedCommit": "089c7b0f71b01dbd6211f339442c8327b925230e",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "Official Astell&Kern UK store page added.",
     "reviewLinks": [
       {
@@ -9382,7 +9446,7 @@
     "sourceUrl": "https://www.astellnkern.com/en/product/view.php?idx=171",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official/Review/Retail: Astell&Kern PD20 specifications confirm $1800 price, Silver aluminum body, octa-core CPU, 256GB NAND/eMMC storage, one microSD slot up to 2TB, quad ESS ES9027PRO DACs, 5770mAh 3.8V Li-Polymer battery, 6in 2160 x 1080 touchscreen, 3.5mm unbalanced/optical output and 4.4mm 5-pole balanced output, AK Cradle compatibility, USB-C input for charging/PC/Mac, Bluetooth 5.3 with A2DP/AVRCP and aptX HD/LDAC/LHDC/SBC/AAC codecs, dual-band 802.11 a/b/g/n/ac Wi-Fi, OTA firmware updates, PCM 32-bit/768kHz bit-to-bit playback, native DSD512, about 14h playback, about 4h PD3.0 charge time, 313g weight, and 77.5 x 155.7 x 17.3 mm dimensions. Head-Fi exact-model showcase discussion identifies the SoC as MediaTek MT8788 and RAM as 4GB. Moon Audio exact retail listing corroborates the official physical, audio, connectivity, memory, and battery specifications. Official output level is 5Vrms unbalanced / 10Vrms balanced no-load; mW fields remain blank. Official measurement specs include S/N 124dB unbalanced / 127dB balanced, THD+N 0.0003% unbalanced / 0.0004% balanced, output impedance 0.7 ohm unbalanced / 1.7 ohm balanced, 25ps typical clock jitter, and 250 femtosecond reference clock jitter. Streaming Services reflects the Android-based PD20 platform and support for major music-streaming applications, including TIDAL Connect, Spotify Connect, Qobuz, and Roon Ready network playback; compatibility may change with service requirements and Astell&Kern app support.",
+    "notes": "Verified - Official/Review/Retail: Astell&Kern PD20 specifications confirm $1800 price, Silver aluminum body, octa-core CPU, 256GB NAND/eMMC storage, one microSD slot up to 2TB, quad ESS ES9027PRO DACs, 5770mAh 3.8V Li-Polymer battery, 6in 2160 x 1080 touchscreen, 3.5mm unbalanced/optical output and 4.4mm 5-pole balanced output, AK Cradle compatibility, USB-C input for charging/PC/Mac, Bluetooth 5.3 with A2DP/AVRCP and aptX HD/LDAC/LHDC/SBC/AAC codecs, dual-band 802.11 a/b/g/n/ac Wi-Fi, OTA firmware updates, PCM 32-bit/768kHz bit-to-bit playback, native DSD512, about 14h playback, about 4h PD3.0 charge time, 313g weight, and 77.5 x 155.7 x 17.3 mm dimensions. Head-Fi exact-model showcase discussion identifies the SoC as MediaTek MT8788 and RAM as 4GB. Moon Audio exact retail listing corroborates the official physical, audio, connectivity, memory, and battery specifications. Official output level is 5Vrms unbalanced / 10Vrms balanced no-load; mW fields remain blank. Official measurement specs include S/N 124dB unbalanced / 127dB balanced, THD+N 0.0003% unbalanced / 0.0004% balanced, output impedance 0.7 ohm unbalanced / 1.7 ohm balanced, 25ps typical clock jitter, and 250 femtosecond reference clock jitter. Streaming Services reflects the Android-based PD20 platform and support for major music-streaming applications, including TIDAL Connect, Spotify Connect, Qobuz, and Roon Ready network playback; compatibility may change with service requirements and Astell&Kern app support. | Data check 2026-12-22: Output impedance filled from the figures already recorded in these notes.",
     "colors": [
       "Silver"
     ],
@@ -9543,7 +9607,7 @@
     ],
     "usbDac": true,
     "lineOut": true,
-    "coaxOut": false,
+    "coaxOut": true,
     "opticalOut": false,
     "balancedOutputType": "4.4mm",
     "sePowerLoad": "32 ohms",
@@ -9574,8 +9638,8 @@
         "affiliate": true
       }
     ],
-    "lastUpdated": "2026-07-20T13:47:30+08:00",
-    "lastUpdatedCommit": "43ec4695c444866b7a20731ab85adfe5b916ad31",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -9595,7 +9659,7 @@
     "sourceUrl": "https://store.hiby.com/products/hiby-rs8-ii",
     "sourceType": "Official Screenshot",
     "verificationStatus": "Verified - Official Screenshot",
-    "notes": "Verified - Official Screenshot: HiBy RS8 II hardware/audio specification screenshots confirm Android 13, Qualcomm Dragonwing QCS8550, Darwin III, DSD1024, PCM 32-bit/1536kHz, MQA16x, 3.5mm PO/LO shared output, 4.4mm balanced headphone/line output, I2S and USB-C digital audio, Wi-Fi 7 MIMO (802.11be), bidirectional Bluetooth 5.3 with output aptX Adaptive / aptX Lossless / aptX HD / aptX / LDAC / AAC / SBC and input LDAC / AAC / SBC, 5.5in 1080 x 1920 display, 16GB LPDDR5 RAM, 512GB internal storage, microSD up to 2TB, Starlight Golden / Classic Black colors, aluminium/glass body, 75.7 x 148.5 x 24.1 mm dimensions, 411g weight, 6000mAh high-voltage battery, PD 3.0 80W charging, under-2h 0-100% charge time, OTA updates, and Google Play app installation. Structured output power uses the PO A/AB 32-ohm values: 210mW SE and 812mW balanced. Runtime context: Class AB approx. 20.7h 3.5mm / 19.0h 4.4mm, Class A approx. 15.0h 3.5mm / 10.9h 4.4mm, Adaptive AMP 17.0h 3.5mm / 15.0h 4.4mm; structured Battery Life Hours keeps the maximum 20.7h value.",
+    "notes": "Verified - Official Screenshot: HiBy RS8 II hardware/audio specification screenshots confirm Android 13, Qualcomm Dragonwing QCS8550, Darwin III, DSD1024, PCM 32-bit/1536kHz, MQA16x, 3.5mm PO/LO shared output, 4.4mm balanced headphone/line output, I2S and USB-C digital audio, Wi-Fi 7 MIMO (802.11be), bidirectional Bluetooth 5.3 with output aptX Adaptive / aptX Lossless / aptX HD / aptX / LDAC / AAC / SBC and input LDAC / AAC / SBC, 5.5in 1080 x 1920 display, 16GB LPDDR5 RAM, 512GB internal storage, microSD up to 2TB, Starlight Golden / Classic Black colors, aluminium/glass body, 75.7 x 148.5 x 24.1 mm dimensions, 411g weight, 6000mAh high-voltage battery, PD 3.0 80W charging, under-2h 0-100% charge time, OTA updates, and Google Play app installation. Structured output power uses the PO A/AB 32-ohm values: 210mW SE and 812mW balanced. Runtime context: Class AB approx. 20.7h 3.5mm / 19.0h 4.4mm, Class A approx. 15.0h 3.5mm / 10.9h 4.4mm, Adaptive AMP 17.0h 3.5mm / 15.0h 4.4mm; structured Battery Life Hours keeps the maximum 20.7h value. | Data check 2026-12-22: Coax Out corrected to TRUE: the official guide lists S/PDIF output over USB-C (https://guide.hiby.com/en/docs/products/audio_player/hiby_rs8ii/guide).",
     "colors": [
       "Starlight Golden",
       "Classic Black"
@@ -9743,7 +9807,7 @@
     "sePowerMw": 204,
     "balPowerMw": 800,
     "bluetooth": true,
-    "wifi": false,
+    "wifi": true,
     "cellular": false,
     "has4g": false,
     "has5g": false,
@@ -9773,7 +9837,16 @@
     "streamingServices": [
       "TIDAL"
     ],
-    "playerFeatures": [],
+    "playerFeatures": [
+      {
+        "label": "Gapless Playback",
+        "supported": true
+      },
+      {
+        "label": "M3U Playlists",
+        "supported": true
+      }
+    ],
     "wifiBands": "",
     "usbPort": "USB-C",
     "batteryLifeHours": "8.5",
@@ -9787,8 +9860,8 @@
         "affiliate": true
       }
     ],
-    "lastUpdated": "2026-07-20T13:47:30+08:00",
-    "lastUpdatedCommit": "43ec4695c444866b7a20731ab85adfe5b916ad31",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -9804,7 +9877,7 @@
     "sourceUrl": "https://onixhiend.co.uk/tocata-xm2-2/",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: ONIX Tocata XM2 official specifications confirm 82 x 65 x 18 mm dimensions, 140g weight, 3.0in 720 x 720 touchscreen, Ingenic X2000 platform, Cirrus Logic CS4308P DAC, 3000mAh battery, 12W PD charging, up to 8.5h battery life for SE/BAL, microSD playback up to 2TB, TIDAL online streaming, USB DAC and USB digital output, four digital filters, Bluetooth 5.2, Bluetooth transmit/receive codecs LDAC, aptX HD, aptX, AAC and SBC, PCM 32-bit/768kHz, native DSD512 and broad local format support. Structured output power uses official high-gain 32-ohm values: 204mW SE and 800mW balanced. Official low-gain context is 51mW SE and 200mW balanced at 32 ohms. Wi-Fi is left false because the official specification excerpt only lists Bluetooth and TIDAL streaming, not a Wi-Fi standard.",
+    "notes": "Verified - Official: ONIX Tocata XM2 official specifications confirm 82 x 65 x 18 mm dimensions, 140g weight, 3.0in 720 x 720 touchscreen, Ingenic X2000 platform, Cirrus Logic CS4308P DAC, 3000mAh battery, 12W PD charging, up to 8.5h battery life for SE/BAL, microSD playback up to 2TB, TIDAL online streaming, USB DAC and USB digital output, four digital filters, Bluetooth 5.2, Bluetooth transmit/receive codecs LDAC, aptX HD, aptX, AAC and SBC, PCM 32-bit/768kHz, native DSD512 and broad local format support. Structured output power uses official high-gain 32-ohm values: 204mW SE and 800mW balanced. Official low-gain context is 51mW SE and 200mW balanced at 32 ohms. Wi-Fi is left false because the official specification excerpt only lists Bluetooth and TIDAL streaming, not a Wi-Fi standard. | Data check 2026-12-22: Wi-Fi corrected to TRUE: the player streams TIDAL and HiFi Oasis describes Wi-Fi support (https://www.hifioasis.com/dap/onix-tocata-xm2/). Player Features (gapless playback, M3U playlists) from HiFi Oasis: https://www.hifioasis.com/dap/onix-tocata-xm2/",
     "colors": [
       "Black"
     ],
@@ -9870,7 +9943,16 @@
     "streamingServices": [
       "DLNA"
     ],
-    "playerFeatures": [],
+    "playerFeatures": [
+      {
+        "label": "Gapless Playback",
+        "supported": true
+      },
+      {
+        "label": "M3U Playlists",
+        "supported": true
+      }
+    ],
     "wifiBands": "2.4GHz",
     "usbPort": "USB 3.1 Gen2 Type-C OTG",
     "batteryLifeHours": "10",
@@ -9883,8 +9965,8 @@
         "url": "https://conceptkart.com/products/lotoo-paw-gt2-portable-digital-audio-player"
       }
     ],
-    "lastUpdated": "2026-07-20T14:58:19+08:00",
-    "lastUpdatedCommit": "56fb06877532db5a91fdee2bcb96fbcc40e8cd80",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -9908,7 +9990,7 @@
     "sourceUrl": "http://www.lotoo.cn/english/Hi_Fi_Player/PAW_GT2/Specs/",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: Lotoo PAW GT2 official specification page verifies DSD64/128/256/512 DFF/DSF/ISO/ALAC/WAV/MP3/FLAC/APE/OGG/M4A/AAC support, DSD up to DSD512, PCM up to 768kHz, Freescale i.MX 6 / ADI Blackfin BF706 DSP / Ingenic X1000 processors, 800 x 480 4in touchscreen, AK4191EQ + 2x AK4499EX DAC architecture, AKM4137EQ XRC chip, 4x BUF634A headphone amp chips, 3.5mm unbalanced and 4.4mm balanced headphone ports, USB 3.1 Gen2 Type-C OTG with USB storage/DAC, UHS-II SD 4.0 storage up to 2TB with max speed 300M/s, 8300mAh 3.7V Li-Po battery, SBC/AAC/LDAC Bluetooth audio, LTTP wireless audio, Wi-Fi support, DLNA streaming, 70.8 x 132.8 x 32.4 mm dimensions excluding protrusions, 388g weight, and firmware updates. Official audio specs list 4.4mm balanced headphone output at 1000mW/ch at 32 ohms, 620mW/ch at 100 ohms, 210mW/ch at 300 ohms, 104mW/ch at 600 ohms, 133dB SNR, 0.00013% THD+N, 0.9uV noise, and 122dB channel isolation; 3.5mm unbalanced headphone output at 460mW/ch at 32 ohms, 156mW/ch at 100 ohms, 129dB SNR, 0.00020% THD+N, and 0.8uV noise. Official specs also list 4.4mm and 3.5mm line output sections. Previously listed as PAW Gold Touch 2 / LPGT2 for search compatibility. MSRP is retained from prior launch/review context because the official specs page does not expose MSRP. Optical, coaxial, cellular, 4G, 5G, and MQA are not listed, so those are false. Additional sourced decisions: PAW GT2 uses Lotoo OS 1.6, a proprietary non-Android OS. RAM remains blank because Lotoo does not publish installed RAM and no reliable teardown confirms it. HiFi BLOG describes the CNC-machined aerospace aluminum body as black anodized, so color is Black. Bluetooth Version is set to 5.0 from secondary listing evidence; official material confirms Bluetooth support but does not clearly publish the version. Wi-Fi Bands is set to 2.4GHz because detailed secondary specification material lists a 2.4GHz operating frequency and no reliable 5GHz evidence was found. Battery Life Hours uses Lotoo claimed up-to-10h playback from the 8300mAh battery, with independent testing context around 8-10h depending on files/settings. | Link check 2026-12-22: Removed a page that sells nothing from the store link; kept here for reference: http://www.lotoo.cn/english/Hi_Fi_Player/PAW_GT2/Specs/",
+    "notes": "Verified - Official: Lotoo PAW GT2 official specification page verifies DSD64/128/256/512 DFF/DSF/ISO/ALAC/WAV/MP3/FLAC/APE/OGG/M4A/AAC support, DSD up to DSD512, PCM up to 768kHz, Freescale i.MX 6 / ADI Blackfin BF706 DSP / Ingenic X1000 processors, 800 x 480 4in touchscreen, AK4191EQ + 2x AK4499EX DAC architecture, AKM4137EQ XRC chip, 4x BUF634A headphone amp chips, 3.5mm unbalanced and 4.4mm balanced headphone ports, USB 3.1 Gen2 Type-C OTG with USB storage/DAC, UHS-II SD 4.0 storage up to 2TB with max speed 300M/s, 8300mAh 3.7V Li-Po battery, SBC/AAC/LDAC Bluetooth audio, LTTP wireless audio, Wi-Fi support, DLNA streaming, 70.8 x 132.8 x 32.4 mm dimensions excluding protrusions, 388g weight, and firmware updates. Official audio specs list 4.4mm balanced headphone output at 1000mW/ch at 32 ohms, 620mW/ch at 100 ohms, 210mW/ch at 300 ohms, 104mW/ch at 600 ohms, 133dB SNR, 0.00013% THD+N, 0.9uV noise, and 122dB channel isolation; 3.5mm unbalanced headphone output at 460mW/ch at 32 ohms, 156mW/ch at 100 ohms, 129dB SNR, 0.00020% THD+N, and 0.8uV noise. Official specs also list 4.4mm and 3.5mm line output sections. Previously listed as PAW Gold Touch 2 / LPGT2 for search compatibility. MSRP is retained from prior launch/review context because the official specs page does not expose MSRP. Optical, coaxial, cellular, 4G, 5G, and MQA are not listed, so those are false. Additional sourced decisions: PAW GT2 uses Lotoo OS 1.6, a proprietary non-Android OS. RAM remains blank because Lotoo does not publish installed RAM and no reliable teardown confirms it. HiFi BLOG describes the CNC-machined aerospace aluminum body as black anodized, so color is Black. Bluetooth Version is set to 5.0 from secondary listing evidence; official material confirms Bluetooth support but does not clearly publish the version. Wi-Fi Bands is set to 2.4GHz because detailed secondary specification material lists a 2.4GHz operating frequency and no reliable 5GHz evidence was found. Battery Life Hours uses Lotoo claimed up-to-10h playback from the 8300mAh battery, with independent testing context around 8-10h depending on files/settings. | Link check 2026-12-22: Removed a page that sells nothing from the store link; kept here for reference: http://www.lotoo.cn/english/Hi_Fi_Player/PAW_GT2/Specs/ | Data check 2026-12-22: Player Features (gapless playback, M3U playlists) from HiFi Oasis: https://www.hifioasis.com/dap/lotoo-paw-gt2/",
     "colors": [
       "Black"
     ],
@@ -9968,7 +10050,16 @@
     "dsdMax": "DSD512",
     "mqa": false,
     "streamingServices": [],
-    "playerFeatures": [],
+    "playerFeatures": [
+      {
+        "label": "Gapless Playback",
+        "supported": true
+      },
+      {
+        "label": "M3U Playlists",
+        "supported": true
+      }
+    ],
     "wifiBands": "",
     "usbPort": "USB-C",
     "batteryLifeHours": "11.8",
@@ -10002,7 +10093,7 @@
     "sourceUrl": "https://en.cayin.cn/features/7/15/623.html",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: Cayin confirms N3Ultra as a triple-timbre DAP using dual AK4493S DACs, solid-state plus dual Raytheon JAN6418 tube stages, a 4500mAh battery, USB DAC, 3.5mm and 4.4mm headphone/line outputs, and 11.8h SE solid-state / 7.6h balanced tube playback. Reliable detailed reviews identify Snapdragon 425, customized Android 8.1, 2GB RAM, 64GB storage, 4.1in display, 204g weight, 125 x 65.5 x 19.5 mm dimensions, PCM 32-bit/768kHz, DSD512, and maximum 250mW SE / 600mW balanced at 32 ohms. Bluetooth and Wi-Fi remain blank because N3Ultra is intentionally designed as an offline-focused player without third-party streaming. Secondary source: https://headfonics.com/cayin-n3ultra-review/ | Battery runtime detail from prior data: 11.8h SE solid-state / 7.6h BAL tube. | Data check 2026-12-22: Internal storage corrected from 64GB to none: Headfonics and HiFi Oasis (https://www.hifioasis.com/dap/cayin-n3ultra/) both report no onboard storage. Coax Out corrected to TRUE: Bloom Audio lists S/PDIF coaxial output embedded in USB-C (https://bloomaudio.com/products/cayin-n3ultra-dap), and Headfonics confirms it needs a Cayin-specific cable.",
+    "notes": "Verified - Official: Cayin confirms N3Ultra as a triple-timbre DAP using dual AK4493S DACs, solid-state plus dual Raytheon JAN6418 tube stages, a 4500mAh battery, USB DAC, 3.5mm and 4.4mm headphone/line outputs, and 11.8h SE solid-state / 7.6h balanced tube playback. Reliable detailed reviews identify Snapdragon 425, customized Android 8.1, 2GB RAM, 64GB storage, 4.1in display, 204g weight, 125 x 65.5 x 19.5 mm dimensions, PCM 32-bit/768kHz, DSD512, and maximum 250mW SE / 600mW balanced at 32 ohms. Bluetooth and Wi-Fi remain blank because N3Ultra is intentionally designed as an offline-focused player without third-party streaming. Secondary source: https://headfonics.com/cayin-n3ultra-review/ | Battery runtime detail from prior data: 11.8h SE solid-state / 7.6h BAL tube. | Data check 2026-12-22: Internal storage corrected from 64GB to none: Headfonics and HiFi Oasis (https://www.hifioasis.com/dap/cayin-n3ultra/) both report no onboard storage. Coax Out corrected to TRUE: Bloom Audio lists S/PDIF coaxial output embedded in USB-C (https://bloomaudio.com/products/cayin-n3ultra-dap), and Headfonics confirms it needs a Cayin-specific cable. | Data check 2026-12-22: Player Features (gapless playback, M3U playlists) from HiFi Oasis: https://www.hifioasis.com/dap/cayin-n3ultra/",
     "colors": [
       "Black"
     ],
@@ -10458,7 +10549,16 @@
       "Third-party Android apps",
       "Google Play"
     ],
-    "playerFeatures": [],
+    "playerFeatures": [
+      {
+        "label": "Gapless Playback",
+        "supported": true
+      },
+      {
+        "label": "M3U Playlists",
+        "supported": true
+      }
+    ],
     "wifiBands": "2.4GHz / 5GHz",
     "usbPort": "USB-C",
     "batteryLifeHours": "14.2",
@@ -10476,8 +10576,8 @@
         "url": "https://bloomaudio.com/products/cayin-n6iii-dap"
       }
     ],
-    "lastUpdated": "2026-07-20T09:26:21.914Z",
-    "lastUpdatedCommit": "089c7b0f71b01dbd6211f339442c8327b925230e",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -10505,7 +10605,7 @@
     "sourceUrl": "https://en.cayin.cn/features/7/15/685.html",
     "sourceType": "Review",
     "verificationStatus": "Verified - Review",
-    "notes": "Partial - Official: Added as Variant C201 because the N6iii is a modular platform and the stock C201 motherboard materially determines its DAC, outputs, power, and runtime. Cayin confirms Snapdragon 665, Android 12, 6GB RAM, 128GB storage, microSD up to 2TB, and modular audio motherboards. Reliable launch/review sources confirm the stock C201 uses eight CS43198 DACs with 3.5mm and 4.4mm outputs, a 5in display, 9000mAh battery, 350g weight, 126 x 77.8 x 23 mm dimensions, and up to 14.2h playback with the C201 motherboard. Structured power uses official C201 motherboard ratings; future motherboards require separate Variant rows. Secondary source: https://headfonics.com/cayin-n6iii-review/ | Battery runtime detail: official C201 runtime is up to 14.2h; future motherboard runtimes should be treated as separate variant-specific values. Structured Battery Life Hours left blank because no single numeric value was clear. Official C201 ratings: 3.5mm single-ended headphone output 260mW into 32 ohms and 4.4mm balanced headphone output 700mW into 32 ohms. Bluetooth 5.0 is provided by the N6iii base player and remains the same regardless of installed audio motherboard.",
+    "notes": "Partial - Official: Added as Variant C201 because the N6iii is a modular platform and the stock C201 motherboard materially determines its DAC, outputs, power, and runtime. Cayin confirms Snapdragon 665, Android 12, 6GB RAM, 128GB storage, microSD up to 2TB, and modular audio motherboards. Reliable launch/review sources confirm the stock C201 uses eight CS43198 DACs with 3.5mm and 4.4mm outputs, a 5in display, 9000mAh battery, 350g weight, 126 x 77.8 x 23 mm dimensions, and up to 14.2h playback with the C201 motherboard. Structured power uses official C201 motherboard ratings; future motherboards require separate Variant rows. Secondary source: https://headfonics.com/cayin-n6iii-review/ | Battery runtime detail: official C201 runtime is up to 14.2h; future motherboard runtimes should be treated as separate variant-specific values. Structured Battery Life Hours left blank because no single numeric value was clear. Official C201 ratings: 3.5mm single-ended headphone output 260mW into 32 ohms and 4.4mm balanced headphone output 700mW into 32 ohms. Bluetooth 5.0 is provided by the N6iii base player and remains the same regardless of installed audio motherboard. | Data check 2026-12-22: Player Features (gapless playback, M3U playlists) from HiFi Oasis: https://www.hifioasis.com/dap/cayin-n6iii/",
     "colors": [
       "Black"
     ],
@@ -10862,7 +10962,16 @@
     "streamingServices": [
       "Third-party Android apps"
     ],
-    "playerFeatures": [],
+    "playerFeatures": [
+      {
+        "label": "Gapless Playback",
+        "supported": true
+      },
+      {
+        "label": "M3U Playlists",
+        "supported": true
+      }
+    ],
     "wifiBands": "2.4GHz / 5GHz 802.11 a/b/g/n/ac",
     "usbPort": "USB-C; Mini HDMI I2S",
     "batteryLifeHours": "13.5",
@@ -10875,8 +10984,8 @@
         "url": "https://shop.musicteck.com/products/cayin-n8iii"
       }
     ],
-    "lastUpdated": "2026-07-20T09:40:18.367Z",
-    "lastUpdatedCommit": "089c7b0f71b01dbd6211f339442c8327b925230e",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -10888,7 +10997,7 @@
     "sourceUrl": "https://en.cayin.cn/parameter/7/15/737.html",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: Cayin N8iii parameter page confirms Snapdragon 665, Android 12, AKM AK4191EQ x2 plus AK4499EXEQ x4 DAC architecture, KORG Nutube 6P1 x2, 13500mAh battery, 6in FHD+ multi-touch display, 580g +/-10g weight, 157 x 88 x 25 mm dimensions, 3.5mm single-ended and 4.4mm balanced headphone outputs, 3.5mm/4.4mm line and preamp outputs, USB audio out, USB DAC, embedded USB-C S/PDIF coaxial, I2S over mini HDMI, Bluetooth 5.0 with UAT/LDAC/AAC/SBC, and dual-band 2.4GHz/5GHz 802.11 a/b/g/n/ac Wi-Fi. Digital interface supports PCM up to 32-bit/768kHz and DSD512 for I2S and USB DAC, with USB audio out up to 24-bit/768kHz and DSD512. Structured output power uses the official 32-ohm P+/Hyper headphone values: 540mW SE and 880mW balanced. Notes preserve that power, distortion, dynamic range, line/preamp output, and runtime vary by solid-state/vacuum-tube, Classic/Modern tube mode, P/P+/Hyper mode, gain, output, and load. Official battery duration ranges from about 8.5h to 13.5h depending on output and mode; structured runtime uses the longest listed LO/Pre solid-state value. MSRP, colors, RAM, storage, MQA, and streaming remain as previously entered or blank where not exposed by the parameter screenshots. MSRP USD uses Cayin N8iii launch US MSRP of $3,999; local prices may differ because of taxes, import costs, and distributor pricing.",
+    "notes": "Verified - Official: Cayin N8iii parameter page confirms Snapdragon 665, Android 12, AKM AK4191EQ x2 plus AK4499EXEQ x4 DAC architecture, KORG Nutube 6P1 x2, 13500mAh battery, 6in FHD+ multi-touch display, 580g +/-10g weight, 157 x 88 x 25 mm dimensions, 3.5mm single-ended and 4.4mm balanced headphone outputs, 3.5mm/4.4mm line and preamp outputs, USB audio out, USB DAC, embedded USB-C S/PDIF coaxial, I2S over mini HDMI, Bluetooth 5.0 with UAT/LDAC/AAC/SBC, and dual-band 2.4GHz/5GHz 802.11 a/b/g/n/ac Wi-Fi. Digital interface supports PCM up to 32-bit/768kHz and DSD512 for I2S and USB DAC, with USB audio out up to 24-bit/768kHz and DSD512. Structured output power uses the official 32-ohm P+/Hyper headphone values: 540mW SE and 880mW balanced. Notes preserve that power, distortion, dynamic range, line/preamp output, and runtime vary by solid-state/vacuum-tube, Classic/Modern tube mode, P/P+/Hyper mode, gain, output, and load. Official battery duration ranges from about 8.5h to 13.5h depending on output and mode; structured runtime uses the longest listed LO/Pre solid-state value. MSRP, colors, RAM, storage, MQA, and streaming remain as previously entered or blank where not exposed by the parameter screenshots. MSRP USD uses Cayin N8iii launch US MSRP of $3,999; local prices may differ because of taxes, import costs, and distributor pricing. | Data check 2026-12-22: Player Features (gapless playback, M3U playlists) from HiFi Oasis: https://www.hifioasis.com/dap/cayin-n8iii/",
     "colors": [],
     "images": [
       {
@@ -11438,7 +11547,7 @@
     "balancedOutputType": "",
     "sePowerLoad": "",
     "balPowerLoad": "",
-    "seOutputImpedanceOhm": "",
+    "seOutputImpedanceOhm": "0.5",
     "balOutputImpedanceOhm": "",
     "displaySize": "2.8in",
     "weight": "94g",
@@ -11457,8 +11566,8 @@
     "officialUrl": "https://support2.cowon.com/contents/dn2/data/C09/PLENUED/PLENUE_D_Manual_EN.pdf",
     "officialStoreUrl": "",
     "buyLinks": [],
-    "lastUpdated": "2026-07-25T00:00:00+08:00",
-    "lastUpdatedCommit": "bf3b98620f2d6108b10d707cb130ef65ef24fcde",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -11478,7 +11587,7 @@
     "sourceUrl": "https://support2.cowon.com/contents/dn2/data/C09/PLENUED/PLENUE_D_Manual_EN.pdf",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official Cowon manual confirms 32GB internal memory, microSD expansion, 3.5mm headphone output, 1Vrms output, 0.5-ohm output impedance, 2.8in touchscreen, 94g, 77.2 x 53.1 x 14.9 mm, PCM up to 24-bit/192kHz, Micro-USB, approximately 100h MP3 / 51h FLAC playback, and proprietary local-playback firmware. Headfonics confirms the exact Plenue D model and $299 launch positioning. The manual does not identify the DAC chip, battery mAh, or a tested expansion ceiling, so these remain blank. No Bluetooth, Wi-Fi, streaming, balanced output, USB DAC, or digital outputs are listed by the official specification; only 4.4mm is set FALSE because the verified output list is explicitly 3.5mm-only. Storage Expansion Max uses 128GB from exact-model review/spec listings; Cowon manual confirms microSD support and FAT32 formatting requirement for 64GB+ cards but does not publish a numeric maximum.",
+    "notes": "Verified - Official Cowon manual confirms 32GB internal memory, microSD expansion, 3.5mm headphone output, 1Vrms output, 0.5-ohm output impedance, 2.8in touchscreen, 94g, 77.2 x 53.1 x 14.9 mm, PCM up to 24-bit/192kHz, Micro-USB, approximately 100h MP3 / 51h FLAC playback, and proprietary local-playback firmware. Headfonics confirms the exact Plenue D model and $299 launch positioning. The manual does not identify the DAC chip, battery mAh, or a tested expansion ceiling, so these remain blank. No Bluetooth, Wi-Fi, streaming, balanced output, USB DAC, or digital outputs are listed by the official specification; only 4.4mm is set FALSE because the verified output list is explicitly 3.5mm-only. Storage Expansion Max uses 128GB from exact-model review/spec listings; Cowon manual confirms microSD support and FAT32 formatting requirement for 64GB+ cards but does not publish a numeric maximum. | Data check 2026-12-22: Output impedance filled from the figures already recorded in these notes.",
     "colors": [
       "Silver",
       "Gold",
@@ -12795,8 +12904,8 @@
     "balancedOutputType": "4.4mm",
     "sePowerLoad": "32 ohms",
     "balPowerLoad": "32 ohms",
-    "seOutputImpedanceOhm": "",
-    "balOutputImpedanceOhm": "",
+    "seOutputImpedanceOhm": "0.4",
+    "balOutputImpedanceOhm": "0.8",
     "displaySize": "2.8in",
     "weight": "106g",
     "dimensions": "72 x 69 x 16 mm",
@@ -12816,8 +12925,8 @@
     "officialUrl": "",
     "officialStoreUrl": "",
     "buyLinks": [],
-    "lastUpdated": "2026-07-23T15:21:00+08:00",
-    "lastUpdatedCommit": "5d4bd932cf3a1fcc7522b04159ad01a486ebf785",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -12841,7 +12950,7 @@
     "sourceUrl": "https://thehificat.com/products/shanling-m1s-portable-music-player",
     "sourceType": "Review",
     "verificationStatus": "Verified - Review",
-    "notes": "Verified - Retail/Web: Exact Shanling M1s product listing/spec image confirms 72 x 69 x 16 mm dimensions, 106g weight, 2.8in 640 x 480 touchscreen, ESS ES9038Q2M DAC, 2x Ricore RT6863 amplifier, 2100mAh battery, 14.5h SE / 10.5h balanced / 26h Bluetooth battery life, microSD up to 2TB, 3.5mm SE and 4.4mm balanced outputs, Bluetooth 5.0 with transmitter LDAC / aptX HD / aptX / AAC / SBC and receiver LDAC / AAC / SBC, Wi-Fi support for AirPlay / DLNA / OTA updates, PCM 32-bit/768kHz, DSD512, MQA, USB DAC up to 32-bit/384kHz and DSD256, SE power 144mW @ 32 ohms, balanced power 245mW @ 32 ohms, SE output impedance 0.4 ohm, and balanced output impedance 0.8 ohm. Existing Shanling intro and exact review links retained as secondary context. MSRP USD added from exact-model launch/review and retailer pricing: Headfonics and Audiophile Heaven list M1s at $229, and Linsoul/Aoshida listings show regular price $229 USD. Current discount/open-box prices are not used for MSRP.",
+    "notes": "Verified - Retail/Web: Exact Shanling M1s product listing/spec image confirms 72 x 69 x 16 mm dimensions, 106g weight, 2.8in 640 x 480 touchscreen, ESS ES9038Q2M DAC, 2x Ricore RT6863 amplifier, 2100mAh battery, 14.5h SE / 10.5h balanced / 26h Bluetooth battery life, microSD up to 2TB, 3.5mm SE and 4.4mm balanced outputs, Bluetooth 5.0 with transmitter LDAC / aptX HD / aptX / AAC / SBC and receiver LDAC / AAC / SBC, Wi-Fi support for AirPlay / DLNA / OTA updates, PCM 32-bit/768kHz, DSD512, MQA, USB DAC up to 32-bit/384kHz and DSD256, SE power 144mW @ 32 ohms, balanced power 245mW @ 32 ohms, SE output impedance 0.4 ohm, and balanced output impedance 0.8 ohm. Existing Shanling intro and exact review links retained as secondary context. MSRP USD added from exact-model launch/review and retailer pricing: Headfonics and Audiophile Heaven list M1s at $229, and Linsoul/Aoshida listings show regular price $229 USD. Current discount/open-box prices are not used for MSRP. | Data check 2026-12-22: Output impedance filled from the figures already recorded in these notes.",
     "colors": [],
     "images": [
       {
@@ -14142,13 +14251,20 @@
     "has635mm": false,
     "sePowerMw": 230,
     "balPowerMw": 1100,
-    "bluetooth": false,
+    "bluetooth": true,
     "wifi": false,
     "cellular": false,
     "has4g": false,
     "has5g": false,
-    "bluetoothVersion": "",
-    "bluetoothCodecs": [],
+    "bluetoothVersion": "5.0",
+    "bluetoothCodecs": [
+      "LDAC",
+      "aptX",
+      "aptX HD",
+      "aptX LL",
+      "AAC",
+      "SBC"
+    ],
     "usbDac": true,
     "lineOut": true,
     "coaxOut": true,
@@ -14156,7 +14272,7 @@
     "balancedOutputType": "4.4mm",
     "sePowerLoad": "32Ω",
     "balPowerLoad": "32Ω",
-    "seOutputImpedanceOhm": "",
+    "seOutputImpedanceOhm": "1.20",
     "balOutputImpedanceOhm": "",
     "displaySize": "5.0in",
     "weight": "300g",
@@ -14182,8 +14298,8 @@
         "url": "https://www.fujiya-avic.co.jp/shop/g/g200000068657"
       }
     ],
-    "lastUpdated": "2026-07-23T14:52:00+08:00",
-    "lastUpdatedCommit": "56fb06877532db5a91fdee2bcb96fbcc40e8cd80",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -14211,7 +14327,7 @@
     "sourceUrl": "https://hifonix.co.uk/detail/luxury-precision-e7-digital-audio-player-dap/",
     "sourceType": "Review",
     "verificationStatus": "Verified - Review",
-    "notes": "Verified - Review: Specialist retailer specification for the exact E7 Standard package explicitly identifies the included AK4497 card, so this row is named AK4497 Standard rather than merging modular E7 configurations. The source verifies dual AK4497 DACs, 4700mAh battery, 5.0in display, 300g weight, 71 x 133 x 20 mm dimensions, 3.5mm SE PO/LO/SPDIF, 4.4mm balanced PO/LO, USB DAC, microSD up to 1TB, PCM 24-bit/384kHz, DSD256, 8h SE / 5h BAL runtime under stated test conditions, 230mW SE at 32Ω, and 1100mW balanced at 32Ω. These module-dependent values apply only to the AK4497 Standard row. Additional sourced decisions: SoC remains blank because Luxury & Precision only states the E7 uses a more powerful MCU and does not disclose an exact processor/SoC. RAM remains blank because installed RAM is not published and no reliable teardown confirms it. Fujiya Avic exact E7 4497 Standard listing identifies LE OS as Luxury & Precision proprietary audio-focused non-Android OS. Streaming Services remains blank because LE OS is closed/non-Android with no documented installable streaming-service apps; Bluetooth receiver functionality is not onboard streaming. Phile Web coverage specifically confirms USB Type-C input. Buy links are exact E7 4497 Standard retailer pages: e-earphone JAN 4589757912935 and Fujiya Avic new-product listing. MSRP USD added from international E7 launch coverage listing the Standard version at $3,399; regional exact AK4497 Standard pricing corroborates the tier: Fujiya/e-earphone ¥588,500 and AV Watch expected Japanese street price around ¥598,400.",
+    "notes": "Verified - Review: Specialist retailer specification for the exact E7 Standard package explicitly identifies the included AK4497 card, so this row is named AK4497 Standard rather than merging modular E7 configurations. The source verifies dual AK4497 DACs, 4700mAh battery, 5.0in display, 300g weight, 71 x 133 x 20 mm dimensions, 3.5mm SE PO/LO/SPDIF, 4.4mm balanced PO/LO, USB DAC, microSD up to 1TB, PCM 24-bit/384kHz, DSD256, 8h SE / 5h BAL runtime under stated test conditions, 230mW SE at 32Ω, and 1100mW balanced at 32Ω. These module-dependent values apply only to the AK4497 Standard row. Additional sourced decisions: SoC remains blank because Luxury & Precision only states the E7 uses a more powerful MCU and does not disclose an exact processor/SoC. RAM remains blank because installed RAM is not published and no reliable teardown confirms it. Fujiya Avic exact E7 4497 Standard listing identifies LE OS as Luxury & Precision proprietary audio-focused non-Android OS. Streaming Services remains blank because LE OS is closed/non-Android with no documented installable streaming-service apps; Bluetooth receiver functionality is not onboard streaming. Phile Web coverage specifically confirms USB Type-C input. Buy links are exact E7 4497 Standard retailer pages: e-earphone JAN 4589757912935 and Fujiya Avic new-product listing. MSRP USD added from international E7 launch coverage listing the Standard version at $3,399; regional exact AK4497 Standard pricing corroborates the tier: Fujiya/e-earphone ¥588,500 and AV Watch expected Japanese street price around ¥598,400. | Data check 2026-12-22: Bluetooth corrected to TRUE, with version and codecs, per the Hifonix specification list. Single-ended output impedance added from Hifonix.",
     "colors": [
       "Blackish Green"
     ],
@@ -14974,7 +15090,7 @@
     "balancedOutputType": "",
     "sePowerLoad": "32 ohms",
     "balPowerLoad": "",
-    "seOutputImpedanceOhm": "",
+    "seOutputImpedanceOhm": "0.15",
     "balOutputImpedanceOhm": "",
     "displaySize": "2.35in",
     "weight": "",
@@ -14993,8 +15109,8 @@
     "officialUrl": "",
     "officialStoreUrl": "",
     "buyLinks": [],
-    "lastUpdated": "2026-07-20T14:58:19+08:00",
-    "lastUpdatedCommit": "56fb06877532db5a91fdee2bcb96fbcc40e8cd80",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -15010,7 +15126,7 @@
     "sourceUrl": "https://web.archive.org/web/20150624181005/http://en.questyleaudio.com/product-qp1",
     "sourceType": "Web",
     "verificationStatus": "Verified - Web",
-    "notes": "Verified - Archived Official: Questyle archived QP1 product page distinguishes QP1 standard version from QP1R reference version. It verifies QP1 has 16GB internal flash storage, dual microSD support up to 2 x 128GB, Cirrus Logic CS4398 DAC, patented Current Mode Amplification headphone amp with all-discrete pure Class A circuitry, 3.5mm headphone output, 3.5mm line out and optical output, PCM support up to 24-bit/192kHz for FLAC/WAV/ALAC/AIFF, native DSD64/DSD128, 0.0015% THD+N for QP1, 0.15 ohm output impedance, 3300mAh lithium-ion battery, 8-10h playback, aluminum case, Space Gray / Golden colors, and Foxconn manufacturing. QP1R-specific values such as 32GB storage, lower THD+N, different PCBA/software version, and 2h longer play time were not copied into this row. Corrected QP1-only/shared-manual values: SoC and RAM remain blank because the combined QP1/QP1R manual does not identify processor/SoC or RAM and no reliable QP1-specific teardown confirms them. AudioHead CES 2015 coverage states the original QP1 operating system is built on Linux, so OS is Custom Linux-based OS. Questyle platform specifications list 40mW at 32 ohms in high gain as common amplifier output context. The combined QP1/QP1R manual specifies a 2.35in IPS LCD at 400 x 360, 134 x 65.2 x 14.5 mm chassis dimensions, and Micro-USB charging/data. Weight is left blank because contemporary published specifications leave weight unspecified and QP1R-oriented weight should not be assigned to QP1.",
+    "notes": "Verified - Archived Official: Questyle archived QP1 product page distinguishes QP1 standard version from QP1R reference version. It verifies QP1 has 16GB internal flash storage, dual microSD support up to 2 x 128GB, Cirrus Logic CS4398 DAC, patented Current Mode Amplification headphone amp with all-discrete pure Class A circuitry, 3.5mm headphone output, 3.5mm line out and optical output, PCM support up to 24-bit/192kHz for FLAC/WAV/ALAC/AIFF, native DSD64/DSD128, 0.0015% THD+N for QP1, 0.15 ohm output impedance, 3300mAh lithium-ion battery, 8-10h playback, aluminum case, Space Gray / Golden colors, and Foxconn manufacturing. QP1R-specific values such as 32GB storage, lower THD+N, different PCBA/software version, and 2h longer play time were not copied into this row. Corrected QP1-only/shared-manual values: SoC and RAM remain blank because the combined QP1/QP1R manual does not identify processor/SoC or RAM and no reliable QP1-specific teardown confirms them. AudioHead CES 2015 coverage states the original QP1 operating system is built on Linux, so OS is Custom Linux-based OS. Questyle platform specifications list 40mW at 32 ohms in high gain as common amplifier output context. The combined QP1/QP1R manual specifies a 2.35in IPS LCD at 400 x 360, 134 x 65.2 x 14.5 mm chassis dimensions, and Micro-USB charging/data. Weight is left blank because contemporary published specifications leave weight unspecified and QP1R-oriented weight should not be assigned to QP1. | Data check 2026-12-22: Output impedance filled from the figures already recorded in these notes.",
     "colors": [
       "Space Gray",
       "Golden"
@@ -15642,7 +15758,7 @@
     "balancedOutputType": "2.5mm",
     "sePowerLoad": "32 ohms",
     "balPowerLoad": "32 ohms",
-    "seOutputImpedanceOhm": "",
+    "seOutputImpedanceOhm": "0.26",
     "balOutputImpedanceOhm": "",
     "displaySize": "2.4in",
     "weight": "195g",
@@ -15666,8 +15782,8 @@
         "url": "https://www.ebay.com/p/11037702956"
       }
     ],
-    "lastUpdated": "2026-07-25T00:00:00+08:00",
-    "lastUpdatedCommit": "bf3b98620f2d6108b10d707cb130ef65ef24fcde",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -15695,7 +15811,7 @@
     "sourceUrl": "https://www.head-fi.org/showcase/cayin-n5-dsd-lossless-music-player.20879/reviews",
     "sourceType": "Review",
     "verificationStatus": "Verified - Review",
-    "notes": "Verified - Review/spec listing: exact Cayin N5 Head-Fi listing verifies 2.5mm balanced phones output at 300mW + 300mW at 32 ohms, 3.5mm single-ended phones output at 200mW + 200mW at 32 ohms, 20Hz-20kHz +/-0.2dB and 5Hz-50kHz +/-1dB frequency response, 0.006% headphone THD+N, 108dB dynamic range and SNR, 0.26 ohm SE output impedance, 2.0V line out at 10k ohms, 0.005% line-out THD+N, 4200mAh 3.7V lithium-polymer battery, about 9h playback, 3h charging with 2A charger, 16-300 ohm recommended headphone impedance, 111 x 64 x 16.4 mm dimensions, 195g net weight, native DSD64/128 for DSF/DFF/SACD ISO, local APE/FLAC/WAV/AIFF up to 24-bit/192kHz, ALAC/WMA/AAC/MP3 support, and USB DAC mode with DoP DSD64 and PCM up to 24-bit/192kHz. N5ii and N5iiS specifications were not merged into this row. Additional sourced decisions: Headfonics identifies the original N5 processing architecture as Ingenic JZ4760B with SA2000 processing, shared broadly with Cayin N6. OS is structured as Cayin proprietary OS because the original N5 uses Cayin upgradeable proprietary player software rather than Android or HiBy OS. RAM remains blank because Cayin did not publish capacity and no reliable teardown was found. AV Watch launch coverage identifies the DAC as AKM AK4490EQ. The original N5 is treated as Gold based on Headfonics comparison with later N5ii finishes; no reliable evidence of multiple original N5 retail colors was found. Headfonics documents a 2.4in 400 x 360 IPS TFT display and USB 3.0 Micro-B port with backward compatibility for ordinary Micro-USB 2.0 cables. Drop listing documents two microSD slots up to 128GB each, so Storage Expansion Max is 256GB total. MSRP USD uses 345 from Headfonics exact-model review price; Headfonia contemporaneous review notes Amazon availability around 319 USD, treated as street pricing rather than launch MSRP.",
+    "notes": "Verified - Review/spec listing: exact Cayin N5 Head-Fi listing verifies 2.5mm balanced phones output at 300mW + 300mW at 32 ohms, 3.5mm single-ended phones output at 200mW + 200mW at 32 ohms, 20Hz-20kHz +/-0.2dB and 5Hz-50kHz +/-1dB frequency response, 0.006% headphone THD+N, 108dB dynamic range and SNR, 0.26 ohm SE output impedance, 2.0V line out at 10k ohms, 0.005% line-out THD+N, 4200mAh 3.7V lithium-polymer battery, about 9h playback, 3h charging with 2A charger, 16-300 ohm recommended headphone impedance, 111 x 64 x 16.4 mm dimensions, 195g net weight, native DSD64/128 for DSF/DFF/SACD ISO, local APE/FLAC/WAV/AIFF up to 24-bit/192kHz, ALAC/WMA/AAC/MP3 support, and USB DAC mode with DoP DSD64 and PCM up to 24-bit/192kHz. N5ii and N5iiS specifications were not merged into this row. Additional sourced decisions: Headfonics identifies the original N5 processing architecture as Ingenic JZ4760B with SA2000 processing, shared broadly with Cayin N6. OS is structured as Cayin proprietary OS because the original N5 uses Cayin upgradeable proprietary player software rather than Android or HiBy OS. RAM remains blank because Cayin did not publish capacity and no reliable teardown was found. AV Watch launch coverage identifies the DAC as AKM AK4490EQ. The original N5 is treated as Gold based on Headfonics comparison with later N5ii finishes; no reliable evidence of multiple original N5 retail colors was found. Headfonics documents a 2.4in 400 x 360 IPS TFT display and USB 3.0 Micro-B port with backward compatibility for ordinary Micro-USB 2.0 cables. Drop listing documents two microSD slots up to 128GB each, so Storage Expansion Max is 256GB total. MSRP USD uses 345 from Headfonics exact-model review price; Headfonia contemporaneous review notes Amazon availability around 319 USD, treated as street pricing rather than launch MSRP. | Data check 2026-12-22: Output impedance filled from the figures already recorded in these notes.",
     "colors": [
       "Gold"
     ],
@@ -15746,7 +15862,7 @@
     "balancedOutputType": "",
     "sePowerLoad": "32 ohms",
     "balPowerLoad": "",
-    "seOutputImpedanceOhm": "",
+    "seOutputImpedanceOhm": "0.26",
     "balOutputImpedanceOhm": "",
     "displaySize": "2.4in",
     "weight": "223g",
@@ -15765,8 +15881,8 @@
     "officialUrl": "",
     "officialStoreUrl": "",
     "buyLinks": [],
-    "lastUpdated": "2026-07-25T00:00:00+08:00",
-    "lastUpdatedCommit": "bf3b98620f2d6108b10d707cb130ef65ef24fcde",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -15790,7 +15906,7 @@
     "sourceUrl": "https://avgearshop.com/cayin-n6.html",
     "sourceType": "Review",
     "verificationStatus": "Verified - Review",
-    "notes": "Verified - Web/Official support: exact Cayin N6 product listing verifies Sharp 2.4in IPS screen, dual TI PCM1792 DAC chips, TI PGA2311 volume control, three TCXO clocks, USB DAC mode over asynchronous USB 2.0, 3.5mm headphone output, 3.5mm line out, 3.5mm digital coaxial out, 220mW + 220mW maximum output power at 32 ohms, 20Hz-20kHz +/-0.2dB and 5Hz-50kHz +/-1dB frequency response, THD <0.005%, SNR >109dB A-weighted, 110dB dynamic range, 0.26 ohm output impedance, 1.7V line out at 10k ohms, coaxial output at 0.5V into 75 ohms / 1.0V no load, MP3/AAC/APE/WAV/FLAC up to 24-bit/192kHz, native DSD64/128 and SACD ISO hardware decoding, 8GB internal memory, microSD expansion up to 128GB, 5600mAh 3.7V lithium-ion battery, 7-8h battery life, 3h charge time, aircraft-grade aluminum alloy chassis with carbon-fiber backing, 72 x 126 x 19.7 mm dimensions, and 223g weight. Cayin USB Audio Driver support table is retained as official exact-model provenance for USB DAC support: https://en.cayin.cn/drive/9/18/568.html MSRP USD uses 620 from Headfonics exact-model review price of $619.99; Japanese distributor listing shows local launch/list price of 99,800 yen tax-included, and another contemporaneous review noted common sale pricing around $619.",
+    "notes": "Verified - Web/Official support: exact Cayin N6 product listing verifies Sharp 2.4in IPS screen, dual TI PCM1792 DAC chips, TI PGA2311 volume control, three TCXO clocks, USB DAC mode over asynchronous USB 2.0, 3.5mm headphone output, 3.5mm line out, 3.5mm digital coaxial out, 220mW + 220mW maximum output power at 32 ohms, 20Hz-20kHz +/-0.2dB and 5Hz-50kHz +/-1dB frequency response, THD <0.005%, SNR >109dB A-weighted, 110dB dynamic range, 0.26 ohm output impedance, 1.7V line out at 10k ohms, coaxial output at 0.5V into 75 ohms / 1.0V no load, MP3/AAC/APE/WAV/FLAC up to 24-bit/192kHz, native DSD64/128 and SACD ISO hardware decoding, 8GB internal memory, microSD expansion up to 128GB, 5600mAh 3.7V lithium-ion battery, 7-8h battery life, 3h charge time, aircraft-grade aluminum alloy chassis with carbon-fiber backing, 72 x 126 x 19.7 mm dimensions, and 223g weight. Cayin USB Audio Driver support table is retained as official exact-model provenance for USB DAC support: https://en.cayin.cn/drive/9/18/568.html MSRP USD uses 620 from Headfonics exact-model review price of $619.99; Japanese distributor listing shows local launch/list price of 99,800 yen tax-included, and another contemporaneous review noted common sale pricing around $619. | Data check 2026-12-22: Output impedance filled from the figures already recorded in these notes.",
     "colors": [],
     "images": [
       {
@@ -16138,6 +16254,7 @@
     "bluetoothCodecs": [
       "UAT",
       "LDAC",
+      "aptX HD",
       "aptX",
       "AAC",
       "SBC"
@@ -16210,7 +16327,7 @@
     "sourceUrl": "https://store.hiby.com/products/hiby-r6-pro-max",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official HiBy product/store lineage and exact-model Headfonics/Twister6 technical specifications. | Official page confirms 425g weight, 147.45 x 75.2 x 21.8 mm dimensions, and 10h 3.5mm / 9h 4.4mm runtime. MSRP USD uses the official store/listed standard-model price of 799. Official standard R6 Pro Max power ratings: 3.5mm single-ended headphone output 179mW into 32 ohms with 2.39Vrms maximum voltage swing. Official standard R6 Pro Max balanced rating: 4.4mm balanced headphone output 697mW into 32 ohms with 4.72Vrms maximum voltage swing. These output-power values apply to the standard R6 Pro Max, not the separately tuned 10th Anniversary Edition. Streaming Services reflects open Android 12 with unrestricted third-party app installation rather than fixed embedded services. | Data check 2026-12-22: DSD Max corrected to DSD1024 and MQA to TRUE: the official page and HiFiGo both list DSD1024 and MQA 16x unfolding.",
+    "notes": "Verified - Official HiBy product/store lineage and exact-model Headfonics/Twister6 technical specifications. | Official page confirms 425g weight, 147.45 x 75.2 x 21.8 mm dimensions, and 10h 3.5mm / 9h 4.4mm runtime. MSRP USD uses the official store/listed standard-model price of 799. Official standard R6 Pro Max power ratings: 3.5mm single-ended headphone output 179mW into 32 ohms with 2.39Vrms maximum voltage swing. Official standard R6 Pro Max balanced rating: 4.4mm balanced headphone output 697mW into 32 ohms with 4.72Vrms maximum voltage swing. These output-power values apply to the standard R6 Pro Max, not the separately tuned 10th Anniversary Edition. Streaming Services reflects open Android 12 with unrestricted third-party app installation rather than fixed embedded services. | Data check 2026-12-22: DSD Max corrected to DSD1024 and MQA to TRUE: the official page and HiFiGo both list DSD1024 and MQA 16x unfolding. | Data check 2026-12-22: aptX HD added per the official guide (https://guide.hiby.com/en/docs/products/audio_player/hiby_r6promax/guide).",
     "colors": [],
     "images": [
       {
@@ -16362,8 +16479,8 @@
     "balancedOutputType": "4.4mm",
     "sePowerLoad": "16 ohms",
     "balPowerLoad": "32 ohms",
-    "seOutputImpedanceOhm": "",
-    "balOutputImpedanceOhm": "",
+    "seOutputImpedanceOhm": "0.6",
+    "balOutputImpedanceOhm": "1.1",
     "displaySize": "5.0in",
     "weight": "229g",
     "dimensions": "123 x 74.5 x 17.5 mm",
@@ -16398,8 +16515,8 @@
         "url": "https://bloomaudio.com/products/ibasso-dx260mk2"
       }
     ],
-    "lastUpdated": "2026-07-23T03:17:38.580Z",
-    "lastUpdatedCommit": "43ec4695c444866b7a20731ab85adfe5b916ad31",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -16415,7 +16532,7 @@
     "sourceUrl": "https://ibasso.com/uploadfiles/download/DX260MK2usermanual.pdf",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official/Review: iBasso DX260 MK2 user manual specification table verifies 3.5mm PO with 1/2/3Vrms low/mid/high gain, 525mW at 16 ohms, 10Hz-75kHz -1dB frequency response, 128dB S/N and dynamic range, -115dB / 0.00017% THD+N at 1kHz, 1uV noise floor, 118dB crosstalk, and 0.6 ohm output impedance; 4.4mm PO with 2/4/6Vrms low/mid/high gain, 1015mW at 32 ohms, 10Hz-75kHz -1dB frequency response, 133dB S/N and dynamic range, -121dB / 0.000089% THD+N at 1kHz, 1uV noise floor, -145dB crosstalk, and 1.1 ohm output impedance; 3.5mm line out at 2Vrms; 4.4mm line out at 4Vrms; and average play time of 14h PO low gain, 11.5h PO high gain, and 26h line out with about 2.5h charging time. Official DX260 MK2 product page lists $949 regular price. Exact-model Moonstar review verifies Android 13 / Mango OS dual system, 11nm Snapdragon 665, Blue Silver / White Silver colors, Sharp 5.0in 1080 x 1920 on-cell touch panel, USB 3.1, 4GB LPDDR4X RAM, 128GB UFS storage, 4400mAh 3.8V user-replaceable Li-Polymer battery, QC3.0/PD3.0 charging, 123 x 74.5 x 17.5 mm dimensions, 229g weight, microSD up to 2TB, Bluetooth 5.0 codecs, 2.4GHz/5GHz Wi-Fi, 32-bit/768kHz bit-perfect playback, native DSD512, and USB/coax digital output limits. Structured runtime uses the maximum stated 26h line-out figure while this note preserves the split. Streaming Services: iBasso firmware/downloads confirm Android 13 for the DX260 MK2, and exact-model coverage states Android 13 can install streaming apps while system-level Non-SRC applies to third-party music apps; Mango OS remains the local-playback focused mode.",
+    "notes": "Verified - Official/Review: iBasso DX260 MK2 user manual specification table verifies 3.5mm PO with 1/2/3Vrms low/mid/high gain, 525mW at 16 ohms, 10Hz-75kHz -1dB frequency response, 128dB S/N and dynamic range, -115dB / 0.00017% THD+N at 1kHz, 1uV noise floor, 118dB crosstalk, and 0.6 ohm output impedance; 4.4mm PO with 2/4/6Vrms low/mid/high gain, 1015mW at 32 ohms, 10Hz-75kHz -1dB frequency response, 133dB S/N and dynamic range, -121dB / 0.000089% THD+N at 1kHz, 1uV noise floor, -145dB crosstalk, and 1.1 ohm output impedance; 3.5mm line out at 2Vrms; 4.4mm line out at 4Vrms; and average play time of 14h PO low gain, 11.5h PO high gain, and 26h line out with about 2.5h charging time. Official DX260 MK2 product page lists $949 regular price. Exact-model Moonstar review verifies Android 13 / Mango OS dual system, 11nm Snapdragon 665, Blue Silver / White Silver colors, Sharp 5.0in 1080 x 1920 on-cell touch panel, USB 3.1, 4GB LPDDR4X RAM, 128GB UFS storage, 4400mAh 3.8V user-replaceable Li-Polymer battery, QC3.0/PD3.0 charging, 123 x 74.5 x 17.5 mm dimensions, 229g weight, microSD up to 2TB, Bluetooth 5.0 codecs, 2.4GHz/5GHz Wi-Fi, 32-bit/768kHz bit-perfect playback, native DSD512, and USB/coax digital output limits. Structured runtime uses the maximum stated 26h line-out figure while this note preserves the split. Streaming Services: iBasso firmware/downloads confirm Android 13 for the DX260 MK2, and exact-model coverage states Android 13 can install streaming apps while system-level Non-SRC applies to third-party music apps; Mango OS remains the local-playback focused mode. | Data check 2026-12-22: Output impedance filled from the figures already recorded in these notes.",
     "colors": [
       "Blue Silver",
       "White Silver"
@@ -17328,8 +17445,11 @@
     "has5g": false,
     "bluetoothVersion": "5.0",
     "bluetoothCodecs": [
+      "UAT",
       "LDAC",
       "aptX HD",
+      "aptX",
+      "AAC",
       "SBC"
     ],
     "usbDac": true,
@@ -17346,7 +17466,7 @@
     "dimensions": "147.45 x 75.2 x 15 mm",
     "pcmMax": "32-bit/768kHz",
     "dsdMax": "DSD512",
-    "mqa": false,
+    "mqa": true,
     "streamingServices": [
       "TIDAL",
       "Qobuz",
@@ -17357,7 +17477,16 @@
       "YouTube Music",
       "other Android apps"
     ],
-    "playerFeatures": [],
+    "playerFeatures": [
+      {
+        "label": "Gapless Playback",
+        "supported": true
+      },
+      {
+        "label": "M3U Playlists",
+        "supported": true
+      }
+    ],
     "wifiBands": "2.4GHz / 5GHz",
     "usbPort": "USB-C",
     "batteryLifeHours": "12",
@@ -17370,8 +17499,8 @@
         "url": "https://www.lazada.com.ph/products/hiby-r6-pro-ii-2025-audiophile-portable-player-i4885120119.html"
       }
     ],
-    "lastUpdated": "2026-07-20T09:22:44.757Z",
-    "lastUpdatedCommit": "089c7b0f71b01dbd6211f339442c8327b925230e",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -17387,7 +17516,7 @@
     "sourceUrl": "https://store.hiby.com/products/hiby-r6-pro-ii-2025",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: HiBy exact 2025 product page verifies a distinct R6 Pro II 2025 with Snapdragon 665, Android 12, dual CS4308P DACs, 6GB RAM, 128GB storage, 5000mAh battery, Class A/AB amplification, 147.45 x 75.2 x 15 mm dimensions and 283g weight. Exact-model Headfonics review additionally verifies PCM 32-bit/768kHz, DSD512, Bluetooth 5.0, 3.5mm/4.4mm outputs, USB-C coaxial output, and 632mW balanced output into 32 ohms. Battery runtime is described as mode-dependent in review text, so Battery Life Hours is intentionally blank. Official 2025 single-ended rating: 3.5mm headphone output 165mW into 32 ohms in both Class AB and Class A modes, with 2.3Vrms maximum voltage swing. This 165mW value applies to the 2025 R6 Pro II and should not be copied to the original R6 Pro II row, which has a lower 125mW rating. Official 2025 runtime ratings: up to 12h through 3.5mm in Class AB, 10.5h through 4.4mm in Class AB, 8h through 3.5mm in Class A, and 5.5h through 4.4mm in Class A. Streaming Services reflects open Android 12 with unrestricted third-party app installation rather than fixed embedded services.",
+    "notes": "Verified - Official: HiBy exact 2025 product page verifies a distinct R6 Pro II 2025 with Snapdragon 665, Android 12, dual CS4308P DACs, 6GB RAM, 128GB storage, 5000mAh battery, Class A/AB amplification, 147.45 x 75.2 x 15 mm dimensions and 283g weight. Exact-model Headfonics review additionally verifies PCM 32-bit/768kHz, DSD512, Bluetooth 5.0, 3.5mm/4.4mm outputs, USB-C coaxial output, and 632mW balanced output into 32 ohms. Battery runtime is described as mode-dependent in review text, so Battery Life Hours is intentionally blank. Official 2025 single-ended rating: 3.5mm headphone output 165mW into 32 ohms in both Class AB and Class A modes, with 2.3Vrms maximum voltage swing. This 165mW value applies to the 2025 R6 Pro II and should not be copied to the original R6 Pro II row, which has a lower 125mW rating. Official 2025 runtime ratings: up to 12h through 3.5mm in Class AB, 10.5h through 4.4mm in Class AB, 8h through 3.5mm in Class A, and 5.5h through 4.4mm in Class A. Streaming Services reflects open Android 12 with unrestricted third-party app installation rather than fixed embedded services. | Data check 2026-12-22: MQA corrected to TRUE and Bluetooth codecs completed: the official guide lists MQA 16x and all six codecs (https://guide.hiby.com/en/docs/products/audio_player/hiby_r6proii2025/guide). Player Features (gapless playback, M3U playlists) from HiFi Oasis: https://www.hifioasis.com/dap/hiby-r6-pro-ii/",
     "colors": [
       "Blue",
       "Black"
@@ -17434,6 +17563,7 @@
     "bluetoothCodecs": [
       "UAT",
       "LDAC",
+      "aptX HD",
       "aptX",
       "AAC",
       "SBC"
@@ -17501,7 +17631,7 @@
     "sourceUrl": "https://store.hiby.com/products/hiby-golden-10th-anniversary-set",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: HiBy Golden 10th Anniversary Set page identifies the included standalone DAP as the R6Pro Max 10th Anniversary Edition and explicitly verifies a titanium chassis, dual AD8620 amplification, per-unit engraved code, dual ES9039MS Pro DACs and 8-way independent I/V architecture. These chassis and amplification changes materially distinguish it from the standard R6 Pro Max. MSRP USD stores the $2999 Golden 10th Anniversary Set bundle price because the DAP was sold only inside that limited set of 499 worldwide. A Japanese distributor lists the set release date as 2025-06-27; Release Year is therefore 2025. | MSRP USD is bundle pricing for the Golden 10th Anniversary Set, not standalone DAP pricing. | Exact limited-edition retailer specifications list 3.5mm PO output power as 179mW and 4.4mm PO output power as 697mW; the listing does not state the measurement load, so SE/BAL Power Load remain blank. | Streaming Services reflects open Android 12 with unrestricted third-party app installation rather than fixed embedded services. | Data check 2026-12-22: DSD Max and MQA follow the standard R6 Pro Max official page (DSD1024, MQA 16x unfolding); the anniversary set page does not restate them.",
+    "notes": "Verified - Official: HiBy Golden 10th Anniversary Set page identifies the included standalone DAP as the R6Pro Max 10th Anniversary Edition and explicitly verifies a titanium chassis, dual AD8620 amplification, per-unit engraved code, dual ES9039MS Pro DACs and 8-way independent I/V architecture. These chassis and amplification changes materially distinguish it from the standard R6 Pro Max. MSRP USD stores the $2999 Golden 10th Anniversary Set bundle price because the DAP was sold only inside that limited set of 499 worldwide. A Japanese distributor lists the set release date as 2025-06-27; Release Year is therefore 2025. | MSRP USD is bundle pricing for the Golden 10th Anniversary Set, not standalone DAP pricing. | Exact limited-edition retailer specifications list 3.5mm PO output power as 179mW and 4.4mm PO output power as 697mW; the listing does not state the measurement load, so SE/BAL Power Load remain blank. | Streaming Services reflects open Android 12 with unrestricted third-party app installation rather than fixed embedded services. | Data check 2026-12-22: DSD Max and MQA follow the standard R6 Pro Max official page (DSD1024, MQA 16x unfolding); the anniversary set page does not restate them. | Data check 2026-12-22: aptX HD added per the standard R6 Pro Max guide.",
     "colors": [
       "Gold-Bronze Titanium"
     ],
@@ -17636,7 +17766,7 @@
     "balancedOutputType": "",
     "sePowerLoad": "",
     "balPowerLoad": "",
-    "seOutputImpedanceOhm": "",
+    "seOutputImpedanceOhm": "3",
     "balOutputImpedanceOhm": "",
     "displaySize": "2.4in",
     "weight": "143g",
@@ -17653,8 +17783,8 @@
     "officialUrl": "https://www.astellnkern.com/en/product/view.php?idx=40",
     "officialStoreUrl": "https://www.astellnkern.com/en/product/view.php?idx=40",
     "buyLinks": [],
-    "lastUpdated": "2026-07-20T13:47:30+08:00",
-    "lastUpdatedCommit": "43ec4695c444866b7a20731ab85adfe5b916ad31",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -17666,7 +17796,7 @@
     "sourceUrl": "https://www.astellnkern.com/en/product/view.php?idx=40",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: Astell&Kern AK120 product page confirms $1299 price, Black aluminum body, dual Wolfson WM8740 24-bit DACs, 64GB NAND internal storage, dual microSD slots up to 64GB each, 2350mAh 3.7V Li-Polymer battery, 2.4in 320 x 240 QVGA IPS touchscreen, 59.2 x 89 x 14.4 mm chassis, 143g weight, WAV/AIFF/FLAC/ALAC up to 24-bit/192kHz bit-to-bit decoding, WAV/AIFF/FLAC/ALAC/APE/MP3/AAC/WMA/OGG/DSD format support, 3.5mm headphone output, optical input/output, Micro USB Type-B charging/interface with USB 2.0, firmware upgrades, Windows XP/Vista/7/8 and Mac OS X 10.6.5+ support, and up to 14h playback with about 6.5h charge time. Official output is specified as 1.5Vrms per channel no-load, so mW power fields remain blank. Measurement specs include +/-0.02dB 20Hz-20kHz / +/-0.2dB 10Hz-70kHz frequency response, 113dB SNR, -128dB crosstalk, 0.0008% typical THD+N, 0.0005% IMD SMPTE, 3 ohm output impedance, and 50ps typical clock jitter. 2013 release year is supported by Astell&Kern product-history chronology.",
+    "notes": "Verified - Official: Astell&Kern AK120 product page confirms $1299 price, Black aluminum body, dual Wolfson WM8740 24-bit DACs, 64GB NAND internal storage, dual microSD slots up to 64GB each, 2350mAh 3.7V Li-Polymer battery, 2.4in 320 x 240 QVGA IPS touchscreen, 59.2 x 89 x 14.4 mm chassis, 143g weight, WAV/AIFF/FLAC/ALAC up to 24-bit/192kHz bit-to-bit decoding, WAV/AIFF/FLAC/ALAC/APE/MP3/AAC/WMA/OGG/DSD format support, 3.5mm headphone output, optical input/output, Micro USB Type-B charging/interface with USB 2.0, firmware upgrades, Windows XP/Vista/7/8 and Mac OS X 10.6.5+ support, and up to 14h playback with about 6.5h charge time. Official output is specified as 1.5Vrms per channel no-load, so mW power fields remain blank. Measurement specs include +/-0.02dB 20Hz-20kHz / +/-0.2dB 10Hz-70kHz frequency response, 113dB SNR, -128dB crosstalk, 0.0008% typical THD+N, 0.0005% IMD SMPTE, 3 ohm output impedance, and 50ps typical clock jitter. 2013 release year is supported by Astell&Kern product-history chronology. | Data check 2026-12-22: Output impedance filled from the figures already recorded in these notes.",
     "colors": [
       "Black"
     ],
@@ -18282,7 +18412,7 @@
     "balancedOutputType": "",
     "sePowerLoad": "",
     "balPowerLoad": "",
-    "seOutputImpedanceOhm": "",
+    "seOutputImpedanceOhm": "2",
     "balOutputImpedanceOhm": "",
     "displaySize": "3.1in",
     "weight": "93g",
@@ -18299,8 +18429,8 @@
     "officialUrl": "https://www.astellnkern.com/en/product/view.php?idx=39",
     "officialStoreUrl": "https://www.astellnkern.com/en/product/view.php?idx=39",
     "buyLinks": [],
-    "lastUpdated": "2026-07-23T00:00:00+08:00",
-    "lastUpdatedCommit": "25c558d8646de64396e1590c6ba4cf9ac6caf705",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -18320,7 +18450,7 @@
     "sourceUrl": "https://www.astellnkern.com/en/product/view.php?idx=39",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: Astell&Kern AK Jr product page confirms $499 price, Sleek Silver aluminum body, 3.1in 240 x 400 WQVGA touchscreen, WAV/FLAC/WMA/MP3/OGG/APE/AAC/ALAC/AIFF/DFF/DSF format support, FLAC/WAV/ALAC/AIFF 8kHz-192kHz at 8/16/24-bit, DSD64 stereo converted to PCM, 1.95Vrms output level, single Wolfson WM8740 DAC, bit-to-bit decoding up to 24-bit/192kHz, USB Micro-B input for charging/data transfer with UMS mode, 3.5mm PHONES output, 52.9 x 117 x 8.9 mm dimensions, 93g weight, firmware upgrades by file copy, 0.04dB 20Hz-20kHz / 0.3dB 20Hz-70kHz frequency response, 112dB SNR, 120dB crosstalk, 0.005% THD+N, 0.0006% IMD SMPTE, 2 ohm output impedance, 50ps clock jitter, 1450mAh 3.7V Li-Polymer battery, 64GB NAND storage, one microSD slot up to 64GB, and Windows XP/7/8 plus Mac OS X 10.7+ support. Official output is specified as 1.95Vrms with no impedance load, so mW power fields are blank. The official specs do not list Bluetooth, Wi-Fi, cellular, balanced output, USB DAC, line out, coax out, optical out, MQA, RAM, or SoC, so those fields remain blank or false as applicable. Battery Life Hours uses the exact-model retailer rating of up to 8h playback; Astell&Kern official specs publish the 1450mAh battery but not runtime. Exact reviews report roughly 6-8h, with Headfonia measuring 7h 33m mixed-format playback and about 5h 5m for DSD.",
+    "notes": "Verified - Official: Astell&Kern AK Jr product page confirms $499 price, Sleek Silver aluminum body, 3.1in 240 x 400 WQVGA touchscreen, WAV/FLAC/WMA/MP3/OGG/APE/AAC/ALAC/AIFF/DFF/DSF format support, FLAC/WAV/ALAC/AIFF 8kHz-192kHz at 8/16/24-bit, DSD64 stereo converted to PCM, 1.95Vrms output level, single Wolfson WM8740 DAC, bit-to-bit decoding up to 24-bit/192kHz, USB Micro-B input for charging/data transfer with UMS mode, 3.5mm PHONES output, 52.9 x 117 x 8.9 mm dimensions, 93g weight, firmware upgrades by file copy, 0.04dB 20Hz-20kHz / 0.3dB 20Hz-70kHz frequency response, 112dB SNR, 120dB crosstalk, 0.005% THD+N, 0.0006% IMD SMPTE, 2 ohm output impedance, 50ps clock jitter, 1450mAh 3.7V Li-Polymer battery, 64GB NAND storage, one microSD slot up to 64GB, and Windows XP/7/8 plus Mac OS X 10.7+ support. Official output is specified as 1.95Vrms with no impedance load, so mW power fields are blank. The official specs do not list Bluetooth, Wi-Fi, cellular, balanced output, USB DAC, line out, coax out, optical out, MQA, RAM, or SoC, so those fields remain blank or false as applicable. Battery Life Hours uses the exact-model retailer rating of up to 8h playback; Astell&Kern official specs publish the 1450mAh battery but not runtime. Exact reviews report roughly 6-8h, with Headfonia measuring 7h 33m mixed-format playback and about 5h 5m for DSD. | Data check 2026-12-22: Output impedance filled from the figures already recorded in these notes.",
     "colors": [
       "Sleek Silver"
     ],
@@ -19770,8 +19900,8 @@
     "balancedOutputType": "2.5mm/4.4mm",
     "sePowerLoad": "",
     "balPowerLoad": "",
-    "seOutputImpedanceOhm": "",
-    "balOutputImpedanceOhm": "",
+    "seOutputImpedanceOhm": "1",
+    "balOutputImpedanceOhm": "1.5",
     "displaySize": "5.0in",
     "weight": "280g",
     "dimensions": "77 x 137.2 x 19.9 mm",
@@ -19790,8 +19920,8 @@
     "officialUrl": "https://www.astellnkern.com/en/product/view.php?idx=1",
     "officialStoreUrl": "https://www.astellnkern.com/en/product/view.php?idx=1",
     "buyLinks": [],
-    "lastUpdated": "2026-07-20T13:47:30+08:00",
-    "lastUpdatedCommit": "43ec4695c444866b7a20731ab85adfe5b916ad31",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -19807,7 +19937,7 @@
     "sourceUrl": "https://www.astellnkern.com/en/product/view.php?idx=1",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: Astell&Kern SE180 product page confirms SE180 as the first DAC-interchangeable A&futura DAP, Moon Silver aluminum body, 5.0in 1920 x 1080 FHD display, WAV/FLAC/WMA/MP3/OGG/APE/AAC/ALAC/AIFF/DFF/DSF/MQA format support, MQA playback from Tidal Masters, local files, external USB and ripped MQA-CD, USB Type-C input for PC/Mac, 9V/1.67A or 5V/2A charging, 802.11 b/g/n 2.4GHz Wi-Fi, Bluetooth 5.0 with A2DP/AVRCP/aptX HD/LDAC, OTA firmware upgrades, 3800mAh battery, about 5h standard charge / 3h fast charge, 256GB NAND storage, one microSD slot up to 1TB, Windows 8/10 and Mac OS X 10.7+ support, 25ps typical clock jitter, and 800 femtosecond reference clock jitter. Body dimensions are 77 x 129.2 x 19.9 mm alone and 77 x 137.2 x 19.9 mm combined with a module; structured Dimensions uses the combined DAP configuration. Official SE180 body weight is 280g, while SEM1 module weight is 100g; structured Weight uses the body weight and notes preserve module weight. Bundled SEM1 module confirms ESS ES9038PRO single DAC, 3.5mm unbalanced plus 2.5mm/4.4mm balanced outputs, PCM 32-bit/384kHz bit-to-bit playback, native DSD256, about 10.5h playback, output impedance of 1 ohm SE / 1.5 ohm balanced, and no-load output levels of 3Vrms SE / 6Vrms balanced in high gain. Structured mW fields remain blank because official output is specified in no-load Vrms.",
+    "notes": "Verified - Official: Astell&Kern SE180 product page confirms SE180 as the first DAC-interchangeable A&futura DAP, Moon Silver aluminum body, 5.0in 1920 x 1080 FHD display, WAV/FLAC/WMA/MP3/OGG/APE/AAC/ALAC/AIFF/DFF/DSF/MQA format support, MQA playback from Tidal Masters, local files, external USB and ripped MQA-CD, USB Type-C input for PC/Mac, 9V/1.67A or 5V/2A charging, 802.11 b/g/n 2.4GHz Wi-Fi, Bluetooth 5.0 with A2DP/AVRCP/aptX HD/LDAC, OTA firmware upgrades, 3800mAh battery, about 5h standard charge / 3h fast charge, 256GB NAND storage, one microSD slot up to 1TB, Windows 8/10 and Mac OS X 10.7+ support, 25ps typical clock jitter, and 800 femtosecond reference clock jitter. Body dimensions are 77 x 129.2 x 19.9 mm alone and 77 x 137.2 x 19.9 mm combined with a module; structured Dimensions uses the combined DAP configuration. Official SE180 body weight is 280g, while SEM1 module weight is 100g; structured Weight uses the body weight and notes preserve module weight. Bundled SEM1 module confirms ESS ES9038PRO single DAC, 3.5mm unbalanced plus 2.5mm/4.4mm balanced outputs, PCM 32-bit/384kHz bit-to-bit playback, native DSD256, about 10.5h playback, output impedance of 1 ohm SE / 1.5 ohm balanced, and no-load output levels of 3Vrms SE / 6Vrms balanced in high gain. Structured mW fields remain blank because official output is specified in no-load Vrms. | Data check 2026-12-22: Output impedance filled from the figures already recorded in these notes.",
     "colors": [
       "Moon Silver"
     ],
@@ -22361,7 +22491,7 @@
     "balancedOutputType": "",
     "sePowerLoad": "",
     "balPowerLoad": "",
-    "seOutputImpedanceOhm": "",
+    "seOutputImpedanceOhm": "0.5",
     "balOutputImpedanceOhm": "",
     "displaySize": "2.8in",
     "weight": "78g",
@@ -22378,8 +22508,8 @@
     "officialUrl": "https://support2.cowon.com/contents/dn2/data/C09/PLENUEJ/PLENUE_J_Manual_EN.pdf",
     "officialStoreUrl": "",
     "buyLinks": [],
-    "lastUpdated": "2026-07-20T14:58:19+08:00",
-    "lastUpdatedCommit": "56fb06877532db5a91fdee2bcb96fbcc40e8cd80",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -22395,7 +22525,7 @@
     "sourceUrl": "https://support2.cowon.com/contents/dn2/data/C09/PLENUEJ/PLENUE_J_Manual_EN.pdf",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official/Review: Cowon's exact Plenue J manual is the primary provenance source. Cowon specification material documents 64GB internal storage, microSD up to 128GB, 2.8in touch LCD, 53.2 x 102 x 9.2 mm dimensions, 78g weight and approximately 53h playback. Exact Headfonia and What Hi-Fi coverage confirm a local-playback-only DAP supporting up to 24-bit/192kHz PCM, with 3.5mm single-ended output and no DSD or balanced output. Release Year 2017 follows launch/public availability evidence. Status is Discontinued; Cowon's current storefront no longer offers the player. Conservative manual-based cleanup: SoC and RAM remain blank because Cowon does not publish processor/SoC or RAM and no reliable teardown confirms them. OS is Cowon proprietary OS because Plenue J uses Cowon closed embedded firmware with JetEffect 5 rather than Android or installable apps. Battery mAh remains blank because the official manual only states built-in rechargeable lithium-polymer battery. DAC is recorded generically as 24-bit/192kHz stereo DAC because Cowon confirms a high-quality 24-bit stereo DAC but does not publish chip manufacturer/model. SE Power mW remains blank because Cowon publishes 1Vrms and 0.5 ohm output impedance but no load-rated mW value; calculated mW would require unsupported assumptions. Streaming Services remains blank because Plenue J has no Wi-Fi, Android, or installable applications.",
+    "notes": "Verified - Official/Review: Cowon's exact Plenue J manual is the primary provenance source. Cowon specification material documents 64GB internal storage, microSD up to 128GB, 2.8in touch LCD, 53.2 x 102 x 9.2 mm dimensions, 78g weight and approximately 53h playback. Exact Headfonia and What Hi-Fi coverage confirm a local-playback-only DAP supporting up to 24-bit/192kHz PCM, with 3.5mm single-ended output and no DSD or balanced output. Release Year 2017 follows launch/public availability evidence. Status is Discontinued; Cowon's current storefront no longer offers the player. Conservative manual-based cleanup: SoC and RAM remain blank because Cowon does not publish processor/SoC or RAM and no reliable teardown confirms them. OS is Cowon proprietary OS because Plenue J uses Cowon closed embedded firmware with JetEffect 5 rather than Android or installable apps. Battery mAh remains blank because the official manual only states built-in rechargeable lithium-polymer battery. DAC is recorded generically as 24-bit/192kHz stereo DAC because Cowon confirms a high-quality 24-bit stereo DAC but does not publish chip manufacturer/model. SE Power mW remains blank because Cowon publishes 1Vrms and 0.5 ohm output impedance but no load-rated mW value; calculated mW would require unsupported assumptions. Streaming Services remains blank because Plenue J has no Wi-Fi, Android, or installable applications. | Data check 2026-12-22: Output impedance filled from the figures already recorded in these notes.",
     "colors": [
       "Misty Ocean",
       "Jupiter Gold"
@@ -22663,7 +22793,7 @@
     "balancedOutputType": "",
     "sePowerLoad": "16 ohms",
     "balPowerLoad": "",
-    "seOutputImpedanceOhm": "",
+    "seOutputImpedanceOhm": "3",
     "balOutputImpedanceOhm": "",
     "displaySize": "3.7in",
     "weight": "170g",
@@ -22680,8 +22810,8 @@
     "officialUrl": "https://support2.cowon.com/contents/dn2/data/C09/PLENUEM/PLENUE_M_1.1_EN_manual.pdf",
     "officialStoreUrl": "",
     "buyLinks": [],
-    "lastUpdated": "2026-07-20T16:58:09+08:00",
-    "lastUpdatedCommit": "c3a0ed8dad3c5dfcafdd967e730f002af3733021",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -22697,7 +22827,7 @@
     "sourceUrl": "https://support2.cowon.com/contents/dn2/data/C09/PLENUEM/PLENUE_M_1.1_EN_manual.pdf",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official/Review: Cowon's exact Plenue M manual is the primary provenance source. Its published specification table lists 64GB internal storage plus microSD, 3.7in AMOLED display, ARM Cortex-A9 1.2GHz dual-core CPU, 64.5 x 114.3 x 13.4 mm dimensions, 170g weight, 3000mAh battery and approximately 10h playback. Exact Headfonics coverage identifies the PCM1795 DAC, 3.5mm headphone/optical output and USB DAC function. Secondary exact-model review evidence is used where the archived manual's audio table is incomplete in search indexing. Status is Discontinued. Cowon manual documents a fixed playback interface and firmware-upgrade process with no third-party application platform; OS is recorded as Cowon proprietary OS rather than Android. RAM remains blank because Cowon publishes the ARM Cortex-A9 dual-core processor and 64GB storage but not installed RAM, and no reliable teardown confirms it. Mynavi reports 2Vrms output with 3 ohm output impedance; structured SE Power mW uses 250mW into 16 ohms, with approximately 125mW into 32 ohms retained only in Notes. Mynavi identifies the exact model PM-64G-SL in Titanium Silver; Plenue 1 or Plenue M2 color options are not copied here. Streaming Services remains blank because Plenue M has no Wi-Fi, cellular connectivity, Android app support, or onboard streaming platform. Storage Expansion Max is set to the documented 128GB microSDXC support; later reports of successful 200GB use are not used as the supported maximum.",
+    "notes": "Verified - Official/Review: Cowon's exact Plenue M manual is the primary provenance source. Its published specification table lists 64GB internal storage plus microSD, 3.7in AMOLED display, ARM Cortex-A9 1.2GHz dual-core CPU, 64.5 x 114.3 x 13.4 mm dimensions, 170g weight, 3000mAh battery and approximately 10h playback. Exact Headfonics coverage identifies the PCM1795 DAC, 3.5mm headphone/optical output and USB DAC function. Secondary exact-model review evidence is used where the archived manual's audio table is incomplete in search indexing. Status is Discontinued. Cowon manual documents a fixed playback interface and firmware-upgrade process with no third-party application platform; OS is recorded as Cowon proprietary OS rather than Android. RAM remains blank because Cowon publishes the ARM Cortex-A9 dual-core processor and 64GB storage but not installed RAM, and no reliable teardown confirms it. Mynavi reports 2Vrms output with 3 ohm output impedance; structured SE Power mW uses 250mW into 16 ohms, with approximately 125mW into 32 ohms retained only in Notes. Mynavi identifies the exact model PM-64G-SL in Titanium Silver; Plenue 1 or Plenue M2 color options are not copied here. Streaming Services remains blank because Plenue M has no Wi-Fi, cellular connectivity, Android app support, or onboard streaming platform. Storage Expansion Max is set to the documented 128GB microSDXC support; later reports of successful 200GB use are not used as the supported maximum. | Data check 2026-12-22: Output impedance filled from the figures already recorded in these notes.",
     "colors": [
       "Titanium Silver"
     ],
@@ -22748,7 +22878,7 @@
     "balancedOutputType": "",
     "sePowerLoad": "",
     "balPowerLoad": "",
-    "seOutputImpedanceOhm": "",
+    "seOutputImpedanceOhm": "1",
     "balOutputImpedanceOhm": "",
     "displaySize": "3.7in",
     "weight": "188g",
@@ -22765,8 +22895,8 @@
     "officialUrl": "https://support2.cowon.com/contents/dn2/data/C09/PLENUEM2/PLENUE_M2_1.1_EN_manual.pdf",
     "officialStoreUrl": "",
     "buyLinks": [],
-    "lastUpdated": "2026-07-25T00:00:00+08:00",
-    "lastUpdatedCommit": "bf3b98620f2d6108b10d707cb130ef65ef24fcde",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -22802,7 +22932,7 @@
     "sourceUrl": "https://support2.cowon.com/contents/dn2/data/C09/PLENUEM2/PLENUE_M2_1.1_EN_manual.pdf",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official/Review: Cowon's exact Plenue M2 manual is the primary provenance source. Exact Twister6 coverage and manual-derived specifications document the M2 as the successor to Plenue M with 128GB internal storage, microSD expansion, ARM Cortex-A9 1.2GHz dual-core CPU, PCM1795 DAC, 3.7in AMOLED display, 3000mAh battery, approximately 9h playback, 3.5mm headphone/optical output and USB DAC use. Cowon advertised microSD up to 200GB for this model. Release Year 2016 follows its July 2016 launch/public availability. Status is Discontinued. Twister6 describes Plenue M2 as using Cowon closed customized Linux/Unix-based player software rather than Android. RAM remains blank because Cowon does not publish installed RAM and no reliable Plenue M2 teardown confirms it. SE Power mW remains blank because Cowon specifies 2Vrms output and 1 ohm output impedance but no power rating at a stated headphone load; converting Vrms would require unsupported assumptions. Cowon manual lists 188g weight and 69 x 117.3 x 13.4 mm dimensions. Streaming Services remains blank because Plenue M2 has no Wi-Fi, Bluetooth, Android, or installable app platform. MSRP USD uses 899 as an approximate USD-style entry from Cowon's Korean list price of 899,000 KRW for the exact PLENUE M2 128GB model; Japanese launch coverage listed a direct-store price of 84,780 yen tax-included.",
+    "notes": "Verified - Official/Review: Cowon's exact Plenue M2 manual is the primary provenance source. Exact Twister6 coverage and manual-derived specifications document the M2 as the successor to Plenue M with 128GB internal storage, microSD expansion, ARM Cortex-A9 1.2GHz dual-core CPU, PCM1795 DAC, 3.7in AMOLED display, 3000mAh battery, approximately 9h playback, 3.5mm headphone/optical output and USB DAC use. Cowon advertised microSD up to 200GB for this model. Release Year 2016 follows its July 2016 launch/public availability. Status is Discontinued. Twister6 describes Plenue M2 as using Cowon closed customized Linux/Unix-based player software rather than Android. RAM remains blank because Cowon does not publish installed RAM and no reliable Plenue M2 teardown confirms it. SE Power mW remains blank because Cowon specifies 2Vrms output and 1 ohm output impedance but no power rating at a stated headphone load; converting Vrms would require unsupported assumptions. Cowon manual lists 188g weight and 69 x 117.3 x 13.4 mm dimensions. Streaming Services remains blank because Plenue M2 has no Wi-Fi, Bluetooth, Android, or installable app platform. MSRP USD uses 899 as an approximate USD-style entry from Cowon's Korean list price of 899,000 KRW for the exact PLENUE M2 128GB model; Japanese launch coverage listed a direct-store price of 84,780 yen tax-included. | Data check 2026-12-22: Output impedance filled from the figures already recorded in these notes.",
     "colors": [
       "Silver",
       "Brown"
@@ -23321,7 +23451,7 @@
     "balancedOutputType": "",
     "sePowerLoad": "",
     "balPowerLoad": "",
-    "seOutputImpedanceOhm": "",
+    "seOutputImpedanceOhm": "0.5",
     "balOutputImpedanceOhm": "",
     "displaySize": "2.8in",
     "weight": "100g",
@@ -23338,15 +23468,15 @@
     "officialUrl": "https://support2.cowon.com/contents/dn2/data/C09/PLENUEV/PLENUE_V_Manual_EN.pdf",
     "officialStoreUrl": "",
     "buyLinks": [],
-    "lastUpdated": "2026-07-23T00:00:00+08:00",
-    "lastUpdatedCommit": "25c558d8646de64396e1590c6ba4cf9ac6caf705",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [],
     "reviewNotes": "Exact model-specific video review. Head-Fi user reviews were not added. Exact model-specific Z Reviews video was found but not added to review_links because YouTube is not currently an accepted structured review-link source. MSRP USD uses 349 from Korean launch list price of 349,000 KRW; Japanese launch coverage listed open pricing with an expected street price around 34,800 yen before tax.",
     "sourceUrl": "https://support2.cowon.com/contents/dn2/data/C09/PLENUEV/PLENUE_V_Manual_EN.pdf",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official/Secondary: Cowon's exact Plenue V manual is the primary provenance source. Exact model specifications document 64GB internal storage, microSD up to 128GB, 2.8in touch display, CS43131 DAC, 3.5mm single-ended output, 53.4 x 93.1 x 16.7 mm dimensions and 100g weight. Official manual lists approximately 41h MP3 128kbps and 27h 24-bit/96kHz FLAC playback; Battery Life Hours uses 41 as the longest official local-playback figure while high-resolution runtime remains in Notes. High-resolution local playback reaches PCM 24-bit/192kHz and DSD support is documented for the model. Status is Discontinued. Conservative manual-based cleanup: SoC and RAM remain blank because Cowon does not publish processor/SoC or RAM and no reliable teardown confirms them. OS is Cowon proprietary OS because Plenue V uses Cowon closed dedicated player firmware with JetEffect 5, not Android or installable apps. Battery mAh remains blank because the official manual only states built-in rechargeable lithium-polymer battery; unverified 1050mAh aggregator claims are not used. SE Power mW remains blank because Cowon publishes 1.73Vrms and 0.5 ohm output impedance but not a load-rated mW value, and converting Vrms would require unsupported assumptions. Streaming Services remains blank because Plenue V has no Wi-Fi, Android app support, or onboard streaming integration.",
+    "notes": "Verified - Official/Secondary: Cowon's exact Plenue V manual is the primary provenance source. Exact model specifications document 64GB internal storage, microSD up to 128GB, 2.8in touch display, CS43131 DAC, 3.5mm single-ended output, 53.4 x 93.1 x 16.7 mm dimensions and 100g weight. Official manual lists approximately 41h MP3 128kbps and 27h 24-bit/96kHz FLAC playback; Battery Life Hours uses 41 as the longest official local-playback figure while high-resolution runtime remains in Notes. High-resolution local playback reaches PCM 24-bit/192kHz and DSD support is documented for the model. Status is Discontinued. Conservative manual-based cleanup: SoC and RAM remain blank because Cowon does not publish processor/SoC or RAM and no reliable teardown confirms them. OS is Cowon proprietary OS because Plenue V uses Cowon closed dedicated player firmware with JetEffect 5, not Android or installable apps. Battery mAh remains blank because the official manual only states built-in rechargeable lithium-polymer battery; unverified 1050mAh aggregator claims are not used. SE Power mW remains blank because Cowon publishes 1.73Vrms and 0.5 ohm output impedance but not a load-rated mW value, and converting Vrms would require unsupported assumptions. Streaming Services remains blank because Plenue V has no Wi-Fi, Android app support, or onboard streaming integration. | Data check 2026-12-22: Output impedance filled from the figures already recorded in these notes.",
     "colors": [
       "Frozen Silver",
       "Formula Red"
@@ -23785,7 +23915,7 @@
     "balancedOutputType": "",
     "sePowerLoad": "32 ohms",
     "balPowerLoad": "",
-    "seOutputImpedanceOhm": "",
+    "seOutputImpedanceOhm": "0.18",
     "balOutputImpedanceOhm": "",
     "displaySize": "3in",
     "weight": "135g",
@@ -23804,8 +23934,8 @@
     "officialUrl": "https://www.shanling.com/product/4409",
     "officialStoreUrl": "https://www.shanling.com/product/4409",
     "buyLinks": [],
-    "lastUpdated": "2026-07-17T19:21:45+08:00",
-    "lastUpdatedCommit": "56029576bc4cf698dff22a75cadd950ac8ad5e77",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -23825,7 +23955,7 @@
     "sourceUrl": "https://www.shanling.com/product/4409",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official/Review: Shanling M5 official product/spec image plus matching English spec references from Head-Fi, Head-Fi Showcase, and StereoNET verify Black/Grey/Deep Sky Grey/Honey Copper/Royal Blue colors, 57 x 13.8 x 120 mm dimensions, about 135g weight, 3in 480 x 800 IPS display, DSF/DFF/ISO/APE/FLAC/ALAC/WMA/AAC/OGG/MP3/WAV/AIFF format support, sample rates 44.1kHz-192kHz, 1.3Vrms output level, AKM AK4490 DAC, AD8610 voltage amplifier, BUF634 current amplifier, JRC MUSE8920 low-pass filter, decoding up to 384kHz/32-bit, Micro-B USB for data transfer and charging, 3.5mm headphone output, 3.5mm line/coaxial output, 300mW at 32 ohms and 20mW at 300 ohms output power, 0.18 ohm output impedance, 20Hz-20kHz -0.2dB frequency response, THD below 0.003%, SNR over 105dB, 110dB dynamic range, 30ps typical clock jitter, 200 femtosecond reference clock jitter, 3400mAh battery, microSD/TF up to 128GB, and Windows/Mac support. Shanling's official downloadable M5 manual confirms 5V/2A adapter or USB charging, 4h full charge with 2A adapter, 8h full charge by USB cable, about 10h playback after full charge, 16-300 ohm recommended earphone impedance, external TF up to 128GB, 57 x 13.8 x 120 mm dimensions, and about 135g net weight. English spec sheets are used for the disputed 128GB storage-expansion value because they agree with each other. No balanced output is listed in the supplied specs; prior 2.5mm balanced marking was removed.",
+    "notes": "Verified - Official/Review: Shanling M5 official product/spec image plus matching English spec references from Head-Fi, Head-Fi Showcase, and StereoNET verify Black/Grey/Deep Sky Grey/Honey Copper/Royal Blue colors, 57 x 13.8 x 120 mm dimensions, about 135g weight, 3in 480 x 800 IPS display, DSF/DFF/ISO/APE/FLAC/ALAC/WMA/AAC/OGG/MP3/WAV/AIFF format support, sample rates 44.1kHz-192kHz, 1.3Vrms output level, AKM AK4490 DAC, AD8610 voltage amplifier, BUF634 current amplifier, JRC MUSE8920 low-pass filter, decoding up to 384kHz/32-bit, Micro-B USB for data transfer and charging, 3.5mm headphone output, 3.5mm line/coaxial output, 300mW at 32 ohms and 20mW at 300 ohms output power, 0.18 ohm output impedance, 20Hz-20kHz -0.2dB frequency response, THD below 0.003%, SNR over 105dB, 110dB dynamic range, 30ps typical clock jitter, 200 femtosecond reference clock jitter, 3400mAh battery, microSD/TF up to 128GB, and Windows/Mac support. Shanling's official downloadable M5 manual confirms 5V/2A adapter or USB charging, 4h full charge with 2A adapter, 8h full charge by USB cable, about 10h playback after full charge, 16-300 ohm recommended earphone impedance, external TF up to 128GB, 57 x 13.8 x 120 mm dimensions, and about 135g net weight. English spec sheets are used for the disputed 128GB storage-expansion value because they agree with each other. No balanced output is listed in the supplied specs; prior 2.5mm balanced marking was removed. | Data check 2026-12-22: Output impedance filled from the figures already recorded in these notes.",
     "colors": [
       "Black",
       "Grey",
@@ -24092,7 +24222,16 @@
       "DLNA",
       "AirPlay"
     ],
-    "playerFeatures": [],
+    "playerFeatures": [
+      {
+        "label": "Gapless Playback",
+        "supported": true
+      },
+      {
+        "label": "M3U Playlists",
+        "supported": true
+      }
+    ],
     "wifiBands": "2.4GHz / 5GHz",
     "usbPort": "USB-C",
     "batteryLifeHours": "13.5",
@@ -24100,7 +24239,7 @@
     "officialUrl": "https://store.shanling.com/Q2-Hi-Fi-Portable-Player-pd151167338.html",
     "officialStoreUrl": "https://store.shanling.com/Q2-Hi-Fi-Portable-Player-pd151167338.html",
     "buyLinks": [],
-    "lastUpdated": "2026-08-31T00:00:00+08:00",
+    "lastUpdated": "2026-12-22T00:00:00Z",
     "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [
@@ -24117,7 +24256,7 @@
     "sourceUrl": "https://store.shanling.com/Q2-Hi-Fi-Portable-Player-pd151167338.html",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: Shanling's Q2 product page, official store page, and supplied official launch/specification details confirm Q2 as a compact portable Hi-Res music player and follow-up to Q1 with 80 x 50 x 13.5 mm dimensions plus 14.2 mm at the screen surface, 83g weight, 2.09in 320 x 375 touchscreen, touch wheel controller, Ingenic X2000 processor, in-house MTouch system, four Cirrus Logic CS43131 DAC chips, 1850mAh lithium battery, up to 13.5h battery life single-ended, 3.5mm single-ended and 4.4mm balanced headphone outputs, 3.5mm and 4.4mm line-out, Bluetooth 5.2, two-way Bluetooth with LDAC / aptX HD / aptX / AAC / SBC support, Wi-Fi support for TIDAL Online / DLNA / AirPlay, USB DAC and USB transport functions, microSD support up to 2TB, PCM 32-bit/768kHz and DSD512 playback support, USB DAC Hi-Res support up to 32-bit/384kHz, and Black / Silver / Orange colors. Official high-gain 32-ohm output ratings are 120mW single-ended and 425mW balanced; official output impedance is 1.4 ohms SE and 1.8 ohms balanced. Official launch text lists MSRP as USD 259 / EUR 279 and says Q2 starts shipping to distributors this week. Earlier web reporting and maintainer-supplied screenshots are retained only as supporting context.",
+    "notes": "Verified - Official: Shanling's Q2 product page, official store page, and supplied official launch/specification details confirm Q2 as a compact portable Hi-Res music player and follow-up to Q1 with 80 x 50 x 13.5 mm dimensions plus 14.2 mm at the screen surface, 83g weight, 2.09in 320 x 375 touchscreen, touch wheel controller, Ingenic X2000 processor, in-house MTouch system, four Cirrus Logic CS43131 DAC chips, 1850mAh lithium battery, up to 13.5h battery life single-ended, 3.5mm single-ended and 4.4mm balanced headphone outputs, 3.5mm and 4.4mm line-out, Bluetooth 5.2, two-way Bluetooth with LDAC / aptX HD / aptX / AAC / SBC support, Wi-Fi support for TIDAL Online / DLNA / AirPlay, USB DAC and USB transport functions, microSD support up to 2TB, PCM 32-bit/768kHz and DSD512 playback support, USB DAC Hi-Res support up to 32-bit/384kHz, and Black / Silver / Orange colors. Official high-gain 32-ohm output ratings are 120mW single-ended and 425mW balanced; official output impedance is 1.4 ohms SE and 1.8 ohms balanced. Official launch text lists MSRP as USD 259 / EUR 279 and says Q2 starts shipping to distributors this week. Earlier web reporting and maintainer-supplied screenshots are retained only as supporting context. | Data check 2026-12-22: Player Features (gapless playback, M3U playlists) from HiFi Oasis: https://www.hifioasis.com/dap/shanling-q2/",
     "colors": [
       "Black",
       "Silver",
@@ -24885,8 +25024,8 @@
     "balancedOutputType": "4.4mm",
     "sePowerLoad": "",
     "balPowerLoad": "",
-    "seOutputImpedanceOhm": "",
-    "balOutputImpedanceOhm": "",
+    "seOutputImpedanceOhm": "0.7",
+    "balOutputImpedanceOhm": "1.7",
     "displaySize": "6.0in",
     "weight": "565g",
     "dimensions": "85.7 x 150 x 19.5 mm",
@@ -24921,7 +25060,7 @@
         "url": "https://www.moon-audio.com/products/astell-kern-sp4000t-quad-tube-digital-audio-player"
       }
     ],
-    "lastUpdated": "2026-07-20T12:18:02.596Z",
+    "lastUpdated": "2026-12-22T00:00:00Z",
     "lastUpdatedCommit": "",
     "buyNotes": "Exact current normal-retail SP4000T product page.",
     "reviewLinks": [
@@ -24934,7 +25073,7 @@
     "sourceUrl": "https://www.astellnkern.com/en/product/view.php?idx=177",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: Astell&Kern SP4000T specifications confirm $3300 price, model PPF52, Silver and Copper body colors with stainless-steel/copper body material, 6in 2160 x 1080 touchscreen, octa-core CPU, 256GB NAND storage, one microSD slot up to 1.5TB, AKM4191EQ x2 + AKM4499EX x2 DAC architecture, RAYTHEON JAN6418 x4 quad vacuum tubes, 7450mAh 3.8V Li-Polymer battery, USB-C input for charging/PC/Mac, 3.5mm unbalanced/optical output, 4.4mm 5-pole balanced output, AK Cradle compatibility, Bluetooth 5.2 with A2DP/AVRCP and aptX HD/LDAC/LHDC/SBC/AAC codecs, 802.11 a/b/g/n/ac/ax Wi-Fi on 2.4/5GHz, OTA firmware updates, PCM 32-bit/768kHz bit-to-bit playback, native DSD512, about 10h playback, about 5h PD3.0 charge time, 565g weight, and 85.7 x 150 x 19.5 mm dimensions. Official output level is 4.2Vrms unbalanced / 8Vrms balanced no-load; mW fields remain blank. Official measurement specs include S/N 124dB unbalanced / 125dB balanced, THD+N 0.0006% unbalanced / 0.0004% balanced, output impedance 0.7 ohm unbalanced / 1.7 ohm balanced, 25ps typical clock jitter, and 200 femtosecond reference clock jitter. The SP4000T is a distinct tube/amp architecture, not the material-only SP4000 Copper. Streaming Services reflects Android 15 with full Google Play Store support, allowing compatible streaming apps to be installed directly; Astell&Kern ADP bypasses Android sample-rate conversion for bit-perfect playback from supported streaming apps.",
+    "notes": "Verified - Official: Astell&Kern SP4000T specifications confirm $3300 price, model PPF52, Silver and Copper body colors with stainless-steel/copper body material, 6in 2160 x 1080 touchscreen, octa-core CPU, 256GB NAND storage, one microSD slot up to 1.5TB, AKM4191EQ x2 + AKM4499EX x2 DAC architecture, RAYTHEON JAN6418 x4 quad vacuum tubes, 7450mAh 3.8V Li-Polymer battery, USB-C input for charging/PC/Mac, 3.5mm unbalanced/optical output, 4.4mm 5-pole balanced output, AK Cradle compatibility, Bluetooth 5.2 with A2DP/AVRCP and aptX HD/LDAC/LHDC/SBC/AAC codecs, 802.11 a/b/g/n/ac/ax Wi-Fi on 2.4/5GHz, OTA firmware updates, PCM 32-bit/768kHz bit-to-bit playback, native DSD512, about 10h playback, about 5h PD3.0 charge time, 565g weight, and 85.7 x 150 x 19.5 mm dimensions. Official output level is 4.2Vrms unbalanced / 8Vrms balanced no-load; mW fields remain blank. Official measurement specs include S/N 124dB unbalanced / 125dB balanced, THD+N 0.0006% unbalanced / 0.0004% balanced, output impedance 0.7 ohm unbalanced / 1.7 ohm balanced, 25ps typical clock jitter, and 200 femtosecond reference clock jitter. The SP4000T is a distinct tube/amp architecture, not the material-only SP4000 Copper. Streaming Services reflects Android 15 with full Google Play Store support, allowing compatible streaming apps to be installed directly; Astell&Kern ADP bypasses Android sample-rate conversion for bit-perfect playback from supported streaming apps. | Data check 2026-12-22: Output impedance filled from the figures already recorded in these notes.",
     "colors": [
       "Silver",
       "Copper"
@@ -25096,7 +25235,16 @@
       "Android apps",
       "Google Play"
     ],
-    "playerFeatures": [],
+    "playerFeatures": [
+      {
+        "label": "Gapless Playback",
+        "supported": true
+      },
+      {
+        "label": "M3U Playlists",
+        "supported": true
+      }
+    ],
     "wifiBands": "2.4GHz / 5GHz",
     "usbPort": "USB-C",
     "batteryLifeHours": "13",
@@ -25113,8 +25261,8 @@
         "url": "https://bloomaudio.com/products/cayin-n7-plus"
       }
     ],
-    "lastUpdated": "2026-07-14T16:27:11+08:00",
-    "lastUpdatedCommit": "950b2a3dfba8ba0d0a0ac8ca3e7a56d05e9ab704",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "Exact current N7+ normal-retail product pages.",
     "reviewLinks": [
       {
@@ -25126,7 +25274,7 @@
     "sourceUrl": "https://en.cayin.cn/features/7/15/717.html",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official/Exact Retail: Cayin's exact N7+ page classifies N7+ as a Pure 1-Bit Android-based Digital Audio Player and lists it separately from N7. The official English page exposes key specifications as product images, so exact current authorized-retailer documentation is used as secondary support for structured values: Snapdragon 665, Android 12, 4GB RAM, 64GB storage plus microSD, 9000mAh battery, 5.0in 1080p display, fully discrete 1-Bit DAC, fully discrete Class A/Class AB amplifier, 3.5mm SE and 4.4mm balanced headphone/line outputs, USB Audio and SPDIF digital connectivity. Exact N7+ listings document 330mW into 32Ω SE and 690mW into 32Ω balanced, with up to 13h playback. N7+ is materially distinct from N7 through revised output power, power management and output-stage implementation. MSRP is the exact-model original $1599 listing price. Source audit pass8 Cayin: exact MusicTeck/Bloom N7+ pages and an exact N7+ specification transcript support 370g weight, 142 x 77.8 x 22.2 mm dimensions, 1TB microSD, Bluetooth 5.0 with LDAC/UAT/AAC/SBC, MQA 16x, PCM 32-bit/768kHz USB DAC support, 330mW SE @32 ohms, 690mW BAL @32 ohms, and battery split of 13h SE Class AB / 11h SE Class A / 10h BAL Class AB / 9h BAL Class A.",
+    "notes": "Verified - Official/Exact Retail: Cayin's exact N7+ page classifies N7+ as a Pure 1-Bit Android-based Digital Audio Player and lists it separately from N7. The official English page exposes key specifications as product images, so exact current authorized-retailer documentation is used as secondary support for structured values: Snapdragon 665, Android 12, 4GB RAM, 64GB storage plus microSD, 9000mAh battery, 5.0in 1080p display, fully discrete 1-Bit DAC, fully discrete Class A/Class AB amplifier, 3.5mm SE and 4.4mm balanced headphone/line outputs, USB Audio and SPDIF digital connectivity. Exact N7+ listings document 330mW into 32Ω SE and 690mW into 32Ω balanced, with up to 13h playback. N7+ is materially distinct from N7 through revised output power, power management and output-stage implementation. MSRP is the exact-model original $1599 listing price. Source audit pass8 Cayin: exact MusicTeck/Bloom N7+ pages and an exact N7+ specification transcript support 370g weight, 142 x 77.8 x 22.2 mm dimensions, 1TB microSD, Bluetooth 5.0 with LDAC/UAT/AAC/SBC, MQA 16x, PCM 32-bit/768kHz USB DAC support, 330mW SE @32 ohms, 690mW BAL @32 ohms, and battery split of 13h SE Class AB / 11h SE Class A / 10h BAL Class AB / 9h BAL Class A. | Data check 2026-12-22: Player Features (gapless playback, M3U playlists) from HiFi Oasis: https://www.hifioasis.com/dap/cayin-n7-plus/",
     "colors": [],
     "images": [
       {
@@ -25645,7 +25793,12 @@
     "dsdMax": "",
     "mqa": null,
     "streamingServices": [],
-    "playerFeatures": [],
+    "playerFeatures": [
+      {
+        "label": "Gapless Playback",
+        "supported": false
+      }
+    ],
     "wifiBands": "",
     "usbPort": "USB-C",
     "batteryLifeHours": "12",
@@ -25661,7 +25814,7 @@
     "sourceUrl": "https://fosiaudio.com/products/dap-neo-mp3-player",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: Fosi Audio's DAP Neo product page confirms a standalone portable music player with one CS43198 DAC, 3.5mm single-ended headphone output rated at 129mW (load not specified), 127dB SNR, 2in 320 x 240 TFT LCD, full-metal CNC housing, weight at or below 75g, and 97 x 47 x 10.6 mm dimensions. It supports Bluetooth with SBC, MP3 / FLAC / WAV / APE / M4A / DSD playback, and up to 12h battery life. The official store lists Galaxy and Obsidian finishes and 16GB or 64GB included memory-card options; these are one model, not separate DAPs or internal storage capacities. A microSD card can be expanded to 256GB. The listed USD 79.99 price is for the selected Galaxy / 16GB option. Fosi's 2026 new-arrivals listing supports the release year. Fosi's official support guide confirms USB-C for charging and data transfer and explicitly says the player does not support Wi-Fi, online music services, or streaming apps: https://support.fosiaudio.com/products/dapneo. The Bluetooth version is not specified in the current official product or support material, so it remains blank. Battery capacity, output-power load, processor, OS, internal storage capacity, and maximum PCM/DSD rates are not specified on the official product page. | Data check 2026-12-22: Display corrected from 2.4in to 2in: the official product page and Headfonics (https://headfonics.com/fosi-audio-dap-neo-review/2/) both list a 2-inch 320 x 240 TFT LCD.",
+    "notes": "Verified - Official: Fosi Audio's DAP Neo product page confirms a standalone portable music player with one CS43198 DAC, 3.5mm single-ended headphone output rated at 129mW (load not specified), 127dB SNR, 2in 320 x 240 TFT LCD, full-metal CNC housing, weight at or below 75g, and 97 x 47 x 10.6 mm dimensions. It supports Bluetooth with SBC, MP3 / FLAC / WAV / APE / M4A / DSD playback, and up to 12h battery life. The official store lists Galaxy and Obsidian finishes and 16GB or 64GB included memory-card options; these are one model, not separate DAPs or internal storage capacities. A microSD card can be expanded to 256GB. The listed USD 79.99 price is for the selected Galaxy / 16GB option. Fosi's 2026 new-arrivals listing supports the release year. Fosi's official support guide confirms USB-C for charging and data transfer and explicitly says the player does not support Wi-Fi, online music services, or streaming apps: https://support.fosiaudio.com/products/dapneo. The Bluetooth version is not specified in the current official product or support material, so it remains blank. Battery capacity, output-power load, processor, OS, internal storage capacity, and maximum PCM/DSD rates are not specified on the official product page. | Data check 2026-12-22: Display corrected from 2.4in to 2in: the official product page and Headfonics (https://headfonics.com/fosi-audio-dap-neo-review/2/) both list a 2-inch 320 x 240 TFT LCD. | Data check 2026-12-22: The official page states there is no gapless playback.",
     "colors": [
       "Galaxy",
       "Obsidian"
@@ -25724,7 +25877,19 @@
     "streamingServices": [],
     "playerFeatures": [
       {
+        "label": "Gapless Playback",
+        "supported": true
+      },
+      {
+        "label": "ReplayGain",
+        "supported": true
+      },
+      {
         "label": "CUE Sheets",
+        "supported": true
+      },
+      {
+        "label": "Lyrics Support",
         "supported": true
       }
     ],
@@ -25746,7 +25911,7 @@
         "affiliate": true
       }
     ],
-    "lastUpdated": "2026-10-21T11:21:59+08:00",
+    "lastUpdated": "2026-12-22T00:00:00Z",
     "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [],
@@ -25754,7 +25919,7 @@
     "sourceUrl": "https://store.hiby.com/products/hiby-rs2-ii",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: HiBy's exact RS2 II product page and embedded specification charts confirm this 2026 successor to RS2 uses an X1600E processor, Linux-based HiByOS, Darwin III R2R DAC architecture, 3500mAh battery, 3.55in 480 x 800 display, two microSD slots supporting up to 2TB each, USB-C 2.0 with USB Audio input/output and S/PDIF coaxial digital output, 3.5mm single-ended headphone/shared line output, and 4.4mm balanced headphone/line output. Official maximum headphone power per channel at 32 ohms is 172.5mW SE and 630mW balanced; nominal figures are 165mW SE and 411.8mW balanced. PCM reaches 32-bit/384kHz, DSD256 is supported, and the chart lists MQA 8x and CUE format support. Wi-Fi and Bluetooth are explicitly None. Official runtime is approximately 9h from 3.5mm or 8h from 4.4mm with screen off and 44.1kHz WAV playback. Dimensions are 91.95 x 62.05 x 18.6 mm. The standard green aluminum-alloy model weighs 156g and is listed at USD 439; the gold limited brass edition weighs 240g and is priced at USD 549, with 500 units worldwide. Both are treated as one model because official material documents chassis, weight, and price differences but no separate audio hardware. HiBy's Oct 19, 2026 launch release confirms the year and describes the OPA1612/OPA1622 amplification: https://www.prnewswire.com/news-releases/hiby-launches-rs2-ii-portable-hi-fi-player-with-flagship-darwin-iii-architecture-302912433.html",
+    "notes": "Verified - Official: HiBy's exact RS2 II product page and embedded specification charts confirm this 2026 successor to RS2 uses an X1600E processor, Linux-based HiByOS, Darwin III R2R DAC architecture, 3500mAh battery, 3.55in 480 x 800 display, two microSD slots supporting up to 2TB each, USB-C 2.0 with USB Audio input/output and S/PDIF coaxial digital output, 3.5mm single-ended headphone/shared line output, and 4.4mm balanced headphone/line output. Official maximum headphone power per channel at 32 ohms is 172.5mW SE and 630mW balanced; nominal figures are 165mW SE and 411.8mW balanced. PCM reaches 32-bit/384kHz, DSD256 is supported, and the chart lists MQA 8x and CUE format support. Wi-Fi and Bluetooth are explicitly None. Official runtime is approximately 9h from 3.5mm or 8h from 4.4mm with screen off and 44.1kHz WAV playback. Dimensions are 91.95 x 62.05 x 18.6 mm. The standard green aluminum-alloy model weighs 156g and is listed at USD 439; the gold limited brass edition weighs 240g and is priced at USD 549, with 500 units worldwide. Both are treated as one model because official material documents chassis, weight, and price differences but no separate audio hardware. HiBy's Oct 19, 2026 launch release confirms the year and describes the OPA1612/OPA1622 amplification: https://www.prnewswire.com/news-releases/hiby-launches-rs2-ii-portable-hi-fi-player-with-flagship-darwin-iii-architecture-302912433.html | Data check 2026-12-22: Player Features from the official guide (https://guide.hiby.com/en/docs/products/audio_player/hiby_rs2ii/guide).",
     "colors": [
       "Green",
       "Gold"
@@ -25920,7 +26085,7 @@
     "balOutputImpedanceOhm": "",
     "displaySize": "5.5in",
     "weight": "425g",
-    "dimensions": "86 x 157.6 x 23.2 mm",
+    "dimensions": "79.9 x 156.9 x 23.2 mm",
     "pcmMax": "32-bit/384kHz",
     "dsdMax": "DSD256",
     "mqa": true,
@@ -25953,7 +26118,7 @@
         "url": "https://www.moon-audio.com/products/sony-nw-wm1am3-walkman-digital-audio-player"
       }
     ],
-    "lastUpdated": "2026-12-21T16:30:00+08:00",
+    "lastUpdated": "2026-12-22T00:00:00Z",
     "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [],
@@ -25961,7 +26126,7 @@
     "sourceUrl": "https://www.sony.jp/walkman/products/NW-WM1AM3/spec.html",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: Sony Japan's NW-WM1AM3 specification page confirms Android 16, 128GB storage (about 91GB user-available), microSD/microSDHC/microSDXC support, 5.5in 1920 x 1080 touchscreen, S-Master HX digital amplifier, USB DAC function, 3.5mm stereo mini and 4.4mm balanced headphone outputs, JEITA practical output of 60mW + 60mW single-ended and 250mW + 250mW balanced into 16 ohms in high gain, Wi-Fi 802.11 a/b/g/n/ac/ax on 2.4/5/6GHz, transmit-only Bluetooth 5.4 with SBC/LDAC/aptX/aptX HD/aptX Adaptive/AAC/LC3, USB-C (USB 3.2 Gen1), PCM up to 32-bit/384kHz, DSD up to 11.2896MHz (DSD256), MQA, about 35h MP3 128kbps playback, about 425g weight and 79.9 x 156.9 x 23.2 mm dimensions (86.0 x 157.6 x 23.2 mm maximum). Aluminium-alloy main chassis with a gold-plated OFC rear chassis. Signature Series model. Sony's Oct 15, 2026 US announcement (https://www.prnewswire.com/news-releases/sony-electronics-updates-its-premium-walkman-lineup-including-new-signature-series-walkman-nw-wm1zm3-nw-wm1am3-and-nw-zx900-digital-media-players-302909288.html) opened US preorders at the listed MSRP with no firm ship date, so Status is Upcoming until US shipping is confirmed. All three 2026 Walkmans add a DSD Remastering Engine that converts PCM, including streamed audio, to 11.2MHz DSD. Sony publishes no SoC, RAM or battery mAh for these models, so those fields stay blank. Line Out, Coax Out and Optical Out are not listed in Sony's spec and stay blank. | Maintainer-supplied Sony US spec sheet (Dec 21, 2026) matches the Japan spec and lists dimensions as approx. 86 x 157.6 x 23.2 mm (maximum outer size), TFT display with white LED backlight, 10-band equalizer, Vinyl Processor, and music browsing by Folder and Cue sheet. | Wi-Fi Bands uses the Sony US / English-region 2.4GHz / 5GHz listing per maintainer decision; Sony Japan additionally lists 6GHz.",
+    "notes": "Verified - Official: Sony Japan's NW-WM1AM3 specification page confirms Android 16, 128GB storage (about 91GB user-available), microSD/microSDHC/microSDXC support, 5.5in 1920 x 1080 touchscreen, S-Master HX digital amplifier, USB DAC function, 3.5mm stereo mini and 4.4mm balanced headphone outputs, JEITA practical output of 60mW + 60mW single-ended and 250mW + 250mW balanced into 16 ohms in high gain, Wi-Fi 802.11 a/b/g/n/ac/ax on 2.4/5/6GHz, transmit-only Bluetooth 5.4 with SBC/LDAC/aptX/aptX HD/aptX Adaptive/AAC/LC3, USB-C (USB 3.2 Gen1), PCM up to 32-bit/384kHz, DSD up to 11.2896MHz (DSD256), MQA, about 35h MP3 128kbps playback, about 425g weight and 79.9 x 156.9 x 23.2 mm dimensions (86.0 x 157.6 x 23.2 mm maximum). Aluminium-alloy main chassis with a gold-plated OFC rear chassis. Signature Series model. Sony's Oct 15, 2026 US announcement (https://www.prnewswire.com/news-releases/sony-electronics-updates-its-premium-walkman-lineup-including-new-signature-series-walkman-nw-wm1zm3-nw-wm1am3-and-nw-zx900-digital-media-players-302909288.html) opened US preorders at the listed MSRP with no firm ship date, so Status is Upcoming until US shipping is confirmed. All three 2026 Walkmans add a DSD Remastering Engine that converts PCM, including streamed audio, to 11.2MHz DSD. Sony publishes no SoC, RAM or battery mAh for these models, so those fields stay blank. Line Out, Coax Out and Optical Out are not listed in Sony's spec and stay blank. | Maintainer-supplied Sony US spec sheet (Dec 21, 2026) matches the Japan spec and lists dimensions as approx. 86 x 157.6 x 23.2 mm (maximum outer size), TFT display with white LED backlight, 10-band equalizer, Vinyl Processor, and music browsing by Folder and Cue sheet. | Wi-Fi Bands uses the Sony US / English-region 2.4GHz / 5GHz listing per maintainer decision; Sony Japan additionally lists 6GHz. | Data check 2026-12-22: Dimensions now use Sony's body size, matching the NW-WM1ZM3 row; 86.0 x 157.6 x 23.2 mm is the maximum including protrusions.",
     "colors": [],
     "images": [
       {
