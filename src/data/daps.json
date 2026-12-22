@@ -8834,7 +8834,7 @@
     "ramGb": null,
     "storageGb": 0,
     "microSd": true,
-    "batteryMah": 2200,
+    "batteryMah": 2500,
     "dac": "Dual ES9018K2M",
     "amp": "",
     "has25mm": false,
@@ -8886,8 +8886,8 @@
         "affiliate": true
       }
     ],
-    "lastUpdated": "2026-07-23T14:42:00+08:00",
-    "lastUpdatedCommit": "ddab136263dba071d21714f41a94f08f96042b84",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "lastVerified": "2026-12-22",
     "lastVerifiedSource": "https://www.surfans.net/products/surfans-f28",
     "buyNotes": "",
@@ -8901,7 +8901,7 @@
     "sourceUrl": "https://www.surfans.net/products/surfans-f28",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: Surfans F28 product page and user manual confirm $179.99 price, dual ES9018K2M DACs, 2200mAh / 3.7V lithium battery, Type-C 5V/2A input, 3.5in 320 x 480 display, 3.5mm single-ended and 4.4mm balanced headphone outputs, USB DAC out, SPDIF digital coaxial output over USB-C, USB 2.0 data/charging/USB-DAC interface, microSD/TF up to 512GB, APE to 192kHz/24-bit, WAV to 384kHz/24-bit, WMA to 192kHz/24-bit, WMA Lossless to 96kHz/24-bit, FLAC to 192kHz/24-bit, DSF/DFF to 11.28MHz/1-bit, AIFF / M4A / AAC / OGG / MP2 / MP3 support, THD <0.005% for both 3.5mm and 4.4mm outputs, SNR >=119dB @ 1kHz, frequency response 20Hz-20kHz, 3.5mm output 2Vrms / 125mW at 32 ohms, 4.4mm output 4Vrms / 450mW at 32 ohms, channel separation >96dB SE and >98dB balanced, dynamic range 118dB +/-2dB, headphone impedance 16-300 ohms, about 101.5 x 65 x 15 mm dimensions, and Black finish. Product page confirms Bluetooth 5.2 with LDAC / Apt-X, about 12h playback, and 140g weight. Wi-Fi, line out, optical output, cellular, 4G, 5G, and MQA are not listed, so those are false.",
+    "notes": "Verified - Official: Surfans F28 product page and user manual confirm $179.99 price, dual ES9018K2M DACs, 2200mAh / 3.7V lithium battery, Type-C 5V/2A input, 3.5in 320 x 480 display, 3.5mm single-ended and 4.4mm balanced headphone outputs, USB DAC out, SPDIF digital coaxial output over USB-C, USB 2.0 data/charging/USB-DAC interface, microSD/TF up to 512GB, APE to 192kHz/24-bit, WAV to 384kHz/24-bit, WMA to 192kHz/24-bit, WMA Lossless to 96kHz/24-bit, FLAC to 192kHz/24-bit, DSF/DFF to 11.28MHz/1-bit, AIFF / M4A / AAC / OGG / MP2 / MP3 support, THD <0.005% for both 3.5mm and 4.4mm outputs, SNR >=119dB @ 1kHz, frequency response 20Hz-20kHz, 3.5mm output 2Vrms / 125mW at 32 ohms, 4.4mm output 4Vrms / 450mW at 32 ohms, channel separation >96dB SE and >98dB balanced, dynamic range 118dB +/-2dB, headphone impedance 16-300 ohms, about 101.5 x 65 x 15 mm dimensions, and Black finish. Product page confirms Bluetooth 5.2 with LDAC / Apt-X, about 12h playback, and 140g weight. Wi-Fi, line out, optical output, cellular, 4G, 5G, and MQA are not listed, so those are false. | Data check 2026-12-22: Battery changed from 2200 to 2500mAh to match Surfans' current product page (https://www.surfans.net/products/surfans-f28, \"3.7V/2500mA\"). The user manual and older retail listings give 2000-2200mAh, so earlier units may have a smaller battery.",
     "colors": [
       "Black"
     ],
