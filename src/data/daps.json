@@ -2326,7 +2326,7 @@
     "releaseYear": 2026,
     "status": "Active",
     "msrpUsd": 52.56,
-    "soc": "",
+    "soc": "Rockchip RK NanoD",
     "os": "Snowsky OS",
     "ramGb": null,
     "storageGb": null,
@@ -2338,7 +2338,7 @@
     "has35mm": true,
     "has44mm": false,
     "has635mm": false,
-    "sePowerMw": 120,
+    "sePowerMw": 125,
     "balPowerMw": null,
     "bluetooth": false,
     "wifi": false,
@@ -2358,7 +2358,7 @@
     "balOutputImpedanceOhm": "",
     "displaySize": "0.91in",
     "weight": "33.5g",
-    "dimensions": "81 x 20 x 11 mm",
+    "dimensions": "84 x 23 x 14 mm",
     "pcmMax": "24-bit/192kHz",
     "dsdMax": "DSD256",
     "mqa": false,
@@ -2381,8 +2381,8 @@
         "url": "https://thehificat.com/products/fiio-echo-nano"
       }
     ],
-    "lastUpdated": "2026-07-23T03:07:39.458Z",
-    "lastUpdatedCommit": "089c7b0f71b01dbd6211f339442c8327b925230e",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "FiiO.eu exact Echo Nano listing shows price as EUR 59.99 for the Black variant; MSRP USD remains blank because the source price is EUR.",
     "reviewLinks": [
       {
@@ -2402,7 +2402,7 @@
     "sourceUrl": "https://www.fiio.com/ECHONANO_parameters",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: FiiO ECHO NANO page and parameter/source screenshots confirm Echo Nano has Black / Titanium / Green / White / Pink / Sky blue / Purple colors, 33.5g weight, 83.5 x 23 x 14 mm dimensions, 0.91-inch OLED, CS43131 DAC, microSD up to 256GB with exFAT/FAT32 support, DSD/WAV/FLAC/APE/MP3/M4A/WMA/OGG format support, local DSD64/128/256 and PCM-family file support up to 24-bit/192kHz, USB DAC support at PCM 16-bit/48kHz, 3.5mm single-ended output, at least 120mW + 120mW output at 32 ohms under THD+N < 1%, 360mAh battery, and about 7h battery life. No 4.4mm listed on official material. FiiO ECHONANO_parameters currently exposes unrelated UTWS5 2025 text in the crawled HTML, so structured Echo Nano values are retained from the official ECHO NANO page and screenshots rather than the bad embedded table. FiiO.eu exact Echo Nano listing shows EUR 59.99 for the Black variant; MSRP USD is taken from the international US-dollar FiiO official AliExpress availability rather than converting the European price. HiFiCat exact retail/spec listing confirms CS43131 DAC, 0.91-inch OLED, 3.5mm SE output, at least 120mW + 120mW at 32 ohms under THD+N <1%, SNR at least 127dB A-weighted at 32 ohms, 0.0006% THD+N, 0.7uV noise floor, PCM 24-bit/192kHz plus DSD64/128/256 native decoding, USB DAC PCM 16-bit/48kHz, TF card up to 256GB, 360mAh battery, about 7h battery life, 81 x 20 x 11 mm dimensions, about 33.5g weight, CNC-machined 6-series aluminum-magnesium alloy shell, and Black / White / Sky Blue / Orange / Titanium / Green / Pink colors. MSRP USD uses the international US$52.56 price reported for FiiO official AliExpress availability; FiiO China separately launched the Echo Nano at an official domestic price of CNY 299. | Player Features: FiiO ECHO NANO product page confirms that the OLED display shows track info and lyrics.",
+    "notes": "Verified - Official: FiiO ECHO NANO page and parameter/source screenshots confirm Echo Nano has Black / Titanium / Green / White / Pink / Sky blue / Purple colors, 33.5g weight, 83.5 x 23 x 14 mm dimensions, 0.91-inch OLED, CS43131 DAC, microSD up to 256GB with exFAT/FAT32 support, DSD/WAV/FLAC/APE/MP3/M4A/WMA/OGG format support, local DSD64/128/256 and PCM-family file support up to 24-bit/192kHz, USB DAC support at PCM 16-bit/48kHz, 3.5mm single-ended output, at least 120mW + 120mW output at 32 ohms under THD+N < 1%, 360mAh battery, and about 7h battery life. No 4.4mm listed on official material. FiiO ECHONANO_parameters currently exposes unrelated UTWS5 2025 text in the crawled HTML, so structured Echo Nano values are retained from the official ECHO NANO page and screenshots rather than the bad embedded table. FiiO.eu exact Echo Nano listing shows EUR 59.99 for the Black variant; MSRP USD is taken from the international US-dollar FiiO official AliExpress availability rather than converting the European price. HiFiCat exact retail/spec listing confirms CS43131 DAC, 0.91-inch OLED, 3.5mm SE output, at least 120mW + 120mW at 32 ohms under THD+N <1%, SNR at least 127dB A-weighted at 32 ohms, 0.0006% THD+N, 0.7uV noise floor, PCM 24-bit/192kHz plus DSD64/128/256 native decoding, USB DAC PCM 16-bit/48kHz, TF card up to 256GB, 360mAh battery, about 7h battery life, 81 x 20 x 11 mm dimensions, about 33.5g weight, CNC-machined 6-series aluminum-magnesium alloy shell, and Black / White / Sky Blue / Orange / Titanium / Green / Pink colors. MSRP USD uses the international US$52.56 price reported for FiiO official AliExpress availability; FiiO China separately launched the Echo Nano at an official domestic price of CNY 299. | Player Features: FiiO ECHO NANO product page confirms that the OLED display shows track info and lyrics. | Data check 2026-12-22: FiiO's official parameter page (https://www.fiio.com/ECHONANO_parameters) now shows the correct Echo Nano table: Rockchip RK NanoD, 125mW + 125mW at 32 ohms in high gain, and about 84 x 23 x 14 mm. These replace the retailer dimensions and the earlier 120mW figure.",
     "colors": [
       "Black",
       "White",
@@ -3506,7 +3506,7 @@
       "SBC"
     ],
     "usbDac": false,
-    "lineOut": false,
+    "lineOut": true,
     "coaxOut": false,
     "opticalOut": false,
     "balancedOutputType": "2.5mm/4.4mm",
@@ -3519,7 +3519,7 @@
     "dimensions": "123 x 71.3 x 15.5 mm",
     "pcmMax": "32-bit/768kHz",
     "dsdMax": "DSD256",
-    "mqa": false,
+    "mqa": true,
     "streamingServices": [
       "Third-party Android apps"
     ],
@@ -3537,8 +3537,8 @@
         "affiliate": true
       }
     ],
-    "lastUpdated": "2026-07-20T16:58:09+08:00",
-    "lastUpdatedCommit": "c3a0ed8dad3c5dfcafdd967e730f002af3733021",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "Official HiBy store product page added; existing HiFiGo buy link kept.",
     "reviewLinks": [
       {
@@ -3558,7 +3558,7 @@
     "sourceUrl": "https://store.hiby.com/products/hiby-r5-gen-2",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: HiBy's exact R5 Gen 2 specification table verifies Android 8.1, Snapdragon 425, dual ES9219C, 2GB RAM, 16GB storage, microSD under 2TB, 4500mAh battery, 3.5mm/2.5mm/4.4mm outputs, Bluetooth 4.2, dual-band Wi-Fi, 4.7in display, 220g, 123 x 71.3 x 15.5 mm, third-party Android app installation, USB-C, Black color, and official runtime of 35h SE economy / 28h balanced economy / 10h SE Class A / 7h balanced Class A. Structured power stays blank because the official 32-ohm table has different economy versus Class A values (110/320mW vs 150/475mW SE/balanced). | Battery runtime detail from prior data: 35h SE economy / 28h BAL economy / 10h SE Class A / 7h BAL Class A. HiBy rates 3.5mm SE output at 150mW into 32 ohms in Class A headamp mode and 110mW into 32 ohms in Economy mode; structured SE Power mW uses the maximum 150. HiBy rates balanced outputs at 475mW into 32 ohms in Class A headamp mode and 320mW into 32 ohms in Economy mode; both 2.5mm and 4.4mm balanced outputs are present and structured BAL Power mW uses the maximum 475. HiBy officially lists two-way Bluetooth 4.2 with UAT, LDAC, aptX HD, aptX, AAC, and SBC. HiBy states the dual ES9219C DACs natively support PCM up to 32-bit/768kHz and DSD up to DSD256.",
+    "notes": "Verified - Official: HiBy's exact R5 Gen 2 specification table verifies Android 8.1, Snapdragon 425, dual ES9219C, 2GB RAM, 16GB storage, microSD under 2TB, 4500mAh battery, 3.5mm/2.5mm/4.4mm outputs, Bluetooth 4.2, dual-band Wi-Fi, 4.7in display, 220g, 123 x 71.3 x 15.5 mm, third-party Android app installation, USB-C, Black color, and official runtime of 35h SE economy / 28h balanced economy / 10h SE Class A / 7h balanced Class A. Structured power stays blank because the official 32-ohm table has different economy versus Class A values (110/320mW vs 150/475mW SE/balanced). | Battery runtime detail from prior data: 35h SE economy / 28h BAL economy / 10h SE Class A / 7h BAL Class A. HiBy rates 3.5mm SE output at 150mW into 32 ohms in Class A headamp mode and 110mW into 32 ohms in Economy mode; structured SE Power mW uses the maximum 150. HiBy rates balanced outputs at 475mW into 32 ohms in Class A headamp mode and 320mW into 32 ohms in Economy mode; both 2.5mm and 4.4mm balanced outputs are present and structured BAL Power mW uses the maximum 475. HiBy officially lists two-way Bluetooth 4.2 with UAT, LDAC, aptX HD, aptX, AAC, and SBC. HiBy states the dual ES9219C DACs natively support PCM up to 32-bit/768kHz and DSD up to DSD256. | Data check 2026-12-22: MQA and Line Out corrected to TRUE: HiBy's official page lists 16x MQA unfolding and headphone ports switchable to line out.",
     "colors": [
       "Black"
     ],
@@ -5311,7 +5311,7 @@
     "cellular": false,
     "has4g": false,
     "has5g": false,
-    "bluetoothVersion": "",
+    "bluetoothVersion": "5.0",
     "bluetoothCodecs": [],
     "usbDac": true,
     "lineOut": true,
@@ -5341,8 +5341,8 @@
     "officialUrl": "https://ibasso.com/product/dx160/",
     "officialStoreUrl": "",
     "buyLinks": [],
-    "lastUpdated": "2026-07-20T16:58:09+08:00",
-    "lastUpdatedCommit": "c3a0ed8dad3c5dfcafdd967e730f002af3733021",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -5370,7 +5370,7 @@
     "sourceUrl": "https://ibasso.com/product/dx160/",
     "sourceType": "Official Screenshot",
     "verificationStatus": "Verified - Official Screenshot",
-    "notes": "Verified - Official Screenshot: iBasso DX160 official specifications screenshot confirms Android 8.1, dual CS43198 DACs, 3.5mm PO/LO/coax plus 4.4mm BAL and USB output, 5.0in 1080p screen, PCM 8kHz-384kHz 8/16/24/32bit, native DSD64/128/256, octa-core CPU, 2GB RAM, 32GB ROM, microSD SDHC/SDXC up to 2TB, Wi-Fi 802.11 b/g/n/ac 2.4/5GHz, USB DAC function, MQA and common file format support, 166g weight, and 12h 2020 / 13h 2019 average play time. Battery mAh and mW output not shown in screenshot, so those fields are left blank.\n| Source audit pass9 iBasso: official DX160 manual lists 3200mAh battery and 13h play time. Current row may combine 2019/2020 DX160 revision details, so physical fields such as weight/dimensions should be manually checked before further edits. Headfonics notes iBasso specifies up to 3.2Vrms SE and 6.4Vrms balanced but does not publish confirmed mW ratings at a specific load; simple voltage-to-power extrapolation is not valid for the DX160 buffer design, so SE Power mW and BAL Power mW remain blank. iBasso official product page lists Black, Blue, Red, and Silver selectable finishes. Headfonia lists dimensions as 113 x 69 x 15 mm and directly tested Spotify, TIDAL, and Qobuz on DX160; Apple Music is not listed because compatibility varied by firmware/Google certification. Official iBasso DX160 manual confirms USB Type-C for charging, file transfer, USB DAC operation, and USB digital audio output.",
+    "notes": "Verified - Official Screenshot: iBasso DX160 official specifications screenshot confirms Android 8.1, dual CS43198 DACs, 3.5mm PO/LO/coax plus 4.4mm BAL and USB output, 5.0in 1080p screen, PCM 8kHz-384kHz 8/16/24/32bit, native DSD64/128/256, octa-core CPU, 2GB RAM, 32GB ROM, microSD SDHC/SDXC up to 2TB, Wi-Fi 802.11 b/g/n/ac 2.4/5GHz, USB DAC function, MQA and common file format support, 166g weight, and 12h 2020 / 13h 2019 average play time. Battery mAh and mW output not shown in screenshot, so those fields are left blank.\n| Source audit pass9 iBasso: official DX160 manual lists 3200mAh battery and 13h play time. Current row may combine 2019/2020 DX160 revision details, so physical fields such as weight/dimensions should be manually checked before further edits. Headfonics notes iBasso specifies up to 3.2Vrms SE and 6.4Vrms balanced but does not publish confirmed mW ratings at a specific load; simple voltage-to-power extrapolation is not valid for the DX160 buffer design, so SE Power mW and BAL Power mW remain blank. iBasso official product page lists Black, Blue, Red, and Silver selectable finishes. Headfonia lists dimensions as 113 x 69 x 15 mm and directly tested Spotify, TIDAL, and Qobuz on DX160; Apple Music is not listed because compatibility varied by firmware/Google certification. Official iBasso DX160 manual confirms USB Type-C for charging, file transfer, USB DAC operation, and USB digital audio output. | Data check 2026-12-22: Bluetooth 5.0 is listed by Audiophonics (https://www.audiophonics.fr/en/dap-digital-audio-player-hifi/ibasso-dx160-hifi-digital-audio-player-dap-2x-cs43198-bluetooth-50-32bit-384khz-dsd-blue-p-14107.html). That page also lists 178g against the 166g here, possibly a 2019/2020 revision difference, so the weight is unchanged.",
     "colors": [
       "Black, Blue, Red, Silver"
     ],
@@ -6556,7 +6556,7 @@
     "sePowerMw": 200,
     "balPowerMw": 800,
     "bluetooth": true,
-    "wifi": false,
+    "wifi": true,
     "cellular": false,
     "has4g": false,
     "has5g": false,
@@ -6584,7 +6584,9 @@
     "pcmMax": "32-bit/768kHz",
     "dsdMax": "DSD512",
     "mqa": false,
-    "streamingServices": [],
+    "streamingServices": [
+      "Third-party Android apps"
+    ],
     "playerFeatures": [],
     "wifiBands": "",
     "usbPort": "USB-C",
@@ -6604,8 +6606,8 @@
         "affiliate": true
       }
     ],
-    "lastUpdated": "2026-07-23T03:11:27.140Z",
-    "lastUpdatedCommit": "43ec4695c444866b7a20731ab85adfe5b916ad31",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -6621,7 +6623,7 @@
     "sourceUrl": "https://en.shanling.com/article-IntroM3Plus.html",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: Shanling launch specifications confirm $469 MSRP, Snapdragon 665, open Android 13, 4GB RAM, 64GB storage plus microSD, four CS43198 DACs, two SGM8262 amps, 3500mAh battery, 4.7in display, 3.5mm SE and 4.4mm balanced outputs, Bluetooth 5.0 with listed transmit/receive codecs, USB DAC and USB transport, PCM 32-bit/768kHz, DSD512, 14h SE / 11h balanced playback, 205g weight, 115 x 70 x 18 mm dimensions, and official high-gain power of 200mW SE / 800mW balanced at 32 ohms. Shanling states three colors including Mocha, but the complete official color list was not exposed in accessible text, so color_variants remains blank. | Battery runtime detail from prior data: 14h SE / 11h BAL. Storage expansion: Japan launch/spec coverage for the exact M3 Plus lists external microSD storage up to 2TB; manuals-plus reproduced specification tables also list MicroSD up to 2TB.",
+    "notes": "Verified - Official: Shanling launch specifications confirm $469 MSRP, Snapdragon 665, open Android 13, 4GB RAM, 64GB storage plus microSD, four CS43198 DACs, two SGM8262 amps, 3500mAh battery, 4.7in display, 3.5mm SE and 4.4mm balanced outputs, Bluetooth 5.0 with listed transmit/receive codecs, USB DAC and USB transport, PCM 32-bit/768kHz, DSD512, 14h SE / 11h balanced playback, 205g weight, 115 x 70 x 18 mm dimensions, and official high-gain power of 200mW SE / 800mW balanced at 32 ohms. Shanling states three colors including Mocha, but the complete official color list was not exposed in accessible text, so color_variants remains blank. | Battery runtime detail from prior data: 14h SE / 11h BAL. Storage expansion: Japan launch/spec coverage for the exact M3 Plus lists external microSD storage up to 2TB; manuals-plus reproduced specification tables also list MicroSD up to 2TB. | Data check 2026-12-22: Wi-Fi corrected to TRUE: Headfonics streamed Spotify and YouTube Music over the built-in Wi-Fi (https://headfonics.com/shanling-m3-plus-review/) and Peter Tyson lists Wi-Fi (https://petertyson.co.uk/shanling-m3-plus). Wi-Fi bands were not stated.",
     "colors": [],
     "images": [
       {
@@ -8688,7 +8690,7 @@
     "sePowerMw": 330,
     "balPowerMw": 610,
     "bluetooth": true,
-    "wifi": false,
+    "wifi": true,
     "cellular": false,
     "has4g": false,
     "has5g": false,
@@ -8732,8 +8734,8 @@
         "url": "https://www.tempotec.net/products/tempotec-v6"
       }
     ],
-    "lastUpdated": "2026-07-20T16:58:09+08:00",
-    "lastUpdatedCommit": "c3a0ed8dad3c5dfcafdd967e730f002af3733021",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -8753,7 +8755,7 @@
     "sourceUrl": "https://www.tempotec.net/products/tempotec-v6",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Partial - Official: TempoTec V6 page confirms Android 8.1, 2GB RAM, 16GB storage, dual AK4493SEQ DACs, 4500mAh battery, microSD, 3.5mm SE and 4.4mm balanced outputs, Bluetooth with LDAC/AAC/aptX/aptX HD, USB DAC through USB-C, PCM 32-bit/768kHz, DSD512, MQA 16x, Apple Music/Spotify/TIDAL/Qobuz support, 116 x 68 x 17 mm dimensions, Black / Gold wheel versions, and official output of 330mW SE / 610mW balanced at 32 ohms. Bluetooth version details beyond the official product listing remain unresolved. Exact official V6 product text also lists UAT, aptX, and SBC in the Bluetooth codec set. Additional sourced decisions: Headphonesty identifies the processor as Qualcomm Snapdragon 425; TempoTec official material does not clearly name the SoC. TempoTec details page specifies a 4.2in touchscreen, 202g weight, and approximately 9h continuous playback using 4.4mm output in high-gain mode; structured Battery Life Hours uses 9 because longer figures elsewhere use different output/test conditions. Storage Expansion Max is set to 2TB from Headphonesty exact-model review/spec context; TempoTec surviving official page confirms TF-card playback but not a numerical maximum. Official TempoTec V6 product page is kept as an exact buy link because it currently lists the standard V6 for sale at a clearance price.",
+    "notes": "Partial - Official: TempoTec V6 page confirms Android 8.1, 2GB RAM, 16GB storage, dual AK4493SEQ DACs, 4500mAh battery, microSD, 3.5mm SE and 4.4mm balanced outputs, Bluetooth with LDAC/AAC/aptX/aptX HD, USB DAC through USB-C, PCM 32-bit/768kHz, DSD512, MQA 16x, Apple Music/Spotify/TIDAL/Qobuz support, 116 x 68 x 17 mm dimensions, Black / Gold wheel versions, and official output of 330mW SE / 610mW balanced at 32 ohms. Bluetooth version details beyond the official product listing remain unresolved. Exact official V6 product text also lists UAT, aptX, and SBC in the Bluetooth codec set. Additional sourced decisions: Headphonesty identifies the processor as Qualcomm Snapdragon 425; TempoTec official material does not clearly name the SoC. TempoTec details page specifies a 4.2in touchscreen, 202g weight, and approximately 9h continuous playback using 4.4mm output in high-gain mode; structured Battery Life Hours uses 9 because longer figures elsewhere use different output/test conditions. Storage Expansion Max is set to 2TB from Headphonesty exact-model review/spec context; TempoTec surviving official page confirms TF-card playback but not a numerical maximum. Official TempoTec V6 product page is kept as an exact buy link because it currently lists the standard V6 for sale at a clearance price. | Data check 2026-12-22: Wi-Fi corrected to TRUE: the official V6 page lists WiFi. Wi-Fi bands were not stated.",
     "colors": [
       "Black",
       "Gold"
@@ -9954,7 +9956,7 @@
     "soc": "Snapdragon 425",
     "os": "Customized Android 8.1",
     "ramGb": 2,
-    "storageGb": 64,
+    "storageGb": 0,
     "microSd": true,
     "batteryMah": 4500,
     "dac": "Dual AK4493S",
@@ -9974,7 +9976,7 @@
     "bluetoothCodecs": [],
     "usbDac": true,
     "lineOut": true,
-    "coaxOut": false,
+    "coaxOut": true,
     "opticalOut": false,
     "balancedOutputType": "4.4mm",
     "sePowerLoad": "32 ohms",
@@ -10001,8 +10003,8 @@
         "url": "https://bloomaudio.com/products/cayin-n3ultra-dap"
       }
     ],
-    "lastUpdated": "2026-07-20T13:47:30+08:00",
-    "lastUpdatedCommit": "43ec4695c444866b7a20731ab85adfe5b916ad31",
+    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [
       {
@@ -10022,7 +10024,7 @@
     "sourceUrl": "https://en.cayin.cn/features/7/15/623.html",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: Cayin confirms N3Ultra as a triple-timbre DAP using dual AK4493S DACs, solid-state plus dual Raytheon JAN6418 tube stages, a 4500mAh battery, USB DAC, 3.5mm and 4.4mm headphone/line outputs, and 11.8h SE solid-state / 7.6h balanced tube playback. Reliable detailed reviews identify Snapdragon 425, customized Android 8.1, 2GB RAM, 64GB storage, 4.1in display, 204g weight, 125 x 65.5 x 19.5 mm dimensions, PCM 32-bit/768kHz, DSD512, and maximum 250mW SE / 600mW balanced at 32 ohms. Bluetooth and Wi-Fi remain blank because N3Ultra is intentionally designed as an offline-focused player without third-party streaming. Secondary source: https://headfonics.com/cayin-n3ultra-review/ | Battery runtime detail from prior data: 11.8h SE solid-state / 7.6h BAL tube.",
+    "notes": "Verified - Official: Cayin confirms N3Ultra as a triple-timbre DAP using dual AK4493S DACs, solid-state plus dual Raytheon JAN6418 tube stages, a 4500mAh battery, USB DAC, 3.5mm and 4.4mm headphone/line outputs, and 11.8h SE solid-state / 7.6h balanced tube playback. Reliable detailed reviews identify Snapdragon 425, customized Android 8.1, 2GB RAM, 64GB storage, 4.1in display, 204g weight, 125 x 65.5 x 19.5 mm dimensions, PCM 32-bit/768kHz, DSD512, and maximum 250mW SE / 600mW balanced at 32 ohms. Bluetooth and Wi-Fi remain blank because N3Ultra is intentionally designed as an offline-focused player without third-party streaming. Secondary source: https://headfonics.com/cayin-n3ultra-review/ | Battery runtime detail from prior data: 11.8h SE solid-state / 7.6h BAL tube. | Data check 2026-12-22: Internal storage corrected from 64GB to none: Headfonics and HiFi Oasis (https://www.hifioasis.com/dap/cayin-n3ultra/) both report no onboard storage. Coax Out corrected to TRUE: Bloom Audio lists S/PDIF coaxial output embedded in USB-C (https://bloomaudio.com/products/cayin-n3ultra-dap), and Headfonics confirms it needs a Cayin-specific cable.",
     "colors": [
       "Black"
     ],
@@ -22063,7 +22065,7 @@
         "url": "https://www.fiio.com/newsinfo/46556.html"
       }
     ],
-    "reviewNotes": "Official FiiO parameter screenshots provided by maintainer; Headfonics retained only for secondary exact-model context. Player Features: Headfonics X3 Mark III review confirms gapless among supported features",
+    "reviewNotes": "Official FiiO parameter screenshots provided by maintainer; Headfonics retained only for secondary exact-model context. Player Features: Headfonics X3 Mark III review confirms gapless among supported features, while another FiiO-mirrored Tech Merit review disputes functioning gapless playback, so support is marked true with limitations.",
     "sourceUrl": "https://www.fiio.com/x3mkiii_parameters",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
@@ -25635,8 +25637,8 @@
     "balPowerLoad": "",
     "seOutputImpedanceOhm": "",
     "balOutputImpedanceOhm": "",
-    "displaySize": "2.4in",
-    "weight": "?75g",
+    "displaySize": "2.0in",
+    "weight": "≤75g",
     "dimensions": "97 x 47 x 10.6 mm",
     "pcmMax": "",
     "dsdMax": "",
@@ -25650,7 +25652,7 @@
     "officialUrl": "https://fosiaudio.com/products/dap-neo-mp3-player",
     "officialStoreUrl": "https://fosiaudio.com/products/dap-neo-mp3-player",
     "buyLinks": [],
-    "lastUpdated": "2026-10-21T11:27:03+08:00",
+    "lastUpdated": "2026-12-22T00:00:00Z",
     "lastUpdatedCommit": "",
     "buyNotes": "",
     "reviewLinks": [],
@@ -25658,7 +25660,7 @@
     "sourceUrl": "https://fosiaudio.com/products/dap-neo-mp3-player",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: Fosi Audio's DAP Neo product page confirms a standalone portable music player with one CS43198 DAC, 3.5mm single-ended headphone output rated at 129mW (load not specified), 127dB SNR, 2.4in 320 x 240 TFT LCD, full-metal CNC housing, weight at or below 75g, and 97 x 47 x 10.6 mm dimensions. It supports Bluetooth with SBC, MP3 / FLAC / WAV / APE / M4A / DSD playback, and up to 12h battery life. The official store lists Galaxy and Obsidian finishes and 16GB or 64GB included memory-card options; these are one model, not separate DAPs or internal storage capacities. A microSD card can be expanded to 256GB. The listed USD 79.99 price is for the selected Galaxy / 16GB option. Fosi's 2026 new-arrivals listing supports the release year. Fosi's official support guide confirms USB-C for charging and data transfer and explicitly says the player does not support Wi-Fi, online music services, or streaming apps: https://support.fosiaudio.com/products/dapneo. The Bluetooth version is not specified in the current official product or support material, so it remains blank. Battery capacity, output-power load, processor, OS, internal storage capacity, and maximum PCM/DSD rates are not specified on the official product page.",
+    "notes": "Verified - Official: Fosi Audio's DAP Neo product page confirms a standalone portable music player with one CS43198 DAC, 3.5mm single-ended headphone output rated at 129mW (load not specified), 127dB SNR, 2in 320 x 240 TFT LCD, full-metal CNC housing, weight at or below 75g, and 97 x 47 x 10.6 mm dimensions. It supports Bluetooth with SBC, MP3 / FLAC / WAV / APE / M4A / DSD playback, and up to 12h battery life. The official store lists Galaxy and Obsidian finishes and 16GB or 64GB included memory-card options; these are one model, not separate DAPs or internal storage capacities. A microSD card can be expanded to 256GB. The listed USD 79.99 price is for the selected Galaxy / 16GB option. Fosi's 2026 new-arrivals listing supports the release year. Fosi's official support guide confirms USB-C for charging and data transfer and explicitly says the player does not support Wi-Fi, online music services, or streaming apps: https://support.fosiaudio.com/products/dapneo. The Bluetooth version is not specified in the current official product or support material, so it remains blank. Battery capacity, output-power load, processor, OS, internal storage capacity, and maximum PCM/DSD rates are not specified on the official product page. | Data check 2026-12-22: Display corrected from 2.4in to 2in: the official product page and Headfonics (https://headfonics.com/fosi-audio-dap-neo-review/2/) both list a 2-inch 320 x 240 TFT LCD.",
     "colors": [
       "Galaxy",
       "Obsidian"
