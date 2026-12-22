@@ -139,7 +139,7 @@ After a year the page adds that the check is old.
 
 It changes nothing. When a flagged record turns out to be correct, add it to `scripts/data-check-ignore.json` with the reason and the source, so it stops being reported.
 
-The Data Check workflow runs this every Monday and keeps one open issue, labeled `data-check`, up to date.
+The Data Check workflow runs this every Monday and shows the report on the run's summary page in the Actions tab, with the file attached as `data-check-report`. It does not open issues.
 
 ## Media and Image Usage
 

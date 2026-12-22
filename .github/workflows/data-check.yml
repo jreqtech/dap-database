@@ -1,7 +1,7 @@
 name: Data Check
 
 # Weekly: finds records that contradict themselves or look out of range, and current players whose
-# source check is missing or over a year old. It never edits the database; it keeps one open issue up to date.
+# source check is missing or over a year old. It never edits the database; the report goes on the run's summary page.
 
 on:
   schedule:
@@ -10,7 +10,6 @@ on:
 
 permissions:
   contents: read
-  issues: write
 
 jobs:
   check:
@@ -41,15 +40,5 @@ jobs:
           name: data-check-report
           path: tmp/data-check-report.md
 
-      - name: Update report issue
-        if: steps.check.outputs.has_findings == 'true'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          gh label create data-check --description "Automated data check reports" --color 2f855a --force
-          number=$(gh issue list --state open --label data-check --search '"[Data check]" in:title' --json number --jq '.[0].number')
-          if [ -n "$number" ]; then
-            gh issue edit "$number" --body-file tmp/data-check-report.md
-          else
-            gh issue create --title "[Data check] Records to fix and players to check again" --body-file tmp/data-check-report.md --label data-check
-          fi
+      - name: Show report on the run page
+        run: cat tmp/data-check-report.md >> "$GITHUB_STEP_SUMMARY"
