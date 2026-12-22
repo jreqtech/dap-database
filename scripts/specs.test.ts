@@ -57,7 +57,7 @@ test('unusual records keep their meaning', () => {
   assert.equal(readSpec('weight', pick('AP30')).text, '56 g / 80 g');
   assert.equal(readSpec('weight', pick('N8iii')).text, '580 g +/-10 g');
   assert.equal(readSpec('weight', pick('M30 Pro')).text, '3 kg');
-  assert.equal(readSpec('weight', pick('DAP Neo')).state, 'unclear');
+  assert.equal(readSpec('weight', pick('DAP Neo')).text, '≤75 g');
   assert.equal(readSpec('sePower', pick('DAP Neo')).text, '129 mW, load not listed');
   assert.equal(readSpec('sePower', pick('NW-ZX507')).text.endsWith('at 16 ohms (US, High Gain)'), true);
   assert.equal(readSpec('dimensions', pick('NW-ZX100')).text, '5.4 x 12 x 1.5 cm');
