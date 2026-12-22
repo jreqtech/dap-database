@@ -74,6 +74,9 @@ export interface Dap {
   balPowerLoad: string;
   seOutputImpedanceOhm: string;
   balOutputImpedanceOhm: string;
+  /** Highest rated headphone output level in volts RMS, as a source states it. */
+  seOutputVoltageVrms: string;
+  balOutputVoltageVrms: string;
   displaySize: string;
   weight: string;
   dimensions: string;
@@ -85,12 +88,16 @@ export interface Dap {
   wifiBands: string;
   usbPort: string;
   batteryLifeHours: string;
+  balBatteryLifeHours: string;
   storageExpansionMax: string;
   officialUrl: string;
   officialStoreUrl: string;
   buyLinks: BuyLink[];
   lastUpdated: string;
   lastUpdatedCommit: string;
+  /** Day the entry was compared with lastVerifiedSource. Unlike lastUpdated, an edit does not move it. */
+  lastVerified: string;
+  lastVerifiedSource: string;
   buyNotes: string;
   reviewLinks: ReviewLink[];
   reviewNotes: string;

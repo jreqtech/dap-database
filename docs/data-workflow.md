@@ -111,6 +111,22 @@ Supported labels:
 
 `TRUE` means confirmed supported. `FALSE` means confirmed unsupported. Missing features are unknown, not unsupported. Keep limitations and details in `Notes`.
 
+## Optional Output Voltage and Balanced Battery Life
+
+- `SE Output Voltage Vrms` and `BAL Output Voltage Vrms`: the highest headphone output level the source gives, in volts RMS, as a plain number. Do not use line-out figures, and do not work voltage out from power.
+- `BAL Battery Life Hours`: battery life measured on the balanced output. `Battery Life Hours` stays the maker's main figure.
+
+Leave a field blank when no source states the value. Put the conditions (load, gain, amplifier mode) in `Notes`.
+
+## Optional Last Checked Date
+
+- `last_verified`: the day the entry was compared with a source, as `YYYY-MM-DD` in UTC.
+- `last_verified_source`: the page or document that was read.
+
+Fill in both or neither. Set them only after actually reading the source, not when a page was blocked or showed its specs as images. An edit alone does not change the date; `last_updated` covers that. `npm run generate:data` stops on a malformed or future date, or a date without a source.
+
+The player page shows "Last checked <date> against <site>".
+
 ## Media and Image Usage
 
 Image fields are optional.
