@@ -12,6 +12,6 @@
     "strict": true,
     "types": ["node"]
   },
-  "include": ["vite.config.ts", "scripts/**/*.ts", "src/types/**/*.ts", "src/utils/coverage.ts", "src/utils/playerFeatures.ts", "src/utils/affiliates.ts", "src/data/affiliates.json"],
+  "include": ["vite.config.ts", "scripts/**/*.ts", "src/types/**/*.ts", "src/utils/coverage.ts", "src/utils/playerFeatures.ts", "src/utils/lastVerified.ts", "src/utils/affiliates.ts", "src/data/affiliates.json"],
   "exclude": ["scripts/**/*.test.ts"]
 }

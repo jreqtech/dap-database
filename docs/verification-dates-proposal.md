@@ -1,10 +1,8 @@
-# Proposal: "Last verified" dates
+# "Last checked" dates
 
-**Status: deferred.** Nothing on the site shows a verification date, and the data model is unchanged.
+**Status: done.** `last_verified` and `last_verified_source` are in `src/data/daps.csv`, and the player page shows them. The rules are in [data-workflow.md](data-workflow.md#optional-last-checked-date).
 
-## Why not now
-
-No field records when someone last checked a player against its source.
+## Why a separate date
 
 | Field | What it means | Why it can't stand in |
 | --- | --- | --- |
@@ -12,22 +10,11 @@ No field records when someone last checked a player against its source.
 | `last_updated_commit` | The commit behind that change | Same reason. |
 | `Notes`, and the status inferred from them | What kind of source was used | Has no reliable date. |
 
-The player page already says "Entry last changed" for `last_updated`. That wording is correct, so it stays.
+## What changed from the proposal
 
-## Proposed change
+- The first dates come from the December 2026 data check, where Claude read each source page. Players whose source could not be read stay blank.
+- A date means the entry was compared with that one source. It does not promise that the source states every spec.
 
-Add two optional columns to `src/data/daps.csv`:
+## Still open
 
-| Column | Format | Rule |
-| --- | --- | --- |
-| `last_verified` | `YYYY-MM-DD`, in UTC | The day a person compared the entry with its source. Never filled in by a script or a build. |
-| `last_verified_source` | URL | The page or document used for that check. |
-
-1. `scripts/generate-daps-json.ts` rejects a future date, a malformed date, or a date without a source.
-2. All 261 entries start blank. Do not fill them in from existing dates.
-3. The player page shows "Checked against its source on <date>" only when both values exist. Otherwise it shows nothing.
-
-## Decisions needed
-
-- Does a check cover the whole entry, or only some specs? A single date suggests the whole entry.
 - Should an old check be marked as old, and after how long?

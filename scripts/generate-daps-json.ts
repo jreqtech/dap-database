@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import type { BuyLink, Dap, MixedSpecValue } from '../src/types/dap';
 import { parsePlayerFeatures } from '../src/utils/playerFeatures';
 import { withAffiliate } from '../src/utils/affiliates';
+import { parseLastVerified } from '../src/utils/lastVerified';
 
 const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const csvPath = resolve(projectRoot, 'src/data/daps.csv');
@@ -199,6 +200,7 @@ function toDap(row: Record<string, string>): Dap {
   const imageAlt = valueFromAny(row, ['image_alt']) || [brand, model, variant, 'digital audio player'].filter(Boolean).join(' ');
   const imageCredit = row['Image Credit'] || valueFromAny(row, ['image_credit']);
   const colors = splitColors(row.Colors || valueFromAny(row, ['color_variants']));
+  const verified = parseLastVerified(row.last_verified ?? '', row.last_verified_source ?? '', [brand, model, variant].filter(Boolean).join(' '));
   const playerFeatureResult = parsePlayerFeatures(row['Player Features'] ?? '');
   if (playerFeatureResult.warnings.length) {
     console.warn(`WARNING:\n${[brand, model, variant].filter(Boolean).join(' ')}\n${playerFeatureResult.warnings.join('\n')}`);
@@ -242,6 +244,8 @@ function toDap(row: Record<string, string>): Dap {
     balPowerLoad: row['BAL Power Load'] ?? '',
     seOutputImpedanceOhm: row['SE Output Impedance Ohm'] ?? '',
     balOutputImpedanceOhm: row['BAL Output Impedance Ohm'] ?? '',
+    seOutputVoltageVrms: row['SE Output Voltage Vrms'] ?? '',
+    balOutputVoltageVrms: row['BAL Output Voltage Vrms'] ?? '',
     displaySize: row['Display Size'] ?? '',
     weight: row.Weight ?? '',
     dimensions: row.Dimensions ?? '',
@@ -253,12 +257,15 @@ function toDap(row: Record<string, string>): Dap {
     wifiBands: row['Wi-Fi Bands'] ?? '',
     usbPort: row['USB Port'] ?? '',
     batteryLifeHours: row['Battery Life Hours'] ?? '',
+    balBatteryLifeHours: row['BAL Battery Life Hours'] ?? '',
     storageExpansionMax: row['Storage Expansion Max'] ?? '',
     officialUrl: isOfficialSource(sourceUrl, verificationStatus) ? sourceUrl : '',
     officialStoreUrl: isValidHttpUrl(row.official_store_url ?? '') ? row.official_store_url : '',
     buyLinks: parseBuyLinks(row.buy_links ?? '').map((link) => withAffiliate(link)),
     lastUpdated: row.last_updated ?? '',
     lastUpdatedCommit: row.last_updated_commit ?? '',
+    lastVerified: verified.date,
+    lastVerifiedSource: verified.source,
     buyNotes: row.buy_notes ?? '',
     reviewLinks: parseLabeledLinks(row.review_links ?? ''),
     reviewNotes: row.review_notes ?? '',

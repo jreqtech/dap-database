@@ -38,6 +38,7 @@ function list(values: string[], none = 'None'): SpecValue {
   return values.length ? no(none) : missing();
 }
 const ohms = (value: string) => value.trim().replace(/\s*Ω/gu, ' ohms').replace(/^([\d.]+)$/, '$1 ohms');
+const vrms = (value: string) => `${value.trim()} Vrms`;
 
 /* Outputs */
 export interface Port { size: number; label: string }
@@ -126,6 +127,8 @@ const rows = {
   balPower: { label: 'Power, balanced', read: (dap) => balancedOnly(dap, power(dap.balPowerMw, dap.balPowerLoad)) },
   seImpedance: { label: 'Output impedance, single-ended', read: (dap) => text(dap.seOutputImpedanceOhm, 'None', ohms) },
   balImpedance: { label: 'Output impedance, balanced', read: (dap) => balancedOnly(dap, text(dap.balOutputImpedanceOhm, 'None', ohms)) },
+  seVoltage: { label: 'Output voltage, single-ended', read: (dap) => text(dap.seOutputVoltageVrms, 'None', vrms) },
+  balVoltage: { label: 'Output voltage, balanced', read: (dap) => balancedOnly(dap, text(dap.balOutputVoltageVrms, 'None', vrms)) },
   lineOut: { label: 'Line output', read: (dap) => flag(dap.lineOut) },
   coax: { label: 'Coaxial digital output', read: (dap) => flag(dap.coaxOut) },
   optical: { label: 'Optical digital output', read: (dap) => flag(dap.opticalOut) },
@@ -136,6 +139,7 @@ const rows = {
   card: { label: 'Memory card', read: memoryCard },
   battery: { label: 'Battery', read: (dap) => text(dap.batteryMah, 'None', (raw) => (typeof dap.batteryMah === 'number' ? `${dap.batteryMah.toLocaleString('en-US')} mAh` : raw)) },
   batteryLife: { label: 'Battery life', read: (dap) => text(dap.batteryLifeHours, 'None', () => hoursValue(dap.batteryLifeHours)) },
+  balBatteryLife: { label: 'Battery life, balanced', read: (dap) => balancedOnly(dap, text(dap.balBatteryLifeHours, 'None', () => hoursValue(dap.balBatteryLifeHours))) },
   display: { label: 'Display', read: (dap) => text(dap.displaySize, 'No display', () => spaced(displaySizeValue(dap.displaySize))) },
   weight: { label: 'Weight', read: weight },
   dimensions: { label: 'Dimensions', read: dimensions },
@@ -156,11 +160,11 @@ export type SpecKey = keyof typeof rows;
 const group = (key: string, label: string, keys: SpecKey[]): SpecGroup => ({ key, label, rows: keys.map((id) => ({ key: id, ...rows[id] })) });
 export const readSpec = (key: SpecKey, dap: Dap): SpecValue => rows[key].read(dap);
 
-const sound: SpecKey[] = ['dac', 'amp', 'outputs', 'balanced', 'sePower', 'balPower', 'seImpedance', 'balImpedance', 'lineOut', 'coax', 'optical'];
+const sound: SpecKey[] = ['dac', 'amp', 'outputs', 'balanced', 'sePower', 'balPower', 'seVoltage', 'balVoltage', 'seImpedance', 'balImpedance', 'lineOut', 'coax', 'optical'];
 const wirelessKeys: SpecKey[] = ['bluetooth', 'codecs', 'wifi', 'cellular', 'usb', 'usbDac'];
 const formats: SpecKey[] = ['pcm', 'dsd', 'mqa', 'streaming'];
 const system: SpecKey[] = ['os', 'soc', 'ram', 'storage', 'card'];
-const batteryKeys: SpecKey[] = ['battery', 'batteryLife'];
+const batteryKeys: SpecKey[] = ['battery', 'batteryLife', 'balBatteryLife'];
 const body: SpecKey[] = ['display', 'weight', 'dimensions', 'colors'];
 
 export const playerGroups: SpecGroup[] = [
