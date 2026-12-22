@@ -59,7 +59,7 @@ test('USD, and any currency without a rate, shows the recorded price untouched',
 });
 
 test('converting never changes a record', () => {
-  const daps = JSON.parse(readFileSync(new URL('../../../src/data/daps.json', import.meta.url), 'utf8')) as Dap[];
+  const daps = JSON.parse(readFileSync(new URL('../src/data/daps.json', import.meta.url), 'utf8')) as Dap[];
   const before = JSON.stringify(daps);
   for (const dap of daps) priceText(dap.msrpUsd, table.rates.JPY);
   assert.equal(JSON.stringify(daps), before);

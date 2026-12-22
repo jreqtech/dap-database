@@ -1,3 +1,13 @@
+/** A check older than this is shown as old and listed by the weekly data check. */
+export const STALE_AFTER_DAYS = 365;
+
+/** Whole days from a YYYY-MM-DD check date to today, or null when there is no date. */
+export function daysSinceChecked(date: string, today = new Date()): number | null {
+  if (!date) return null;
+  const checked = Date.parse(`${date}T00:00:00Z`);
+  return Number.isNaN(checked) ? null : Math.floor((today.getTime() - checked) / 86_400_000);
+}
+
 export interface LastVerified {
   date: string;
   source: string;

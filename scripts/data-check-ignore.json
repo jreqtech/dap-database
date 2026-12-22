@@ -1,0 +1,7 @@
+[
+  {
+    "player": "FiiO X5 III",
+    "problem": "Balanced power (240 mW) is lower than single-ended (250 mW)",
+    "reason": "FiiO's parameter page lists 250mW single-ended and 240mW balanced at 32 ohms (https://www.fiio.com/x5iii_parameters). Checked 2026-12-22."
+  }
+]

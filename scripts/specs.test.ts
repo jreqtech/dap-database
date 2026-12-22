@@ -4,7 +4,7 @@ import test from 'node:test';
 import type { Dap } from '@app/types/dap';
 import { compareGroups, compareValues, memoryCard, playerGroups, readSpec, type SpecKey, type SpecValue } from '../src/specs';
 
-const daps = JSON.parse(readFileSync(new URL('../../../src/data/daps.json', import.meta.url), 'utf8')) as Dap[];
+const daps = JSON.parse(readFileSync(new URL('../src/data/daps.json', import.meta.url), 'utf8')) as Dap[];
 const pick = (model: string, variant = '') => daps.find((dap) => dap.model === model && dap.variant === variant)!;
 const value = (text: string, state: SpecValue['state'] = 'known', list?: string[]): SpecValue => ({ text, state, list });
 
@@ -14,6 +14,7 @@ const fields: Record<SpecKey, Array<keyof Dap>> = {
   outputs: ['has25mm', 'has35mm', 'has44mm', 'has635mm'], balanced: ['balancedOutputType'],
   sePower: ['sePowerMw', 'sePowerLoad'], balPower: ['balPowerMw', 'balPowerLoad'],
   seImpedance: ['seOutputImpedanceOhm'], balImpedance: ['balOutputImpedanceOhm'],
+  seVoltage: ['seOutputVoltageVrms'], balVoltage: ['balOutputVoltageVrms'], balBatteryLife: ['balBatteryLifeHours'],
   lineOut: ['lineOut'], coax: ['coaxOut'], optical: ['opticalOut'], soc: ['soc'], ram: ['ramGb'], os: ['os'],
   storage: ['storageGb'], card: ['microSd', 'storageExpansionMax'], battery: ['batteryMah'], batteryLife: ['batteryLifeHours'],
   display: ['displaySize'], weight: ['weight'], dimensions: ['dimensions'], colors: ['colors'],
@@ -66,7 +67,7 @@ test('unusual records keep their meaning', () => {
   assert.equal(readSpec('outputs', pick('V3-D')).state, 'no');
   assert.equal(readSpec('outputs', pick('N6ii', 'Platform') ?? pick('N6ii Platform')).state, 'missing');
   assert.equal(readSpec('dsd', pick('NW-ZX1')).text, 'Not supported');
-  assert.equal(readSpec('bluetooth', pick('RS8')).state, 'unclear');
+  assert.equal(readSpec('bluetooth', { ...pick('RS8'), bluetooth: false }).state, 'unclear'); // No, with a version listed
   assert.equal(memoryCard(pick('PAW Gold Touch')).text, 'Up to 2 TB, not microSD');
   assert.equal(memoryCard(pick('PAW Pico')).state, 'no');
 });

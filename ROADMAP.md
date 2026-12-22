@@ -175,6 +175,12 @@ Scope note:
 
 Discovery deliberately excludes QLS desktop, bridge, turntable, SD-card player, and transport-style products such as QA390, QA390LE/MOD/QA390V2, QA660, QA661, QA662, and QA860. Only add QLS rows when sources clearly identify a standalone portable DAP with local playback and onboard analog audio output, not a computer bridge, digital transport, or movable desktop player.
 
+### Dethonray
+
+No current Dethonray roadmap candidates.
+
+The Prelude DTR1 and DTR1+ are both in the database. No other Dethonray DAP has turned up in reviews or retailer listings as of 2026-12-22. Dethonray's own site no longer loads, so the weekly discovery watcher can't follow the brand; check Head-Fi and HiFiGo/Linsoul announcements by hand. Dethonray's HA-2 and other amplifiers are out of scope.
+
 ### Other Modern / Relevant DAPs
 
 - Acoustic Research AR-M2
