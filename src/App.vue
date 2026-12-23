@@ -53,13 +53,13 @@ onMounted(() => {
 });
 onBeforeUnmount(() => window.removeEventListener('keydown', shortcut));
 
-const baseTitle = 'DAP Database - Digital Audio Player Specs and Sources';
+const baseTitle = 'DAP Database: Digital Audio Player Specs by JReq Tech';
 watch([route, player], () => {
   const name = player.value ? dapDisplayName(player.value) : '';
   document.title = name ? `${name} Specs - DAP Database` : route.value.name === 'compare' ? 'Compare players - DAP Database' : baseTitle;
   document.querySelector<HTMLMetaElement>('meta[name="description"]')!.content = name
     ? `${name} digital audio player specs, source link, verification status, and filters in DAP Database.`
-    : 'A searchable database of digital audio players with specs, source links, verification status, and filters.';
+    : 'Search and compare specs for portable digital audio players (DAPs), the music players used with headphones and IEMs. Source links and verification status included.';
 }, { immediate: true });
 
 const sortId = computed(() => `${sort.value.key}:${sort.value.direction}`);
@@ -69,7 +69,7 @@ const isListedSort = computed(() => sortOptions.some((option) => option.id === s
 
 <template>
   <header class="top">
-    <a class="top__name" href="#/">DAP Database</a>
+    <a class="top__name" href="#/">DAP Database <small>by JReq Tech</small></a>
     <label class="top__search">
       <Search :size="18" aria-hidden="true" /><span class="sr-only">Search players</span>
       <input ref="search" v-model="filters.search" type="search" placeholder="Search model, DAC, chip or color" @input="showResults" @keydown.enter="showResults" /><kbd aria-hidden="true">/</kbd>
@@ -84,6 +84,7 @@ const isListedSort = computed(() => sortOptions.some((option) => option.id === s
 
   <main v-show="route.name === 'players'" class="list" :class="{ 'has-dock': compareIds.length }">
     <h1>Digital audio players <span aria-live="polite">{{ chips.length ? `${visible.length} of ${daps.length}` : daps.length }}</span></h1>
+    <p class="list__intro">Specs for portable digital audio players (DAPs), the dedicated hi-res music players used with headphones and IEMs.</p>
     <div class="controls">
       <FilterBar />
       <div class="controls__view">

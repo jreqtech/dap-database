@@ -22,7 +22,7 @@ const extra = computed(() => requiredDisclosures(links.value.affiliate));
         <span>Support the site<span class="shops__tag">Affiliate links</span></span>
         <a v-for="link in links.affiliate" :key="link.url" :href="link.url" target="_blank" :rel="shopRel(link)">{{ link.label }}<ExternalLink :size="13" aria-hidden="true" /></a>
       </p>
-      <p class="shops__disclosure">Only the affiliate links earn JReqTech a commission, at no extra cost to you. All other shop links are plain.<template v-for="text in extra" :key="text">{{ ` ${text}` }}</template></p>
+      <p class="shops__disclosure">Only the affiliate links earn JReq Tech a commission, at no extra cost to you. All other shop links are plain.<template v-for="text in extra" :key="text">{{ ` ${text}` }}</template></p>
     </template>
   </div>
 </template>

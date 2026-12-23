@@ -139,7 +139,8 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
 
 /* Top bar */
 .top { position: relative; z-index: 30; display: flex; align-items: center; gap: 24px; padding: 11px var(--shell-edge); border-bottom: 1px solid var(--line); background: var(--page); }
-.top__name { font-size: 19px; font-weight: 700; letter-spacing: -0.02em; text-decoration: none; white-space: nowrap; }
+.top__name { font-size: 19px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.15; text-decoration: none; white-space: nowrap; }
+.top__name small { display: block; color: var(--quiet); font-size: 13px; font-weight: 500; letter-spacing: 0; }
 .top__search { position: relative; display: flex; align-items: center; flex: 1; max-width: 520px; }
 .top__search svg { position: absolute; left: 12px; color: var(--quiet); }
 .top__search input { width: 100%; height: 40px; padding: 0 40px; border: 1px solid transparent; border-radius: var(--radius); background: var(--well); }
@@ -179,6 +180,7 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
 /* Catalog heading and filter bar */
 .list > h1 { padding: 22px var(--shell-edge) 2px; font-size: 27px; background: var(--page); }
 .list > h1 span { margin-left: 5px; color: var(--quiet); font-weight: 400; font-variant-numeric: tabular-nums; }
+.list__intro { padding: 0 var(--shell-edge) 4px; color: var(--quiet); background: var(--page); }
 .controls { position: sticky; top: 0; z-index: 20; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 20px; padding: 10px var(--shell-edge); background: var(--page); border-bottom: 1px solid var(--line); }
 .filters { display: flex; align-items: center; gap: 6px; }
 .filters__menus { display: flex; gap: 2px; margin-left: -11px; }
@@ -483,6 +485,7 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
 .site-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px 60px; padding: 28px var(--edge); border-top: 1px solid var(--line); color: var(--quiet); }
 .site-footer > div:first-child { flex: 1 1 420px; }
 .site-footer p { max-width: 74ch; font-size: 14px; }
+.site-footer .site-footer__name { color: var(--ink); font-size: 15px; font-weight: 650; }
 .site-footer p + p { margin-top: 8px; }
 .site-footer nav { display: flex; flex-wrap: wrap; gap: 6px 20px; margin-top: 12px; font-size: 15px; }
 .site-footer nav a { padding: 4px 0; color: var(--ink); text-underline-offset: 3px; }
@@ -611,6 +614,7 @@ h1, h2, h3 { font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; text
   .top__search input { padding-right: 10px; }
   .top__search kbd { display: none; }
   .list > h1 { padding-top: 16px; font-size: 22px; }
+  .list__intro { font-size: 14px; }
   .controls { gap: 4px 8px; }
   .controls__view { display: contents; }
   .controls .select { flex: 1; min-width: 0; }
