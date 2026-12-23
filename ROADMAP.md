@@ -44,6 +44,7 @@ Latest discovery status:
 
 Recent maintenance:
 
+- Shanling M8T Cu, ONIX Overture XM5, and ONIX Overture XM5 Titanium were added from official Shanling and ONIX specifications. Their images are still needed.
 - HiBy RS2 II was added from HiBy's official specification charts and launch release, with its supplied local image. The green aluminum and limited gold brass versions share one model row; their different weights and prices are recorded in its notes.
 - Fosi Audio DAP Neo was added from the official product page with its supplied local image; 16GB and 64GB are included memory-card options for one model.
 - Shanling Q2 was updated from the official product page with Active status, USD 259 MSRP, 1850mAh battery, 3.5mm and 4.4mm line-out support, and current official notes.
@@ -190,7 +191,6 @@ The Prelude DTR1 and DTR1+ are both in the database. No other Dethonray DAP has 
 - Colorfly C4
 - Colorfly U8
 - Colorfly U6
-- ONIX Overture XM5
 - Oriolus DPS-L2
 - YinLvMei W1s
 - F.AUDIO FA4
