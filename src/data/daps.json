@@ -10304,7 +10304,7 @@
     "variant": "Tocata",
     "releaseYear": 2025,
     "status": "Active",
-    "msrpUsd": 439,
+    "msrpUsd": 489,
     "soc": "Ingenic X2000",
     "os": "Linux-based ONIX OS",
     "ramGb": null,
@@ -10376,7 +10376,7 @@
         "affiliate": true
       }
     ],
-    "lastUpdated": "2026-12-22T00:00:00Z",
+    "lastUpdated": "2026-12-23T00:00:00Z",
     "lastUpdatedCommit": "",
     "lastVerified": "",
     "lastVerifiedSource": "",
@@ -10395,7 +10395,7 @@
     "sourceUrl": "https://onixhiend.co.uk/tocata-xm2-2/",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: ONIX Tocata XM2 official specifications confirm 82 x 65 x 18 mm dimensions, 140g weight, 3.0in 720 x 720 touchscreen, Ingenic X2000 platform, Cirrus Logic CS4308P DAC, 3000mAh battery, 12W PD charging, up to 8.5h battery life for SE/BAL, microSD playback up to 2TB, TIDAL online streaming, USB DAC and USB digital output, four digital filters, Bluetooth 5.2, Bluetooth transmit/receive codecs LDAC, aptX HD, aptX, AAC and SBC, PCM 32-bit/768kHz, native DSD512 and broad local format support. Structured output power uses official high-gain 32-ohm values: 204mW SE and 800mW balanced. Official low-gain context is 51mW SE and 200mW balanced at 32 ohms. Wi-Fi is left false because the official specification excerpt only lists Bluetooth and TIDAL streaming, not a Wi-Fi standard. | Data check 2026-12-22: Wi-Fi corrected to TRUE: the player streams TIDAL and HiFi Oasis describes Wi-Fi support (https://www.hifioasis.com/dap/onix-tocata-xm2/). Player Features (gapless playback, M3U playlists) from HiFi Oasis: https://www.hifioasis.com/dap/onix-tocata-xm2/",
+    "notes": "Verified - Official: ONIX Tocata XM2 official specifications confirm 82 x 65 x 18 mm dimensions, 140g weight, 3.0in 720 x 720 touchscreen, Ingenic X2000 platform, Cirrus Logic CS4308P DAC, 3000mAh battery, 12W PD charging, up to 8.5h battery life for SE/BAL, microSD playback up to 2TB, TIDAL online streaming, USB DAC and USB digital output, four digital filters, Bluetooth 5.2, Bluetooth transmit/receive codecs LDAC, aptX HD, aptX, AAC and SBC, PCM 32-bit/768kHz, native DSD512 and broad local format support. Structured output power uses official high-gain 32-ohm values: 204mW SE and 800mW balanced. Official low-gain context is 51mW SE and 200mW balanced at 32 ohms. Wi-Fi is left false because the official specification excerpt only lists Bluetooth and TIDAL streaming, not a Wi-Fi standard. | Data check 2026-12-22: Wi-Fi corrected to TRUE: the player streams TIDAL and HiFi Oasis describes Wi-Fi support (https://www.hifioasis.com/dap/onix-tocata-xm2/). Player Features (gapless playback, M3U playlists) from HiFi Oasis: https://www.hifioasis.com/dap/onix-tocata-xm2/ | MSRP updated 2026-12-23 from USD 439 to USD 489, the new official price in force at all retailers by 2027-01-01: https://onixhiend.co.uk/notice-of-price-increase-on-5-onix-models/",
     "colors": [
       "Black"
     ],
@@ -27961,7 +27961,7 @@
     "variant": "",
     "releaseYear": 2024,
     "status": "Active",
-    "msrpUsd": 739,
+    "msrpUsd": 819,
     "soc": "Ingenic X2000",
     "os": "ONIX in-house system",
     "ramGb": null,
@@ -28050,7 +28050,7 @@
     "sourceUrl": "https://onixhiend.co.uk/introducing-onix-overture-xm5/",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: ONIX's Overture XM5 announcement confirms 115 x 70 x 19 mm dimensions, 275g weight, square 3in 720p OLED touchscreen, Ingenic X2000 platform with an in-house system, microSD up to 2TB, TIDAL streaming, two-way Bluetooth 5.2 with LDAC/aptX HD/aptX/AAC/SBC, 2.4GHz/5GHz Wi-Fi with DLNA and AirPlay, XMOS XU316 USB DAC, PCM 32-bit/768kHz, DSD512, 7000mAh battery and up to 14h SE / 12h balanced battery life. Structured power uses official high gain into 32 ohms: 3.15V / 310mW SE and 5.7V / 1069mW balanced. Structured voltage uses the highest official levels, high gain into 300 ohms. Low gain is 0.79V / 19mW SE and 1.5V / 75mW balanced. Into 300 ohms, high gain is 3.65V / 40mW SE and 6.9V / 158mW balanced. Official price at launch was USD 739; ONIX has announced an increase to USD 819, in force at all retailers by 2027-01-01 (https://onixhiend.co.uk/notice-of-price-increase-on-5-onix-models/). Line out and coaxial output are left blank because the specification does not mention them. DAC and amplifier model numbers are from Linsoul (https://www.linsoul.com/products/onix-overture-xm5); black color is from Advanced MP3 Players. Player Features (gapless playback, M3U playlists) from HiFi Oasis: https://www.hifioasis.com/dap/onix-overture-xm5/",
+    "notes": "Verified - Official: ONIX's Overture XM5 announcement confirms 115 x 70 x 19 mm dimensions, 275g weight, square 3in 720p OLED touchscreen, Ingenic X2000 platform with an in-house system, microSD up to 2TB, TIDAL streaming, two-way Bluetooth 5.2 with LDAC/aptX HD/aptX/AAC/SBC, 2.4GHz/5GHz Wi-Fi with DLNA and AirPlay, XMOS XU316 USB DAC, PCM 32-bit/768kHz, DSD512, 7000mAh battery and up to 14h SE / 12h balanced battery life. Structured power uses official high gain into 32 ohms: 3.15V / 310mW SE and 5.7V / 1069mW balanced. Structured voltage uses the highest official levels, high gain into 300 ohms. Low gain is 0.79V / 19mW SE and 1.5V / 75mW balanced. Into 300 ohms, high gain is 3.65V / 40mW SE and 6.9V / 158mW balanced. MSRP is the new official price of USD 819, in force at all retailers by 2027-01-01 (https://onixhiend.co.uk/notice-of-price-increase-on-5-onix-models/); the launch price was USD 739. Line out and coaxial output are left blank because the specification does not mention them. DAC and amplifier model numbers are from Linsoul (https://www.linsoul.com/products/onix-overture-xm5); black color is from Advanced MP3 Players. Player Features (gapless playback, M3U playlists) from HiFi Oasis: https://www.hifioasis.com/dap/onix-overture-xm5/",
     "colors": [
       "Black"
     ],
@@ -28072,7 +28072,7 @@
     "variant": "Titanium",
     "releaseYear": 2026,
     "status": "Active",
-    "msrpUsd": 1299,
+    "msrpUsd": 1429,
     "soc": "Ingenic X2000",
     "os": "ONIX in-house system",
     "ramGb": null,
@@ -28150,7 +28150,7 @@
     "sourceUrl": "https://onixhiend.co.uk/introducing-onix-overture-xm5-titanium/",
     "sourceType": "Official",
     "verificationStatus": "Verified - Official",
-    "notes": "Verified - Official: ONIX's Overture XM5 Titanium announcement confirms 115 x 70 x 19 mm dimensions, 327g weight, square 3in 720p OLED touchscreen, Ingenic X2000 platform with an in-house system, microSD up to 2TB, TIDAL streaming, two-way Bluetooth 5.2 with LDAC/aptX HD/aptX/AAC/SBC, 2.4GHz/5GHz Wi-Fi with DLNA and AirPlay, XMOS XU316 USB DAC, PCM 32-bit/768kHz, DSD512, 7000mAh battery and up to 14h SE / 12h balanced battery life. Structured power and voltage use official high gain into 32 ohms: 2.84V / 250mW SE and 5.66V / 1000mW balanced. Low gain is 0.73V / 16mW SE and 1.44V / 64mW balanced. Into 300 ohms, high gain is 2.84V / 26mW SE and 5.66V / 104mW balanced. Limited release from April 2026, sold alongside the standard XM5. Tracked separately because it has a titanium chassis and two AD8397 amplifiers in place of the TPA6120A2, with different power, output impedance, weight and price. Official price at launch was USD 1299; ONIX has announced an increase to USD 1429, in force at all retailers by 2027-01-01 (https://onixhiend.co.uk/notice-of-price-increase-on-5-onix-models/). Line out and coaxial output are left blank because the specification does not mention them. DAC model number is from HiFi Oasis, which is also the source for Player Features (gapless playback, M3U playlists): https://www.hifioasis.com/dap/onix-overture-xm5-titanium/",
+    "notes": "Verified - Official: ONIX's Overture XM5 Titanium announcement confirms 115 x 70 x 19 mm dimensions, 327g weight, square 3in 720p OLED touchscreen, Ingenic X2000 platform with an in-house system, microSD up to 2TB, TIDAL streaming, two-way Bluetooth 5.2 with LDAC/aptX HD/aptX/AAC/SBC, 2.4GHz/5GHz Wi-Fi with DLNA and AirPlay, XMOS XU316 USB DAC, PCM 32-bit/768kHz, DSD512, 7000mAh battery and up to 14h SE / 12h balanced battery life. Structured power and voltage use official high gain into 32 ohms: 2.84V / 250mW SE and 5.66V / 1000mW balanced. Low gain is 0.73V / 16mW SE and 1.44V / 64mW balanced. Into 300 ohms, high gain is 2.84V / 26mW SE and 5.66V / 104mW balanced. Limited release from April 2026, sold alongside the standard XM5. Tracked separately because it has a titanium chassis and two AD8397 amplifiers in place of the TPA6120A2, with different power, output impedance, weight and price. MSRP is the new official price of USD 1429, in force at all retailers by 2027-01-01 (https://onixhiend.co.uk/notice-of-price-increase-on-5-onix-models/); the launch price was USD 1299. Line out and coaxial output are left blank because the specification does not mention them. DAC model number is from HiFi Oasis, which is also the source for Player Features (gapless playback, M3U playlists): https://www.hifioasis.com/dap/onix-overture-xm5-titanium/",
     "colors": [
       "Titanium"
     ],
