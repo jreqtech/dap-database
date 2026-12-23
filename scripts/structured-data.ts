@@ -60,6 +60,7 @@ export function structuredData(daps: Dap[]) {
         creator: publisher,
         license: 'https://creativecommons.org/licenses/by-nc/4.0/',
       },
+      // Names and links only. Google reads Product data from pages about a single product, which are the player pages.
       {
         '@type': 'ItemList',
         name: 'Digital audio players',
@@ -67,13 +68,8 @@ export function structuredData(daps: Dap[]) {
         itemListElement: daps.map((dap, index) => ({
           '@type': 'ListItem',
           position: index + 1,
-          item: {
-            '@type': 'Product',
-            name: [dap.brand, dap.model, dap.variant].filter(Boolean).join(' '),
-            brand: { '@type': 'Brand', name: dap.brand },
-            category: 'Portable media player',
-            url: `${siteUrl}${dapPath(dap)}`,
-          },
+          name: [dap.brand, dap.model, dap.variant].filter(Boolean).join(' '),
+          url: `${siteUrl}${dapPath(dap)}`,
         })),
       },
     ],
@@ -87,12 +83,24 @@ export interface PlayerPageData {
   specs: Array<{ name: string; value: string }>;
 }
 
-/** What search engines read on one player's page. There is no offer, because the list price is not something sold here. */
+/** The recorded list price. Only a discontinued player has a known availability: "Active" does not mean a shop has stock. */
+function listPrice(dap: Dap) {
+  if (typeof dap.msrpUsd !== 'number' || dap.msrpUsd <= 0) return null;
+  return {
+    '@type': 'Offer',
+    price: dap.msrpUsd,
+    priceCurrency: 'USD',
+    ...(dap.status === 'Discontinued' ? { availability: 'https://schema.org/Discontinued' } : {}),
+  };
+}
+
+/** What search engines read on one player's page. Google rejects a Product without an offer, review or rating, so a player with no price is a ProductModel. */
 export function playerStructuredData({ dap, title, description: about, specs }: PlayerPageData) {
   const url = `${siteUrl}${dapPath(dap)}`;
   const name = [dap.brand, dap.model, dap.variant].filter(Boolean).join(' ');
   const photo = dap.images[0]?.filename;
   const product = { '@id': `${url}#player` };
+  const offers = listPrice(dap);
   return {
     '@context': 'https://schema.org',
     '@graph': [
@@ -118,7 +126,7 @@ export function playerStructuredData({ dap, title, description: about, specs }: 
         ],
       },
       {
-        '@type': 'Product',
+        '@type': offers ? 'Product' : 'ProductModel',
         ...product,
         name,
         description: about,
@@ -126,6 +134,7 @@ export function playerStructuredData({ dap, title, description: about, specs }: 
         category: 'Portable media player',
         url,
         ...(photo ? { image: `${siteUrl}assets/images/daps/${encodeURIComponent(photo)}` } : {}),
+        ...(offers ? { offers } : {}),
         additionalProperty: specs.map((spec) => ({ '@type': 'PropertyValue', ...spec })),
       },
     ],

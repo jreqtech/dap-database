@@ -62,7 +62,7 @@ test('a player page replaces everything the home page says about itself', () => 
   const product = graph.find((node) => node['@type'] === 'Product')!;
   assert.equal(product.url, url);
   assert.ok(product.additionalProperty.some((item: any) => item.name === 'DAC' && item.value === dap.dac));
-  assert.ok(!('offers' in product));
+  assert.equal(product.offers.price, dap.msrpUsd);
 });
 
 test('a changed index.html stops the build instead of leaving a wrong tag', () => {
