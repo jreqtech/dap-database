@@ -66,7 +66,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', keys));
       <a class="back" :href="homeUrl"><ArrowLeft :size="17" aria-hidden="true" />{{ chips.length ? `Back to ${visible.length} matching ${visible.length === 1 ? 'player' : 'players'}` : 'All players' }}</a>
       <div class="player__photo"><ProductPhoto :key="dap.id" :dap="dap" eager /></div>
       <div class="player__intro">
-        <h1 ref="title" tabindex="-1"><span>{{ dap.brand }}</span> {{ dap.model }}<small v-if="dap.variant">{{ dap.variant }}</small></h1>
+        <h1 ref="title" tabindex="-1"><span>{{ dap.brand }}</span> {{ dap.model }}<small v-if="dap.variant">{{ ` ${dap.variant}` }}</small></h1>
         <p class="player__price">
           <strong v-if="hasValue(dap.msrpUsd)"><PriceText :msrp="dap.msrpUsd" /></strong>
           <span>{{ !hasValue(dap.msrpUsd) ? 'No listed price' : price(dap.msrpUsd).approximate ? `from ${price(dap.msrpUsd).usd} list price (MSRP)` : 'list price (MSRP)' }}</span>
