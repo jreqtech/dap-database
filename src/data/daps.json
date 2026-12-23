@@ -27943,7 +27943,16 @@
     "colors": [
       "Copper"
     ],
-    "images": []
+    "images": [
+      {
+        "url": "",
+        "filename": "shanling-m8t-cu.webp",
+        "alt": "Shanling M8T Cu digital audio player",
+        "credit": "",
+        "sourceUrl": "",
+        "type": ""
+      }
+    ]
   },
   {
     "id": "onix-overture-xm5",
@@ -28045,7 +28054,16 @@
     "colors": [
       "Black"
     ],
-    "images": []
+    "images": [
+      {
+        "url": "",
+        "filename": "onix-overture-xm5.webp",
+        "alt": "ONIX Overture XM5 digital audio player",
+        "credit": "",
+        "sourceUrl": "",
+        "type": ""
+      }
+    ]
   },
   {
     "id": "onix-overture-xm5-titanium",
@@ -28136,6 +28154,15 @@
     "colors": [
       "Titanium"
     ],
-    "images": []
+    "images": [
+      {
+        "url": "",
+        "filename": "onix-overture-xm5-titanium.webp",
+        "alt": "ONIX Overture XM5 Titanium digital audio player",
+        "credit": "",
+        "sourceUrl": "",
+        "type": ""
+      }
+    ]
   }
 ]
