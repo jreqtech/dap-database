@@ -52,7 +52,7 @@ onBeforeUnmount(() => { document.removeEventListener('click', outside); document
         <ul>
           <li v-for="link in links.affiliate" :key="link.url"><a :href="link.url" target="_blank" :rel="shopRel(link)">{{ link.label }}<ExternalLink :size="13" aria-hidden="true" /></a></li>
         </ul>
-        <p class="buy-menu__note">Only affiliate links earn JReqTech a commission.<template v-for="text in extra" :key="text">{{ ` ${text}` }}</template></p>
+        <p class="buy-menu__note">Only affiliate links earn JReq Tech a commission.<template v-for="text in extra" :key="text">{{ ` ${text}` }}</template></p>
       </template>
     </div>
   </div>
