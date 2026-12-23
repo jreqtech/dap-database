@@ -4,9 +4,11 @@ import type { Dap, DapFilters, SortKey } from '@app/types/dap';
 import { filterDaps, numberFromMixed, sortDaps, uniqueSorted } from '@app/utils/filters';
 import { verificationGroup } from '@app/utils/dapDisplay';
 import { dapSlug } from '@app/utils/slugs';
+import { isAppAddress, parseRoute, routePath, type Route } from './routes';
 import { sizeOf } from './scale';
 import { load, save } from './storage';
 
+export const homeUrl = import.meta.env.BASE_URL;
 export const daps = rawDaps as unknown as Dap[];
 export const dapById = new Map(daps.map((dap) => [dap.id, dap]));
 export const dapBySlug = new Map(daps.map((dap) => [dapSlug(dap), dap]));
@@ -247,23 +249,14 @@ export function toggleCompare(id: string) {
 }
 export const compareHash = computed(() => {
   const slugs = compareIds.value.map((id) => dapSlug(dapById.get(id)!));
-  return slugs.length ? `#/compare?daps=${slugs.map(encodeURIComponent).join(',')}` : '#/compare';
+  return `${homeUrl}${slugs.length ? `#/compare?daps=${slugs.map(encodeURIComponent).join(',')}` : '#/compare'}`;
 });
 
-/* Routes keep the app's existing addresses, so old links still work. */
-export type Route = { name: 'players' } | { name: 'player'; slug: string } | { name: 'compare' } | { name: 'sheet' };
-function readRoute(): Route {
-  const { hash } = window.location;
-  if (hash.startsWith('#/dap/')) {
-    let slug = hash.slice(6);
-    try { slug = decodeURIComponent(slug); } catch { /* A malformed address shows the not-found page. */ }
-    return { name: 'player', slug };
-  }
-  if (hash.startsWith('#/compare')) return { name: 'compare' };
-  if (hash === '#/sheet') return { name: 'sheet' };
-  return { name: 'players' };
-}
-export const route = ref<Route>(readRoute());
+/* Routes. The build renders pages without a browser, and sets the route itself. */
+export const route = ref<Route>({ name: 'players' });
+/** False until the first move inside the app. The page a visitor lands on keeps its own scroll and focus. */
+export let hasNavigated = false;
+
 function readCompare() {
   const { hash } = window.location;
   if (!hash.startsWith('#/compare?')) return;
@@ -271,14 +264,45 @@ function readCompare() {
   const ids = slugs.map((slug) => dapBySlug.get(slug.trim())?.id).filter((id): id is string => Boolean(id));
   compareIds.value = [...new Set(ids)].slice(0, MAX_COMPARE);
 }
-readCompare();
-window.addEventListener('hashchange', () => {
+function readAddress() {
   readCompare();
-  route.value = readRoute();
-});
+  const next = parseRoute(window.location, homeUrl);
+  const { pathname, search, hash } = window.location;
+  const path = routePath(next, window.location, homeUrl);
+  // Old "#/dap/..." links end up on the player's own address.
+  if (path !== `${pathname}${hash}`) {
+    const [page, anchor] = path.split('#');
+    window.history.replaceState(null, '', `${page}${search}${anchor === undefined ? '' : `#${anchor}`}`);
+  }
+  route.value = next;
+}
+export function navigate(url: string) {
+  const target = new URL(url, window.location.href);
+  if (target.href === window.location.href) return;
+  hasNavigated = true;
+  window.history.pushState(null, '', target);
+  readAddress();
+}
+function followLink(event: MouseEvent) {
+  if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+  const link = (event.target as Element).closest?.('a');
+  if (!link?.href || link.target || link.hasAttribute('download')) return;
+  if (link.origin !== window.location.origin || !isAppAddress(link, homeUrl)) return;
+  event.preventDefault();
+  navigate(link.href);
+}
+export function startRouter() {
+  readAddress();
+  document.addEventListener('click', followLink);
+  // Back, forward, and a hand-edited "#" part.
+  window.addEventListener('popstate', () => {
+    hasNavigated = true;
+    readAddress();
+  });
+}
 watch(compareIds, () => {
   if (compareIds.value.length < MAX_COMPARE) compareNotice.value = '';
-  if (route.value.name === 'compare' && window.location.hash !== compareHash.value) {
+  if (route.value.name === 'compare' && `${window.location.pathname}${window.location.hash}` !== compareHash.value) {
     window.history.replaceState(null, '', compareHash.value);
   }
 });

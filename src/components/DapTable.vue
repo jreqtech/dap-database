@@ -4,7 +4,7 @@ import { ArrowDown, ArrowUp, ChevronsUpDown, Columns3 } from 'lucide-vue-next';
 import type { Dap, SortKey, SortState } from '../types/dap';
 import { formatBattery, formatPrice, formatValue } from '../utils/formatters';
 import { getStatusBadgeMeta, getVerificationBadgeMeta, isAndroidBased } from '../utils/dapDisplay';
-import { dapDetailHash } from '../utils/slugs';
+import { dapDetailUrl } from '../utils/slugs';
 import { formatStorageExpansion } from '../utils/storageDisplay';
 import DapPhoto from './DapPhoto.vue';
 import SpecChip from './SpecChip.vue';
@@ -410,13 +410,13 @@ watch([selectedColumnIds, columnOrder, selectedPreset], () => {
                 'is-brand': column.id === 'brand',
               }"
             >
-              <a v-if="column.id === 'image'" class="photo-button" :href="dapDetailHash(dap)">
+              <a v-if="column.id === 'image'" class="photo-button" :href="dapDetailUrl(dap)">
                 <DapPhoto :dap="dap" size="thumb" />
               </a>
 
               <span v-else-if="column.id === 'model'" class="table-model-line">
                 <span>
-                  <a class="link-button" :href="dapDetailHash(dap)">{{ dap.model }}</a>
+                  <a class="link-button" :href="dapDetailUrl(dap)">{{ dap.model }}</a>
                   <span v-if="dap.variant" class="muted-block">{{ dap.variant }}</span>
                 </span>
                 <SpecChip

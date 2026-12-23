@@ -1,10 +1,10 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
+import { parseRoute } from '../src/routes';
 
 const app = readFileSync(new URL('../src/App.vue', import.meta.url), 'utf8');
 const dataSheet = readFileSync(new URL('../src/components/DataSheetRoute.vue', import.meta.url), 'utf8');
-const store = readFileSync(new URL('../src/store.ts', import.meta.url), 'utf8');
 const compareDock = readFileSync(new URL('../src/components/CompareDock.vue', import.meta.url), 'utf8');
 
 test('the internal Data Sheet is absent from public navigation', () => {
@@ -15,7 +15,7 @@ test('the internal Data Sheet is absent from public navigation', () => {
 });
 
 test('the direct #/sheet route still renders the existing audit tools', () => {
-  assert.match(store, /if \(hash === '#\/sheet'\) return \{ name: 'sheet' \}/);
+  assert.deepEqual(parseRoute({ pathname: '/dap-database/', hash: '#/sheet' }, '/dap-database/'), { name: 'sheet' });
   assert.match(app, /route\.name === 'sheet'/);
   assert.match(app, /<DataSheetRoute v-else-if="route\.name === 'sheet'"\s*\/>/);
   assert.match(dataSheet, /<SpreadsheetView\s+:csv="csv"\s+:daps="daps"/);

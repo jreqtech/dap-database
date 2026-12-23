@@ -94,6 +94,8 @@ npm run preview
 
 The Vite base path is configured as `/dap-database/`.
 
+`npm run build` also writes a page for every player at `/dap/<slug>/`, with its own title, description, preview picture, structured data and readable specs, plus `sitemap.xml` and `404.html`. They come from `src/data/daps.json`, so a new player gets its page on the next deploy with nothing to add by hand. The address comes from the brand, model and variant, so renaming a player changes it. Old `#/dap/<slug>` links open the new page.
+
 The included GitHub Actions workflow builds on pushes to `main`, generates JSON from CSV, and deploys `dist` using GitHub Pages Actions.
 
 Production URL: https://jreqtech.github.io/dap-database/

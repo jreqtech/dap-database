@@ -2,7 +2,7 @@
 import type { Dap } from '../types/dap';
 import { formatCompactPrice, formatValue, hasValue } from '../utils/formatters';
 import { getStatusBadgeMeta, isAndroidBased } from '../utils/dapDisplay';
-import { dapDetailHash } from '../utils/slugs';
+import { dapDetailUrl } from '../utils/slugs';
 import { formatStorageSummary } from '../utils/storageDisplay';
 import DapPhoto from './DapPhoto.vue';
 
@@ -17,7 +17,7 @@ const shouldShowStatus = (status: string) => status.trim().toLowerCase() !== 'ac
   <article class="dap-card">
     <a
       class="dap-card__button"
-      :href="dapDetailHash(dap)"
+      :href="dapDetailUrl(dap)"
     >
       <span class="dap-card__media">
         <DapPhoto :dap="dap" size="card" />

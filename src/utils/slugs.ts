@@ -15,10 +15,13 @@ export function dapSlug(dap: Dap): string {
   return [dap.brand, dap.model, dap.variant].filter(Boolean).map(slugify).filter(Boolean).join('-');
 }
 
-export function dapDetailHash(dap: Dap): string {
-  return `#/dap/${dapSlug(dap)}`;
+export const siteUrl = 'https://jreqtech.github.io/dap-database/';
+
+/** A player's page, relative to the site root. The build writes a real file at this address. */
+export function dapPath(dap: Dap): string {
+  return `dap/${dapSlug(dap)}/`;
 }
 
 export function dapDetailUrl(dap: Dap): string {
-  return `${import.meta.env.BASE_URL}${dapDetailHash(dap)}`;
+  return `${import.meta.env.BASE_URL}${dapPath(dap)}`;
 }

@@ -4,10 +4,10 @@ import { ArrowLeft, Check, ExternalLink, X } from 'lucide-vue-next';
 import { hasValue } from '@app/utils/formatters';
 import { getStatusBadgeMeta } from '@app/utils/dapDisplay';
 import { dapDisplayName } from '@app/utils/dapSpecs';
-import { dapDetailHash } from '@app/utils/slugs';
+import { dapDetailUrl } from '@app/utils/slugs';
 import { playerGroups } from '../specs';
 import { price } from '../money';
-import { chips, dapBySlug, daps, visible } from '../store';
+import { chips, dapBySlug, daps, hasNavigated, homeUrl, navigate, visible } from '../store';
 import CompareButton from './CompareButton.vue';
 import Ports from './Ports.vue';
 import PriceText from './PriceText.vue';
@@ -43,6 +43,7 @@ function jump(id: string) {
 
 const title = ref<HTMLElement | null>(null);
 watch(() => props.slug, () => nextTick(() => {
+  if (!hasNavigated) return;
   window.scrollTo(0, 0);
   title.value?.focus({ preventScroll: true });
 }), { immediate: true });
@@ -52,8 +53,8 @@ function keys(event: KeyboardEvent) {
   if ((event.target as Element).closest('input, select, textarea, [role="region"]')) return;
   const step = event.key === 'ArrowLeft' ? -1 : event.key === 'ArrowRight' ? 1 : 0;
   const next = step && index.value >= 0 ? list.value[index.value + step] : null;
-  if (next) window.location.hash = dapDetailHash(next);
-  if (event.key === 'Escape') window.location.hash = '#/';
+  if (next) navigate(dapDetailUrl(next));
+  if (event.key === 'Escape') navigate(homeUrl);
 }
 onMounted(() => window.addEventListener('keydown', keys));
 onBeforeUnmount(() => window.removeEventListener('keydown', keys));
@@ -62,7 +63,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', keys));
 <template>
   <main v-if="dap" class="player">
     <div class="player__stage">
-      <a class="back" href="#/"><ArrowLeft :size="17" aria-hidden="true" />{{ chips.length ? `Back to ${visible.length} matching ${visible.length === 1 ? 'player' : 'players'}` : 'All players' }}</a>
+      <a class="back" :href="homeUrl"><ArrowLeft :size="17" aria-hidden="true" />{{ chips.length ? `Back to ${visible.length} matching ${visible.length === 1 ? 'player' : 'players'}` : 'All players' }}</a>
       <div class="player__photo"><ProductPhoto :key="dap.id" :dap="dap" eager /></div>
       <div class="player__intro">
         <h1 ref="title" tabindex="-1"><span>{{ dap.brand }}</span> {{ dap.model }}<small v-if="dap.variant">{{ dap.variant }}</small></h1>
@@ -127,7 +128,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', keys));
       <h2>{{ inResults && chips.length ? 'Nearby in your results' : 'More players' }}</h2>
       <ul>
         <li v-for="item in neighbours" :key="item.id">
-          <a :href="dapDetailHash(item)" :aria-current="item.id === dap.id ? 'page' : undefined">
+          <a :href="dapDetailUrl(item)" :aria-current="item.id === dap.id ? 'page' : undefined">
             <span class="neighbours__photo"><ProductPhoto :dap="item" decorative /></span>
             <span class="neighbours__name">{{ dapDisplayName(item) }}</span>
           </a>
@@ -139,6 +140,6 @@ onBeforeUnmount(() => window.removeEventListener('keydown', keys));
   <main v-else class="empty">
     <h1 ref="title" tabindex="-1">This player isn’t in the database</h1>
     <p>The address may be mistyped, or the entry was renamed.</p>
-    <a class="button button--main" href="#/">Browse all players</a>
+    <a class="button button--main" :href="homeUrl">Browse all players</a>
   </main>
 </template>
