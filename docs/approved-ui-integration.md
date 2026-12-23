@@ -14,7 +14,7 @@ The approved Vue/TypeScript application is now the maintained production UI. The
 | Details | Accessible modal with technical specs, source, review, buying, feature and raw audit views | Linkable detail page with grouped specs, source and research notes, reviews, buying links/notes, playback features, size drawing, and keyboard navigation. The CSV audit sheet still opens the original raw-field modal |
 | Compare | Linkable two/three-player table, product identifiers, sticky mobile names, differences and source links | Linkable up to three players, sticky identifiers, replace/remove controls, difference modes, unknown/missing/unsupported states, size drawing, sources, reviews and shops |
 | Table | Sortable table with four presets, reorder/visibility customization and local persistence | Same four presets and customization, plus up to five saved sets |
-| Routes | `#/`, `#/dap/<slug>`, and `#/compare?daps=<slug,...>`; `#/sheet` audit address | Same addresses and slug lookup. `#/sheet` remains direct-access only and is absent from public navigation |
+| Routes | `#/`, `#/dap/<slug>`, and `#/compare?daps=<slug,...>`; `#/sheet` audit address | Players moved to `/dap/<slug>/`, with old `#/dap/<slug>` links redirected. Compare keeps its address and slug lookup. `#/sheet` remains direct-access only and is absent from public navigation |
 | Contributions | Missing DAP and correction issue links | Both workflows remain in the footer; missing-DAP link is also in the header |
 | Accessibility | Labels, keyboard support, dialog behavior, and horizontally scrollable comparison | Named filter controls and regions, focus handling for detail navigation, keyboard shortcuts, accessible size and comparison regions, and mobile scroll guidance |
 

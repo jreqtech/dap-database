@@ -1,8 +1,9 @@
 <script setup lang="ts">
 import { computed, defineAsyncComponent, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue';
 import { LayoutGrid, Search, Table2, X } from 'lucide-vue-next';
-import { dapDisplayName } from '@app/utils/dapSpecs';
-import { chips, clearFilters, compareHash, compareIds, dapBySlug, daps, filters, route, sort, sortById, sortOptions, grouped, groupBy, view, visible } from './store';
+import { dapPath, siteUrl } from '@app/utils/slugs';
+import { playerDescription, playerTitle } from './pageMeta';
+import { chips, clearFilters, compareHash, compareIds, dapBySlug, daps, filters, homeUrl, navigate, route, sort, sortById, sortOptions, grouped, groupBy, view, visible } from './store';
 import CompareDock from './components/CompareDock.vue';
 import CurrencyMenu from './components/CurrencyMenu.vue';
 import FilterBar from './components/FilterBar.vue';
@@ -15,9 +16,12 @@ const ComparePage = defineAsyncComponent(() => import('./components/ComparePage.
 const PlayerPage = defineAsyncComponent(() => import('./components/PlayerPage.vue'));
 const DataSheetRoute = defineAsyncComponent(() => import('./components/DataSheetRoute.vue'));
 
+// The build renders player pages without the catalog, which would otherwise sit hidden in each of them.
+const inBrowser = !import.meta.env.SSR;
+
 const search = ref<HTMLInputElement | null>(null);
 function showResults() {
-  if (route.value.name !== 'players') window.location.hash = '#/';
+  if (route.value.name !== 'players') navigate(homeUrl);
 }
 function shortcut(event: KeyboardEvent) {
   if (event.key !== '/' || event.ctrlKey || event.metaKey) return;
@@ -55,11 +59,14 @@ onBeforeUnmount(() => window.removeEventListener('keydown', shortcut));
 
 const baseTitle = 'DAP Database: Digital Audio Player Specs by JReq Tech';
 watch([route, player], () => {
-  const name = player.value ? dapDisplayName(player.value) : '';
-  document.title = name ? `${name} Specs - DAP Database` : route.value.name === 'compare' ? 'Compare players - DAP Database' : baseTitle;
-  document.querySelector<HTMLMetaElement>('meta[name="description"]')!.content = name
-    ? `${name} digital audio player specs, source link, verification status, and filters in DAP Database.`
+  if (!inBrowser) return; // The build fills in the head itself.
+  const dap = player.value;
+  document.title = dap ? playerTitle(dap) : route.value.name === 'compare' ? 'Compare players · DAP Database' : baseTitle;
+  document.querySelector<HTMLMetaElement>('meta[name="description"]')!.content = dap
+    ? playerDescription(dap)
     : 'Search and compare specs for portable digital audio players (DAPs), the music players used with headphones and IEMs. Source links and verification status included.';
+  const canonical = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
+  if (canonical) canonical.href = dap ? `${siteUrl}${dapPath(dap)}` : siteUrl;
 }, { immediate: true });
 
 const sortId = computed(() => `${sort.value.key}:${sort.value.direction}`);
@@ -69,20 +76,20 @@ const isListedSort = computed(() => sortOptions.some((option) => option.id === s
 
 <template>
   <header class="top">
-    <a class="top__name" href="#/">DAP Database <small>by JReq Tech</small></a>
+    <a class="top__name" :href="homeUrl">DAP Database <small>by JReq Tech</small></a>
     <label class="top__search">
       <Search :size="18" aria-hidden="true" /><span class="sr-only">Search players</span>
       <input ref="search" v-model="filters.search" type="search" placeholder="Search model, DAC, chip or color" @input="showResults" @keydown.enter="showResults" /><kbd aria-hidden="true">/</kbd>
     </label>
     <nav aria-label="Main">
-      <a href="#/" :aria-current="route.name === 'players' || route.name === 'player' ? 'page' : undefined">Players</a>
+      <a :href="homeUrl" :aria-current="route.name === 'players' || route.name === 'player' ? 'page' : undefined">Players</a>
       <a :href="compareHash" :aria-current="route.name === 'compare' ? 'page' : undefined">Compare<b v-if="compareIds.length">{{ compareIds.length }}</b></a>
       <a class="top__suggest" href="https://github.com/jreqtech/dap-database/issues/new?template=missing-dap.yml" target="_blank" rel="noopener noreferrer">Suggest a player</a>
     </nav>
     <div class="top__settings"><CurrencyMenu /><ThemeMenu /></div>
   </header>
 
-  <main v-show="route.name === 'players'" class="list" :class="{ 'has-dock': compareIds.length }">
+  <main v-if="inBrowser" v-show="route.name === 'players'" class="list" :class="{ 'has-dock': compareIds.length }">
     <h1>Digital audio players <span aria-live="polite">{{ chips.length ? `${visible.length} of ${daps.length}` : daps.length }}</span></h1>
     <p class="list__intro">Specs for portable digital audio players (DAPs), the dedicated hi-res music players used with headphones and IEMs.</p>
     <div class="controls">

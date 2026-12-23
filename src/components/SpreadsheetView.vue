@@ -2,6 +2,7 @@
 import { computed, onBeforeUnmount, onMounted, ref } from 'vue';
 import { ArrowDown, ArrowUp, RotateCcw, Search } from 'lucide-vue-next';
 import type { Dap } from '../types/dap';
+import { homeUrl } from '../store';
 import {
   buildRows,
   calculateCoverage,
@@ -929,7 +930,7 @@ function handlePinnedWheel(event: WheelEvent) {
   <main class="sheet-page">
     <header class="sheet-header">
       <div>
-        <a class="sheet-back-link" href="#/">Back to database</a>
+        <a class="sheet-back-link" :href="homeUrl">Back to database</a>
         <h1>Spreadsheet view</h1>
         <p>{{ displayedRows.length }} of {{ dataRows.length }} CSV rows. Read-only audit view.</p>
       </div>

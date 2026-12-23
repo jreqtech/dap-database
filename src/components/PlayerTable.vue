@@ -3,7 +3,7 @@ import { computed, ref, watch } from 'vue';
 import { ArrowDown, ArrowUp, ChevronLeft, ChevronRight, Columns3, GripVertical, X } from 'lucide-vue-next';
 import type { Dap, SortKey } from '@app/types/dap';
 import { getStatusBadgeMeta, getVerificationBadgeMeta } from '@app/utils/dapDisplay';
-import { dapDetailHash } from '@app/utils/slugs';
+import { dapDetailUrl } from '@app/utils/slugs';
 import { balanced44, readSpec, type SpecKey } from '../specs';
 import { cleanPresets, MAX_NAME, savePreset } from '../presets';
 import { load, save } from '../storage';
@@ -183,10 +183,10 @@ const ariaSort = (column: Column) => (sort.value.key !== column.sortKey ? 'none'
           <tr v-for="dap in visible" :key="dap.id">
             <template v-for="column in current" :key="column.id">
               <th v-if="column.id === 'model'" scope="row" class="model">
-                <a :href="dapDetailHash(dap)" :data-dap="dap.id">{{ dap.model }}<small v-if="dap.variant">{{ dap.variant }}</small></a>
+                <a :href="dapDetailUrl(dap)" :data-dap="dap.id">{{ dap.model }}<small v-if="dap.variant">{{ dap.variant }}</small></a>
                 <span v-if="!shown.includes('status') && dap.status.toLowerCase() !== 'active'" class="status" :class="`status--${dap.status.toLowerCase()}`" :title="getStatusBadgeMeta(dap.status).title">{{ dap.status }}</span>
               </th>
-              <td v-else-if="column.id === 'image'" class="thumb"><a :href="dapDetailHash(dap)" tabindex="-1" aria-hidden="true"><ProductPhoto :dap="dap" decorative /></a></td>
+              <td v-else-if="column.id === 'image'" class="thumb"><a :href="dapDetailUrl(dap)" tabindex="-1" aria-hidden="true"><ProductPhoto :dap="dap" decorative /></a></td>
               <td v-else-if="column.id === 'balanced'"><SpecText :value="balanced44(dap)" /></td>
               <td v-else-if="column.id === 'outputs'"><Ports :dap="dap" /></td>
               <td v-else-if="column.id === 'status'"><span :title="getStatusBadgeMeta(dap.status).title">{{ getStatusBadgeMeta(dap.status).label }}</span></td>

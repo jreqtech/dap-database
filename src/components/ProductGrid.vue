@@ -2,7 +2,7 @@
 import { computed } from 'vue';
 import { hasValue } from '@app/utils/formatters';
 import { getStatusBadgeMeta } from '@app/utils/dapDisplay';
-import { dapDetailHash } from '@app/utils/slugs';
+import { dapDetailUrl } from '@app/utils/slugs';
 import { outputsShort } from '../specs';
 import { price } from '../money';
 import { compareIds, shelves, visible } from '../store';
@@ -31,7 +31,7 @@ const priceWidth = computed(() => {
             <span v-if="dap.status.toLowerCase() !== 'active'" class="status" :class="`status--${dap.status.toLowerCase()}`" :title="getStatusBadgeMeta(dap.status).title">{{ dap.status }}</span>
           </div>
           <p class="tile__top"><span>{{ dap.brand }}</span><span>{{ hasValue(dap.releaseYear) ? dap.releaseYear : '' }}</span></p>
-          <h3 class="tile__name"><a :href="dapDetailHash(dap)" :data-dap="dap.id"><span class="sr-only">{{ dap.brand }} </span>{{ dap.model }}<small v-if="dap.variant"> {{ dap.variant }}</small></a></h3>
+          <h3 class="tile__name"><a :href="dapDetailUrl(dap)" :data-dap="dap.id"><span class="sr-only">{{ dap.brand }} </span>{{ dap.model }}<small v-if="dap.variant"> {{ dap.variant }}</small></a></h3>
           <p class="tile__specs">
             <span>{{ outputsShort(dap).text }}</span>
           </p>

@@ -3,10 +3,10 @@ import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { ChevronDown, ExternalLink } from 'lucide-vue-next';
 import type { Dap } from '@app/types/dap';
 import { dapDisplayName } from '@app/utils/dapSpecs';
-import { dapDetailHash } from '@app/utils/slugs';
+import { dapDetailUrl } from '@app/utils/slugs';
 import { compareGroups, compareValues } from '../specs';
 import { load, save } from '../storage';
-import { compareIds, dapById, MAX_COMPARE } from '../store';
+import { compareIds, dapById, homeUrl, MAX_COMPARE } from '../store';
 import PriceText from './PriceText.vue';
 import PlayerPicker from './PlayerPicker.vue';
 import ProductPhoto from './ProductPhoto.vue';
@@ -108,7 +108,7 @@ watch([view, compareIds], async () => {
     <div v-if="!picks.length" class="empty empty--inline">
       <h2>Pick up to three players</h2>
       <p>Search above, or choose Compare on any player you’re browsing.</p>
-      <a class="button button--main" href="#/">Browse all players</a>
+      <a class="button button--main" :href="homeUrl">Browse all players</a>
     </div>
 
     <template v-else>
@@ -130,7 +130,7 @@ watch([view, compareIds], async () => {
           <div class="compare__columns">
             <div v-for="dap in picks" :key="dap.id" class="compare__player">
               <span class="compare__photo"><ProductPhoto :key="dap.id" :dap="dap" decorative eager /></span>
-              <h2><a :href="dapDetailHash(dap)"><span>{{ dap.brand }}</span> {{ dap.model }}<small v-if="dap.variant"> {{ dap.variant }}</small></a></h2>
+              <h2><a :href="dapDetailUrl(dap)"><span>{{ dap.brand }}</span> {{ dap.model }}<small v-if="dap.variant"> {{ dap.variant }}</small></a></h2>
               <button type="button" class="compare__change" :data-change="dap.id" :aria-expanded="editing === dap.id" :aria-label="`Change or remove ${dapDisplayName(dap)}`" @click="toggleMenu(dap.id)"><span>Change</span><ChevronDown :size="16" aria-hidden="true" /></button>
             </div>
           </div>
@@ -139,7 +139,7 @@ watch([view, compareIds], async () => {
           <p>{{ dapDisplayName(edited) }}</p>
           <PlayerPicker :key="edited.id" :label="`Replace ${dapDisplayName(edited)}`" placeholder="Replace with another player" @pick="replace(edited.id, $event)" />
           <div>
-            <a class="button" :href="dapDetailHash(edited)">Open its page</a>
+            <a class="button" :href="dapDetailUrl(edited)">Open its page</a>
             <button type="button" class="button" @click="remove(edited.id)">Remove</button>
           </div>
         </div>
